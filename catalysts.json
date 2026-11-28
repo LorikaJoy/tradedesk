@@ -1,52 +1,18 @@
 {
- "updated": "2026-11-28T13:50:36.355498+00:00",
+ "updated": "2026-11-28T21:28:47.169344+00:00",
  "cards": [
   {
    "t": "Franklin Templeton Adds HYPE to Crypto Index ETF",
    "type": "etf",
-   "status": "officially_announced",
-   "event_date": null,
+   "status": "confirmed_upcoming",
+   "event_date": "2026-12-01",
    "coins": [
     "HYPE"
    ],
    "rel": "direct",
-   "b": "Franklin Templeton has added Hyperliquid's native token to its crypto index ETF as US spot products reaching $266.5 million in AUM.",
+   "b": "Franklin Templeton is adding Hyperliquid's HYPE token to its crypto index ETF (EZPZ) starting December 1, 2026.",
    "per": {
-    "HYPE": "Addition to Franklin Templeton's crypto index ETF."
-   },
-   "direction": "positive",
-   "quality": 92,
-   "label": "STRONG CATALYST",
-   "parts": {
-    "credibility": 17,
-    "relevance": 25,
-    "impact": 20,
-    "novelty": 15,
-    "timing": 15
-   },
-   "impact": 9,
-   "s": "building",
-   "c": "high",
-   "sources": [
-    {
-     "name": "cointelegraph.com",
-     "url": "https://cointelegraph.com/news/franklin-templeton-hype-crypto-index-etf?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    }
-   ],
-   "missing": "Exact weighting of HYPE within the index ETF."
-  },
-  {
-   "t": "Ethereum Schedules Glamsterdam Upgrade Testnet Rollout",
-   "type": "mainnet",
-   "status": "confirmed_upcoming",
-   "event_date": "2025-12-15",
-   "coins": [
-    "ETH"
-   ],
-   "rel": "direct",
-   "b": "Ethereum core developers have scheduled the Glamsterdam upgrade for the Hoodi testnet on December 15, moving ahead with contested gas changes after prior delays.",
-   "per": {
-    "ETH": "Hoodi testnet rollout of the Glamsterdam upgrade on December 15."
+    "HYPE": "Added to Franklin Templeton's crypto index ETF EZPZ on December 1."
    },
    "direction": "positive",
    "quality": 88,
@@ -54,8 +20,8 @@
    "parts": {
     "credibility": 21,
     "relevance": 25,
-    "impact": 20,
-    "novelty": 7,
+    "impact": 12,
+    "novelty": 15,
     "timing": 15
    },
    "impact": 9,
@@ -63,110 +29,72 @@
    "c": "high",
    "sources": [
     {
-     "name": "coindesk.com",
-     "url": "https://www.coindesk.com/tech/2026/11/27/ethereum-s-much-awaited-glamsterdam-upgrade-cleared-for-december-test-here-s-what-to-know"
+     "name": "FinanceFeeds",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZU1aR2hDRkhtMEJPa21UVWstVXNpNlFiV1k0TExjc2FMVVYwdG03dHN6NWxQc3dfeENxQ0dtRGpmT0h6Vk9CcHdMWDdFbmtmb1Z6bzBsRHp0ZUlvclRpTkRSNUlCQ1JMMWNWeEoyZzNreE9YV2NlUkVsQVhsMllicENjWG9lODN5YXFhd0lSRmpCeEdWZmRneDQ3TTNKU3B3X09WQzVvcw?oc=5"
     },
     {
      "name": "cointelegraph.com",
-     "url": "https://cointelegraph.com/news/ethereum-devs-set-glamsterdams-hoodi-rollout-for-mid-december-after-delays?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+     "url": "https://cointelegraph.com/news/franklin-templeton-hype-crypto-index-etf?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
+    {
+     "name": "NewsCord",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONUtmZEF6VkZkSVFSXzR2aTVOWEJ2Tkg5MXJiUG81MHFjODNXY2FLcGxhdjJvQW5qMWI2c3lGS1NvbkRXQ21nRXdvRU9ZX0RSZ0Q0SzNlU1R1bWlXTks5NjQwVnZHNDlOMlZNUnd3a2o0OVlHdHJuclhrcEVFQTkzc1EwMVIyeV9ka25tSVh6TWNsaTcwYjdoYkd2bzB4a0ZtYU02NzcxM2ZxMmZIblByWkFBUlc5VllESzlSSmRCdFdwbEdwdnZmTGlZVVRCdTUzeDhiQ3F4SVVUeFByOEpTd3pXaUJZOUVqNnc?oc=5"
+    }
+   ],
+   "missing": "Exact AUM allocation percentage for HYPE within the index"
+  },
+  {
+   "t": "Ethereum Glamsterdam Testnet Upgrade Scheduled",
+   "type": "mainnet",
+   "status": "confirmed_upcoming",
+   "event_date": "2026-12-15",
+   "coins": [
+    "ETH"
+   ],
+   "rel": "direct",
+   "b": "Ethereum core developers have set December 15, 2026, as the release date for the delayed Glamsterdam testnet upgrade, shipping gas changes unaltered.",
+   "per": {
+    "ETH": "Glamsterdam testnet upgrade is scheduled for December 15."
+   },
+   "direction": "positive",
+   "quality": 84,
+   "label": "STRONG CATALYST",
+   "parts": {
+    "credibility": 17,
+    "relevance": 25,
+    "impact": 12,
+    "novelty": 15,
+    "timing": 15
+   },
+   "impact": 8,
+   "s": "building",
+   "c": "high",
+   "sources": [
     {
      "name": "decrypt.co",
      "url": "https://decrypt.co/384104/ethereum-sets-december-15-date-for-delayed-glamsterdam-testnet-upgrade"
-    },
-    {
-     "name": "theblock.co",
-     "url": "https://www.theblock.co/news/ecosystems/2026-11-27-ethereum-devs-schedule-glamsterdam-upgrade-hoodi-447051"
     }
    ],
-   "missing": "Mainnet activation timeline following the testnet deployment."
+   "missing": "Mainnet deployment timeline for Glamsterdam"
   },
   {
-   "t": "Injective Requests SEC Order-Book Rule Change for Tokenized Stocks",
-   "type": "regulation",
-   "status": "officially_announced",
-   "event_date": null,
+   "t": "Malaysia Launch of Shariah-Compliant Spot Bitcoin ETF",
+   "type": "etf",
+   "status": "confirmed_upcoming",
+   "event_date": "2026-12-02",
    "coins": [
-    "INJ"
+    "BTC"
    ],
    "rel": "direct",
-   "b": "Injective's developers have asked the SEC to allow order-book trading systems for tokenized stocks, arguing existing regulations unfairly favor single exchange formats.",
+   "b": "Halogen Capital's Shariah-compliant spot Bitcoin ETF is set for its debut on Bursa Malaysia on December 2, 2026, marking the world's first such product.",
    "per": {
-    "INJ": "Injective developer advocacy for SEC rule changes to permit order-book systems for tokenized stock trading."
+    "BTC": "Set to be tracked by the world's first Shariah-compliant spot Bitcoin ETF on Bursa Malaysia starting December 2."
    },
    "direction": "positive",
-   "quality": 84,
-   "label": "STRONG CATALYST",
+   "quality": 66,
+   "label": "MODERATE CATALYST",
    "parts": {
-    "credibility": 17,
-    "relevance": 25,
-    "impact": 12,
-    "novelty": 15,
-    "timing": 15
-   },
-   "impact": 8,
-   "s": "building",
-   "c": "high",
-   "sources": [
-    {
-     "name": "coindesk.com",
-     "url": "https://www.coindesk.com/markets/2026/11/27/injective-asks-sec-to-allow-order-books-for-tokenized-stock-trading"
-    }
-   ],
-   "missing": "The SEC's timeline and decision on the request."
-  },
-  {
-   "t": "Ripple Lending Plan Nears XRP Ledger Vault Launch",
-   "type": "mainnet",
-   "status": "confirmed_upcoming",
-   "event_date": "2025-12-09",
-   "coins": [
-    "XRP"
-   ],
-   "rel": "direct",
-   "b": "Vaults designed to hold lenders' money on the XRP Ledger are on track to switch on December 9, bringing Ripple's lending plan closer to activation.",
-   "per": {
-    "XRP": "Vault activation on December 9 for the XRP Ledger lending plan."
-   },
-   "direction": "positive",
-   "quality": 84,
-   "label": "STRONG CATALYST",
-   "parts": {
-    "credibility": 17,
-    "relevance": 25,
-    "impact": 12,
-    "novelty": 15,
-    "timing": 15
-   },
-   "impact": 8,
-   "s": "building",
-   "c": "high",
-   "sources": [
-    {
-     "name": "coindesk.com",
-     "url": "https://www.coindesk.com/markets/2026/11/27/ripple-s-lending-plan-moves-closer-to-tapping-xrp-ledger-s-usd950-million-in-stablecoins"
-    }
-   ],
-   "missing": "Final validator sign-off for the loan system's two-week clock."
-  },
-  {
-   "t": "Bluefin Shuts Down Perps Platform to Focus on Spot and RWAs",
-   "type": "other",
-   "status": "confirmed_upcoming",
-   "event_date": "2025-12-04",
-   "coins": [
-    "SUI"
-   ],
-   "rel": "direct",
-   "b": "Bluefin will close its perpetuals platform on December 4 to pivot toward spot trading and tokenized real-world assets on Sui.",
-   "per": {
-    "SUI": "Perpetuals platform closure on Bluefin affecting ecosystem volume."
-   },
-   "direction": "negative",
-   "quality": 71,
-   "label": "NEGATIVE CATALYST",
-   "parts": {
-    "credibility": 17,
+    "credibility": 12,
     "relevance": 12,
     "impact": 12,
     "novelty": 15,
@@ -177,11 +105,23 @@
    "c": "medium",
    "sources": [
     {
-     "name": "cointelegraph.com",
-     "url": "https://cointelegraph.com/news/bluefin-shut-down-perps-refocus-spot-trading-tokenized-rwas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+     "name": "Kriptofoni",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NVGZ2U2ZRZ1pFNDVNNE9JV2FXTWhEOFZmZlFRTkV4ZG5yOEk1a0FKY2F2VGdCa0l4SnQzaEtOVUZua3Qtb1Jzc003dk5hRTgwZVp6UFM4VERySUg2UGNodjBSdnFaZWVEVEJ0R3lzVmo5SHAxaEo3T05oSTdieXc?oc=5"
+    },
+    {
+     "name": "ForkLog",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZVIyaFZ4OE5EUHhzbFdiRDhTVHFmNUcybV9vWGg2c1Axc2JfMDdmOE5lZGcwVXV3MFFlQlNWQkJTUnlNbTlrVThna0E1RGhxZUJSQTBXQjdrZGZxZEMxcEw4NDIzR2VrbzRuWW94b2NVNW9KbllYbHI2TGxaQWhiaWdLZnU1M08yakFRTm82NzFLOWo0?oc=5"
+    },
+    {
+     "name": "Coin Edition",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdExTMGFsNXZiNE5jWi00MVdaSGdJbUZhMG84OExwQXpuQ2pydjZZUmdtX0VuMVVrMFpoNEp0bEp5MXJzazJjSmdYaDdtNTdqczZIUEUwQndrQzFwaFA1RTZQTHd5Ni1mU3BCeFN2WDNBaGxvdkZuSkpFY25aOVdzbnRBQjJRLS1qUVJxd1FiS2gzT0R0MkFCVE1rV1dmaWM?oc=5"
+    },
+    {
+     "name": "TronWeekly",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE41elE5MGduTTd2bmdBOXNKQWxzNTN5NzRId0lWa2JQOVMwQzRwcnRjS3Awc1E0X2VVWjN3emZCQkNGU0VRUEMyc0NkQVMtVEU2N3hWeUhmbWVjX0hSQ0hhX3BJNkZBQlJEakpRaFNxZXNOSVJfZFdtYw?oc=5"
     }
    ],
-   "missing": "Specific launch dates for the new spot and RWA offerings."
+   "missing": "Initial trading volumes and exact inflows upon launch"
   }
  ]
 }
