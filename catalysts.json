@@ -1,20 +1,22 @@
 {
- "updated": "2026-11-29T02:29:54.892752+00:00",
+ "updated": "2026-11-29T10:53:35.278968+00:00",
  "cards": [
   {
-   "t": "World Liberty Financial Token Plunges Amid Binance Scrutiny and Wallet Outflows",
+   "t": "World Liberty Financial Token Plunges 50% Amid Liquidation and Debt Repayment Scrutiny",
    "type": "other",
    "status": "ongoing",
    "event_date": null,
    "coins": [
     "WLFI",
+    "USD1",
     "ETH"
    ],
    "rel": "direct",
-   "b": "The Trump-backed World Liberty Financial token plummeted over 50% to record lows following Binance scrutiny over futures closures, large ETH wallet outflows, and calls for delisting by Justin Sun.",
+   "b": "The Trump-backed WLFI token plummeted over 50% to record lows as World Liberty Financial dumped ETH to repay debt, while its USD1 stablecoin briefly depegged.",
    "per": {
-    "WLFI": "Plunged over 50% to record lows amid controversy and exchange scrutiny.",
-    "ETH": "Large outflows tracked from a wallet linked to World Liberty Financial during the token price drop."
+    "WLFI": "Plunged over 50% to record lows amid debt repayment and auto-closed futures.",
+    "USD1": "Briefly depegged and slipped to 94 cents.",
+    "ETH": "Sold off from project-linked wallets to repay debt."
    },
    "direction": "negative",
    "quality": 93,
@@ -35,22 +37,22 @@
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbmJxbHd5UnRjMURSQ2hqd3dKLTBneEc5eXJXaVA4Q3E5dWE3OFhsNGVCZ3pDdWVWcmpxLUtzSVg0ZnVZQ2VhLV9jUWw4UFNOZHAzcVJhcWgyY1c5V1U0cEFfTjYxWkNORkJvVEowc2VRR2sxa28xcjhHZUlhTFRldNIBhgFBVV95cUxPbktWU0M1eDdxVzFQTi13WWhVOTQyRzZwUGxLblRGRWo3OGYzVWo0ZEpjeHJ1MmFQQUk2U0thODZSM2FqRGxoLUpmd19xUndhYXpabHozbkRDYTRvYjZVX1RqMVFCWUxTZzdCMVhhYnRmZVJvbU9VVWJuUWR5WVFXbkJ4NzJUUQ?oc=5"
     },
     {
+     "name": "shattered.io",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVVFCZmxtS2p5TnZGUVhlbjVfRC1hcF9KckpkVjlHR25PZWZhRncza2FGcHJleXZCZ2w3dHlKemk4VFlYakd2cEJ2cTNqMFFQVG9jSDlQMmZOYm52Wm8yWC1NbWQ2d2xUR2ppeFlWZ1owbzVzSzVUaXhJaWdtSWQtVzU2eG8za0pLR3c2VmpLODA?oc=5"
+    },
+    {
      "name": "Investing.com",
      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNFZGaHpoN2x6UGo0MDVnNnJIMTJUa1RnWlMtLXpYbFpiNEFjeTY0ZWlUV2FEZVJDeUU5Z0xpbV9oNnV0dWdReE9OcU8zaE1iZV80RjN1eGVqeWp6TGMxMUZLUkh4cWNzM1ZfUGZkS2ZqLTY1YlFfbW5mM29aUjhyZEtRajRoS0JCTHRMZG5CVF9zZ1hMaWFDT0UwUzZsbFpSSnVlVHNtZ01USEZKYU1URlpKSEwzZEhnWWM3WlQ4YnNGVEk0TnlCdFBn?oc=5"
     },
     {
-     "name": "Blockonomi",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWGh2bDFnTHkzbDFIeW9iWC11VjVsZmxDTnZpdEhoQl83Q2VoWlNXdW1lSVZGZ29pLVBUQ0xqaHlpUmJ5U0U1MUlmWXdvSW5iTHdYbG9uUGozSnpLZlRXNlJHY1JNOGtaRFFUSGdYaG9jakJLTTliakVSeWxfQXBHZGVPbDNTM045TmJ1ZTBR?oc=5"
-    },
-    {
-     "name": "coindesk.com",
-     "url": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50"
+     "name": "BigGo Finance",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5vM0NZb0Y5UTBnVUdoRFZJSncwYThYVXpRa1gxZkVfZEJTTzFNNldYX1NKUVZHU0FITHFvUl95S1lRUVhLOVpiVVZkbjdQV1lIRE5CR0cxYlp3QW1oRHdhcDhveDFQcWtDU1BNRG02U0VLVFpwalE?oc=5"
     }
    ],
-   "missing": "Official response details from Binance regarding the futures closure"
+   "missing": "Total remaining debt and full extent of liquidations"
   },
   {
-   "t": "Fidelity Files for Spot Chainlink ETF",
+   "t": "Fidelity Files S-1 for Spot Chainlink ETF on Nasdaq",
    "type": "etf",
    "status": "officially_announced",
    "event_date": null,
@@ -58,21 +60,21 @@
     "LINK"
    ],
    "rel": "direct",
-   "b": "Fidelity has filed an S-1 with the SEC to launch a spot Chainlink ETF on Nasdaq, marking its third crypto fund filing. The fund, ticker FLNK, will not stake its holdings.",
+   "b": "Fidelity has submitted an S-1 filing for a spot Chainlink ETF to be listed on Nasdaq, making it the third US LINK fund application.",
    "per": {
-    "LINK": "Fidelity filed an S-1 registration for a spot Chainlink ETF on Nasdaq."
+    "LINK": "Fidelity filed an S-1 for a spot Chainlink ETF on Nasdaq."
    },
    "direction": "positive",
-   "quality": 87,
+   "quality": 85,
    "label": "STRONG CATALYST",
    "parts": {
-    "credibility": 12,
+    "credibility": 10,
     "relevance": 25,
     "impact": 20,
     "novelty": 15,
     "timing": 15
    },
-   "impact": 9,
+   "impact": 8,
    "s": "building",
    "c": "high",
    "sources": [
@@ -83,64 +85,68 @@
     {
      "name": "Coinpaper",
      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU0NKUFNIaHJJODI5NVJFZ1lSZkpFYzlJTW1VT0tEOHFxQmNab3FYT0xJdVg5UFFlZTdqNFBPQU82eVNKTGh3RUotOUNQQnpGTlM4cGFxU3NWVmVyQjA1SnBIaVROM1BWdnFWYUNZUlo2cms2N3JFcUlKQWJQUkhNMEVFS3ZPY25fa2hGdC0tWUpUbEQ4?oc=5"
-    },
-    {
-     "name": "CryptoTicker.io",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE05Y0JkY3lwbklxcG5Jb2d2NGxFMEVQdWVORC1MZTJRQXlHSzdmdWtFSllOd3lia2RjV1VvQThvWWNZU2pURW01LUpCLXBYcHViTGJLMklFUUlXMzUwczJEV240QWVtNkVxc3NyN194Sy1pMUxR?oc=5"
     }
    ],
-   "missing": "Approval date from the SEC"
+   "missing": "Exact launch date and SEC approval status"
   },
   {
-   "t": "Franklin Templeton Adds HYPE to Crypto Index ETF",
+   "t": "Malaysia to Launch World's First Shariah-Compliant Spot Bitcoin ETF",
    "type": "etf",
    "status": "confirmed_upcoming",
-   "event_date": "2025-12-01",
+   "event_date": "2025-12-02",
    "coins": [
-    "HYPE"
+    "BTC"
    ],
    "rel": "direct",
-   "b": "Franklin Templeton is adding Hyperliquid's native HYPE token to its crypto index ETF starting December 1.",
+   "b": "Halogen Capital's Shariah-compliant spot Bitcoin ETF is set to make its debut on Bursa Malaysia on December 2.",
    "per": {
-    "HYPE": "Added to Franklin Templeton's crypto index ETF on Dec. 1."
+    "BTC": "Halogen Capital's Shariah-compliant spot Bitcoin ETF debuts on Bursa Malaysia on Dec 2."
    },
    "direction": "positive",
-   "quality": 86,
+   "quality": 79,
    "label": "STRONG CATALYST",
    "parts": {
-    "credibility": 19,
+    "credibility": 12,
     "relevance": 25,
     "impact": 12,
     "novelty": 15,
     "timing": 15
    },
-   "impact": 9,
+   "impact": 8,
    "s": "building",
    "c": "high",
    "sources": [
     {
-     "name": "FinanceFeeds",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZU1aR2hDRkhtMEJPa21UVWstVXNpNlFiV1k0TExjc2FMVVYwdG03dHN6NWxQc3dfeENxQ0dtRGpmT0h6Vk9CcHdMWDdFbmtmb1Z6bzBsRHp0ZUlvclRpTkRSNUlCQ1JMMWNWeEoyZzNreE9YV2NlUkVsQVhsMllicENjWG9lODN5YXFhd0lSRmpCeEdWZmRneDQ3TTNKU3B3X09WQzVvcw?oc=5"
+     "name": "Kriptofoni",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NVGZ2U2ZRZ1pFNDVNNE9JV2FXTWhEOFZmZlFRTkV4ZG5yOEk1a0FKY2F2VGdCa0l4SnQzaEtOVUZua3Qtb1Jzc003dk5hRTgwZVp6UFM4VERySUg2UGNodjBSdnFaZWVEVEJ0R3lzVmo5SHAxaEo3T05oSTdieXc?oc=5"
     },
     {
-     "name": "cointelegraph.com",
-     "url": "https://cointelegraph.com/news/franklin-templeton-hype-crypto-index-etf?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+     "name": "Cryptonews.net",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBXYkVQcWlpZEhLVUJBTGFLS2plbDcyQ0hId1BmZUNZM05INGpXU29vdkVFTk43LU12QTZ5bzlCOW1SUGtmMTF5b2w5SDhtMk91OC1CSDBlUDY?oc=5"
+    },
+    {
+     "name": "TronWeekly",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE41elE5MGduTTd2bmdBOXNKQWxzNTN5NzRId0lWa2JQOVMwQzRwcnRjS3Awc1E0X2VVWjN3emZCQkNGU0VRUEMyc0NkQVMtVEU2N3hWeUhmbWVjX0hSQ0hhX3BJNkZBQlJEakpRaFNxZXNOSVJfZFdtYw?oc=5"
+    },
+    {
+     "name": "Hokanews",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ2JpM0JpZVJPTjJTZXRWTEN1ODlUNTE0ZXJhU3E0SXNHMWdvWks5bVRwaU1SZDNqWEF4Y1M3REo1QVQ5M3FGTFNHcVBIV1NDOVRUVzM5cnNOMzRSejJlQU9JY3dsNXBFM0JwanJyODNuOEVoU1FYN1RFUEpkLTRjTlVpY2NUZ1ZRblNmX2xZYmM?oc=5"
     }
    ],
-   "missing": "Initial weighting of HYPE in the index ETF"
+   "missing": "Initial assets under management and trading volume details"
   },
   {
-   "t": "Ethereum Schedules Glamsterdam Testnet Launch",
+   "t": "XRP Ledger Lending Wins Validator Vote",
    "type": "mainnet",
    "status": "confirmed_upcoming",
-   "event_date": "2025-12-15",
+   "event_date": null,
    "coins": [
-    "ETH"
+    "XRP"
    ],
    "rel": "direct",
-   "b": "Ethereum has scheduled the launch of its Glamsterdam testnet for December 15, moving forward despite ongoing gas concerns.",
+   "b": "The XRP Ledger Lending feature has successfully won its validator vote, starting a countdown for lending capabilities on the network.",
    "per": {
-    "ETH": "Glamsterdam testnet scheduled for December 15 launch."
+    "XRP": "XRPL lending won its validator vote, enabling new lending countdown."
    },
    "direction": "positive",
    "quality": 77,
@@ -157,61 +163,95 @@
    "c": "high",
    "sources": [
     {
-     "name": "www.tmgm.com",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTURrdTZTd3d3ZVYxdEwwTjRKZDlaWWJUWk51MUlSTXV2OGNncHRHbXN2TEJQMFVodkhYbWlwOHpfT0liMEN0VDFDTGtOM0JWZlNTd08yVVB4dGwyNFZvLVFqV3AwMnVJeUdJX3hES2RPTjdwelpYR01aN09TRDBnRkRyOUFuMjR3MnE2ZUpjRXg1TUxGRlhvdTJGaGtUT0Y4ZmVQUnNhUDI2QmdwYmw3SHBXRHNpMXc2NHppdjVEeWxfOHA0NHRTdzJsYjQxbi1SUjMwM1pmbjU2Zw?oc=5"
+     "name": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYjQxR0tSZnlCQ010RW14eTd3LUNNVEM1ZGhXeGhYeUhpVG9Xc29QakNadHVJbFlreTAyZFpBd3BEb1BJRHpMT1dnczcxN2FfUzhjZV9PdG9kVllyX1kySTZ3Ty1PVG5vb3FFZGU2MENQSjJIYW11elJJRUNva1FLZFVKWURMZGxTc2tqSzhlZ2hNM2szVk9DaDZwZXdsb0tqZjJGbkVMS3BCN0NpQ3FpWUhVWmhETmVBYjdQS2tjYThKTUZtblVvVA?oc=5"
     },
     {
-     "name": "Mitrade",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTVhRa0pUMjNmejE0em9LVl8taDhCVUpUcE9SVG1pNUtTYzVfZjRiSURRSWJpUF9ZTDV2UjVGakJIWERRTjIwMXA0S2JVQkFacjliNWtJTk92Zk1TVGNRRURsbW9vc2RuRmJrU1hpOFUtLUZzLUQtSEZLNk5jck1QRlpHWQ?oc=5"
+     "name": "24/7 Wall St.",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdkZvd2ZlTUp1Y2VsNGdLWnNOTC0tcDdSNTNQNjVWdmQ4WFBDRHNRdXhTbng1eUJmNXVyTTI0eWM1OTBNWFBYLUprcGZFZEZzNGtwMzZwYjBhOWNrVENuVGM1c3ljU25zbTVXSUdQRG5sUnFpSHdNV3NEcWtRdjFIMFp0b01rUUtTdUJZMTVNdng5WW9EVEZpeEthdW9mMzc1WHpMckRCYnNqRTB0VFJ4NjUwcFNpYzBZSWNIS1dram4xSzhrSFVMOV9wUlQ?oc=5"
     }
    ],
-   "missing": "Full list of protocol upgrades included in Glamsterdam"
+   "missing": "Exact activation date for the lending feature"
   },
   {
-   "t": "First Shariah-Compliant Spot Bitcoin ETF Launches in Malaysia",
+   "t": "Franklin Templeton Adds Hyperliquid's HYPE Token to Crypto Index ETF",
    "type": "etf",
    "status": "confirmed_upcoming",
-   "event_date": "2025-12-02",
+   "event_date": "2025-12-01",
    "coins": [
-    "BTC"
+    "HYPE"
    ],
    "rel": "direct",
-   "b": "Halogen Capital is set to launch the world's first Shariah-compliant spot Bitcoin ETF on Bursa Malaysia on December 2.",
+   "b": "Franklin Templeton is adding Hyperliquid's HYPE token to its Crypto Index ETF on December 1.",
    "per": {
-    "BTC": "World's first Shariah-compliant spot Bitcoin ETF debuts on Bursa Malaysia."
+    "HYPE": "Added to Franklin Templeton's Crypto Index ETF on Dec 1."
    },
    "direction": "positive",
-   "quality": 66,
-   "label": "MODERATE CATALYST",
+   "quality": 75,
+   "label": "STRONG CATALYST",
    "parts": {
-    "credibility": 12,
+    "credibility": 8,
+    "relevance": 25,
+    "impact": 12,
+    "novelty": 15,
+    "timing": 15
+   },
+   "impact": 8,
+   "s": "building",
+   "c": "high",
+   "sources": [
+    {
+     "name": "FinanceFeeds",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZU1aR2hDRkhtMEJPa21UVWstVXNpNlFiV1k0TExjc2FMVVYwdG03dHN6NWxQc3dfeENxQ0dtRGpmT0h6Vk9CcHdMWDdFbmtmb1Z6bzBsRHp0ZUlvclRpTkRSNUlCQ1JMMWNWeEoyZzNreE9YV2NlUkVsQVhsMllicENjWG9lODN5YXFhd0lSRmpCeEdWZmRneDQ3TTNKU3B3X09WQzVvcw?oc=5"
+    }
+   ],
+   "missing": "Weighting of HYPE in the index ETF"
+  },
+  {
+   "t": "Binance Receives In-Principle Approval for Bhutan Asia Hub",
+   "type": "partnership",
+   "status": "officially_announced",
+   "event_date": null,
+   "coins": [
+    "BNB"
+   ],
+   "rel": "indirect",
+   "b": "Binance received preliminary in-principle approval from Bhutan's Gelephu Central Bank to establish its new Asia hub.",
+   "per": {
+    "BNB": "Binance received in-principle approval for an Asia hub in Bhutan."
+   },
+   "direction": "positive",
+   "quality": 75,
+   "label": "STRONG CATALYST",
+   "parts": {
+    "credibility": 21,
     "relevance": 12,
     "impact": 12,
     "novelty": 15,
     "timing": 15
    },
-   "impact": 7,
+   "impact": 8,
    "s": "building",
-   "c": "medium",
+   "c": "high",
    "sources": [
     {
-     "name": "Kriptofoni",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NVGZ2U2ZRZ1pFNDVNNE9JV2FXTWhEOFZmZlFRTkV4ZG5yOEk1a0FKY2F2VGdCa0l4SnQzaEtOVUZua3Qtb1Jzc003dk5hRTgwZVp6UFM4VERySUg2UGNodjBSdnFaZWVEVEJ0R3lzVmo5SHAxaEo3T05oSTdieXc?oc=5"
+     "name": "cointelegraph.com",
+     "url": "https://cointelegraph.com/news/binance-receives-in-principle-approval-plans-asia-hub-in-bhutan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-     "name": "ForkLog",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZVIyaFZ4OE5EUHhzbFdiRDhTVHFmNUcybV9vWGg2c1Axc2JfMDdmOE5lZGcwVXV3MFFlQlNWQkJTUnlNbTlrVThna0E1RGhxZUJSQTBXQjdrZGZxZEMxcEw4NDIzR2VrbzRuWW94b2NVNW9KbllYbHI2TGxaQWhiaWdLZnU1M08yakFRTm82NzFLOWo0?oc=5"
+     "name": "BeInCrypto",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1jQ0hCcTdua2dGbGR5dDdhZlR1cWZSUWdTaE92am01enlTdXZacTlMXzRhNGpBVV9HUDVtemVONHMzNmUxWjBLUE1GQ3R5c0RWOE1nb0E5c3Rld1FEU0ZoOVM5bWh1RUl2ek1zSzc5QWFlWWFmUk9F?oc=5"
     },
     {
-     "name": "Coin Edition",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdExTMGFsNXZiNE5jWi00MVdaSGdJbUZhMG84OExwQXpuQ2pydjZZUmdtX0VuMVVrMFpoNEp0bEp5MXJzazJjSmdYaDdtNTdqczZIUEUwQndrQzFwaFA1RTZQTHd5Ni1mU3BCeFN2WDNBaGxvdkZuSkpFY25aOVdzbnRBQjJRLS1qUVJxd1FiS2gzT0R0MkFCVE1rV1dmaWM?oc=5"
+     "name": "https://www.businesstimes-bd.com/",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA0dG1ZQ1JXVUVWZHk3YXQycHc5a215UE9KZFcwQ3FxaS1jWHdydG5NRlNZdWdvbm5TeGZNd1JwYUN5QUlYdjlXWlo2VFE5RjNpQ1BuUnVVTXhTWFJ5T3BScmZRQ3psQVA4V09XdlFXVQ?oc=5"
     },
     {
-     "name": "TronWeekly",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE41elE5MGduTTd2bmdBOXNKQWxzNTN5NzRId0lWa2JQOVMwQzRwcnRjS3Awc1E0X2VVWjN3emZCQkNGU0VRUEMyc0NkQVMtVEU2N3hWeUhmbWVjX0hSQ0hhX3BJNkZBQlJEakpRaFNxZXNOSVJfZFdtYw?oc=5"
+     "name": "Cryptopolitan",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTGlNMHN6WlZVRDJ2TUdzb2RKVGotTW9WaC1tcWNmZ3NEdFptbDEwakV4VVFaVmpfNDBva1ZHaDJrZGtURVNSMXhVRW1kdmZPNUJHNS1qNlJDTnctNU1PcU9qRXVLRUZrTGMxdkdEUzU4Q1dUN0E1R1EzNlU4MUNaTg?oc=5"
     }
    ],
-   "missing": "Initial trading volume and asset under management numbers"
+   "missing": "Final license issuance date and operational timeline"
   }
  ]
 }
