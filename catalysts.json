@@ -1,24 +1,114 @@
 {
- "updated": "2026-11-28T21:28:47.169344+00:00",
+ "updated": "2026-11-29T02:29:54.892752+00:00",
  "cards": [
+  {
+   "t": "World Liberty Financial Token Plunges Amid Binance Scrutiny and Wallet Outflows",
+   "type": "other",
+   "status": "ongoing",
+   "event_date": null,
+   "coins": [
+    "WLFI",
+    "ETH"
+   ],
+   "rel": "direct",
+   "b": "The Trump-backed World Liberty Financial token plummeted over 50% to record lows following Binance scrutiny over futures closures, large ETH wallet outflows, and calls for delisting by Justin Sun.",
+   "per": {
+    "WLFI": "Plunged over 50% to record lows amid controversy and exchange scrutiny.",
+    "ETH": "Large outflows tracked from a wallet linked to World Liberty Financial during the token price drop."
+   },
+   "direction": "negative",
+   "quality": 93,
+   "label": "NEGATIVE CATALYST",
+   "parts": {
+    "credibility": 21,
+    "relevance": 25,
+    "impact": 20,
+    "novelty": 15,
+    "timing": 12
+   },
+   "impact": 9,
+   "s": "building",
+   "c": "high",
+   "sources": [
+    {
+     "name": "CNBC",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbmJxbHd5UnRjMURSQ2hqd3dKLTBneEc5eXJXaVA4Q3E5dWE3OFhsNGVCZ3pDdWVWcmpxLUtzSVg0ZnVZQ2VhLV9jUWw4UFNOZHAzcVJhcWgyY1c5V1U0cEFfTjYxWkNORkJvVEowc2VRR2sxa28xcjhHZUlhTFRldNIBhgFBVV95cUxPbktWU0M1eDdxVzFQTi13WWhVOTQyRzZwUGxLblRGRWo3OGYzVWo0ZEpjeHJ1MmFQQUk2U0thODZSM2FqRGxoLUpmd19xUndhYXpabHozbkRDYTRvYjZVX1RqMVFCWUxTZzdCMVhhYnRmZVJvbU9VVWJuUWR5WVFXbkJ4NzJUUQ?oc=5"
+    },
+    {
+     "name": "Investing.com",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNFZGaHpoN2x6UGo0MDVnNnJIMTJUa1RnWlMtLXpYbFpiNEFjeTY0ZWlUV2FEZVJDeUU5Z0xpbV9oNnV0dWdReE9OcU8zaE1iZV80RjN1eGVqeWp6TGMxMUZLUkh4cWNzM1ZfUGZkS2ZqLTY1YlFfbW5mM29aUjhyZEtRajRoS0JCTHRMZG5CVF9zZ1hMaWFDT0UwUzZsbFpSSnVlVHNtZ01USEZKYU1URlpKSEwzZEhnWWM3WlQ4YnNGVEk0TnlCdFBn?oc=5"
+    },
+    {
+     "name": "Blockonomi",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWGh2bDFnTHkzbDFIeW9iWC11VjVsZmxDTnZpdEhoQl83Q2VoWlNXdW1lSVZGZ29pLVBUQ0xqaHlpUmJ5U0U1MUlmWXdvSW5iTHdYbG9uUGozSnpLZlRXNlJHY1JNOGtaRFFUSGdYaG9jakJLTTliakVSeWxfQXBHZGVPbDNTM045TmJ1ZTBR?oc=5"
+    },
+    {
+     "name": "coindesk.com",
+     "url": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50"
+    }
+   ],
+   "missing": "Official response details from Binance regarding the futures closure"
+  },
+  {
+   "t": "Fidelity Files for Spot Chainlink ETF",
+   "type": "etf",
+   "status": "officially_announced",
+   "event_date": null,
+   "coins": [
+    "LINK"
+   ],
+   "rel": "direct",
+   "b": "Fidelity has filed an S-1 with the SEC to launch a spot Chainlink ETF on Nasdaq, marking its third crypto fund filing. The fund, ticker FLNK, will not stake its holdings.",
+   "per": {
+    "LINK": "Fidelity filed an S-1 registration for a spot Chainlink ETF on Nasdaq."
+   },
+   "direction": "positive",
+   "quality": 87,
+   "label": "STRONG CATALYST",
+   "parts": {
+    "credibility": 12,
+    "relevance": 25,
+    "impact": 20,
+    "novelty": 15,
+    "timing": 15
+   },
+   "impact": 9,
+   "s": "building",
+   "c": "high",
+   "sources": [
+    {
+     "name": "Cryptonews",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5oY29vT3RRR1pNejhvR0FWWU82U1kzMHEwbm84ZEdUUUhsSjdNYVAwd3IxMTBMNzJod1FmUDREQVVfRHdSY2VBazlTcjFSY1lxOVFLVktNcFJ6RWg0bHB4SDhULWtrcjNpM2taTkVWeEx5U3BWR3NjdS1jUDk?oc=5"
+    },
+    {
+     "name": "Coinpaper",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU0NKUFNIaHJJODI5NVJFZ1lSZkpFYzlJTW1VT0tEOHFxQmNab3FYT0xJdVg5UFFlZTdqNFBPQU82eVNKTGh3RUotOUNQQnpGTlM4cGFxU3NWVmVyQjA1SnBIaVROM1BWdnFWYUNZUlo2cms2N3JFcUlKQWJQUkhNMEVFS3ZPY25fa2hGdC0tWUpUbEQ4?oc=5"
+    },
+    {
+     "name": "CryptoTicker.io",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE05Y0JkY3lwbklxcG5Jb2d2NGxFMEVQdWVORC1MZTJRQXlHSzdmdWtFSllOd3lia2RjV1VvQThvWWNZU2pURW01LUpCLXBYcHViTGJLMklFUUlXMzUwczJEV240QWVtNkVxc3NyN194Sy1pMUxR?oc=5"
+    }
+   ],
+   "missing": "Approval date from the SEC"
+  },
   {
    "t": "Franklin Templeton Adds HYPE to Crypto Index ETF",
    "type": "etf",
    "status": "confirmed_upcoming",
-   "event_date": "2026-12-01",
+   "event_date": "2025-12-01",
    "coins": [
     "HYPE"
    ],
    "rel": "direct",
-   "b": "Franklin Templeton is adding Hyperliquid's HYPE token to its crypto index ETF (EZPZ) starting December 1, 2026.",
+   "b": "Franklin Templeton is adding Hyperliquid's native HYPE token to its crypto index ETF starting December 1.",
    "per": {
-    "HYPE": "Added to Franklin Templeton's crypto index ETF EZPZ on December 1."
+    "HYPE": "Added to Franklin Templeton's crypto index ETF on Dec. 1."
    },
    "direction": "positive",
-   "quality": 88,
+   "quality": 86,
    "label": "STRONG CATALYST",
    "parts": {
-    "credibility": 21,
+    "credibility": 19,
     "relevance": 25,
     "impact": 12,
     "novelty": 15,
@@ -35,32 +125,28 @@
     {
      "name": "cointelegraph.com",
      "url": "https://cointelegraph.com/news/franklin-templeton-hype-crypto-index-etf?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-     "name": "NewsCord",
-     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONUtmZEF6VkZkSVFSXzR2aTVOWEJ2Tkg5MXJiUG81MHFjODNXY2FLcGxhdjJvQW5qMWI2c3lGS1NvbkRXQ21nRXdvRU9ZX0RSZ0Q0SzNlU1R1bWlXTks5NjQwVnZHNDlOMlZNUnd3a2o0OVlHdHJuclhrcEVFQTkzc1EwMVIyeV9ka25tSVh6TWNsaTcwYjdoYkd2bzB4a0ZtYU02NzcxM2ZxMmZIblByWkFBUlc5VllESzlSSmRCdFdwbEdwdnZmTGlZVVRCdTUzeDhiQ3F4SVVUeFByOEpTd3pXaUJZOUVqNnc?oc=5"
     }
    ],
-   "missing": "Exact AUM allocation percentage for HYPE within the index"
+   "missing": "Initial weighting of HYPE in the index ETF"
   },
   {
-   "t": "Ethereum Glamsterdam Testnet Upgrade Scheduled",
+   "t": "Ethereum Schedules Glamsterdam Testnet Launch",
    "type": "mainnet",
    "status": "confirmed_upcoming",
-   "event_date": "2026-12-15",
+   "event_date": "2025-12-15",
    "coins": [
     "ETH"
    ],
    "rel": "direct",
-   "b": "Ethereum core developers have set December 15, 2026, as the release date for the delayed Glamsterdam testnet upgrade, shipping gas changes unaltered.",
+   "b": "Ethereum has scheduled the launch of its Glamsterdam testnet for December 15, moving forward despite ongoing gas concerns.",
    "per": {
-    "ETH": "Glamsterdam testnet upgrade is scheduled for December 15."
+    "ETH": "Glamsterdam testnet scheduled for December 15 launch."
    },
    "direction": "positive",
-   "quality": 84,
+   "quality": 77,
    "label": "STRONG CATALYST",
    "parts": {
-    "credibility": 17,
+    "credibility": 10,
     "relevance": 25,
     "impact": 12,
     "novelty": 15,
@@ -71,24 +157,28 @@
    "c": "high",
    "sources": [
     {
-     "name": "decrypt.co",
-     "url": "https://decrypt.co/384104/ethereum-sets-december-15-date-for-delayed-glamsterdam-testnet-upgrade"
+     "name": "www.tmgm.com",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTURrdTZTd3d3ZVYxdEwwTjRKZDlaWWJUWk51MUlSTXV2OGNncHRHbXN2TEJQMFVodkhYbWlwOHpfT0liMEN0VDFDTGtOM0JWZlNTd08yVVB4dGwyNFZvLVFqV3AwMnVJeUdJX3hES2RPTjdwelpYR01aN09TRDBnRkRyOUFuMjR3MnE2ZUpjRXg1TUxGRlhvdTJGaGtUT0Y4ZmVQUnNhUDI2QmdwYmw3SHBXRHNpMXc2NHppdjVEeWxfOHA0NHRTdzJsYjQxbi1SUjMwM1pmbjU2Zw?oc=5"
+    },
+    {
+     "name": "Mitrade",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTVhRa0pUMjNmejE0em9LVl8taDhCVUpUcE9SVG1pNUtTYzVfZjRiSURRSWJpUF9ZTDV2UjVGakJIWERRTjIwMXA0S2JVQkFacjliNWtJTk92Zk1TVGNRRURsbW9vc2RuRmJrU1hpOFUtLUZzLUQtSEZLNk5jck1QRlpHWQ?oc=5"
     }
    ],
-   "missing": "Mainnet deployment timeline for Glamsterdam"
+   "missing": "Full list of protocol upgrades included in Glamsterdam"
   },
   {
-   "t": "Malaysia Launch of Shariah-Compliant Spot Bitcoin ETF",
+   "t": "First Shariah-Compliant Spot Bitcoin ETF Launches in Malaysia",
    "type": "etf",
    "status": "confirmed_upcoming",
-   "event_date": "2026-12-02",
+   "event_date": "2025-12-02",
    "coins": [
     "BTC"
    ],
    "rel": "direct",
-   "b": "Halogen Capital's Shariah-compliant spot Bitcoin ETF is set for its debut on Bursa Malaysia on December 2, 2026, marking the world's first such product.",
+   "b": "Halogen Capital is set to launch the world's first Shariah-compliant spot Bitcoin ETF on Bursa Malaysia on December 2.",
    "per": {
-    "BTC": "Set to be tracked by the world's first Shariah-compliant spot Bitcoin ETF on Bursa Malaysia starting December 2."
+    "BTC": "World's first Shariah-compliant spot Bitcoin ETF debuts on Bursa Malaysia."
    },
    "direction": "positive",
    "quality": 66,
@@ -121,7 +211,7 @@
      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE41elE5MGduTTd2bmdBOXNKQWxzNTN5NzRId0lWa2JQOVMwQzRwcnRjS3Awc1E0X2VVWjN3emZCQkNGU0VRUEMyc0NkQVMtVEU2N3hWeUhmbWVjX0hSQ0hhX3BJNkZBQlJEakpRaFNxZXNOSVJfZFdtYw?oc=5"
     }
    ],
-   "missing": "Initial trading volumes and exact inflows upon launch"
+   "missing": "Initial trading volume and asset under management numbers"
   }
  ]
 }
