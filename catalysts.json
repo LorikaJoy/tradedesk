@@ -1,18 +1,60 @@
 {
- "updated": "2026-11-30T09:50:20.505531+00:00",
+ "updated": "2026-11-30T23:03:41.288109+00:00",
  "cards": [
   {
-   "t": "Blur Delisting from South Korean Exchanges",
+   "t": "Galaxy Digital Leads $103M Deal to Unfreeze Sky stUSDS Pool",
+   "type": "treasury",
+   "status": "officially_announced",
+   "event_date": null,
+   "coins": [
+    "SKY"
+   ],
+   "rel": "direct",
+   "b": "Galaxy Digital is leading a $103 million investor group to acquire SKY tokens, utilizing $69 million to repay founder Rune Christensen's stUSDS debt and unfreeze the lending pool. The acquired tokens are subject to a lockup starting in September 2027.",
+   "per": {
+    "SKY": "Subject to a $103M investor buyout led by Galaxy to clear debt and resolve stUSDS liquidity freezes."
+   },
+   "direction": "positive",
+   "quality": 96,
+   "label": "STRONG CATALYST",
+   "parts": {
+    "credibility": 21,
+    "relevance": 25,
+    "impact": 20,
+    "novelty": 15,
+    "timing": 15
+   },
+   "impact": 10,
+   "s": "building",
+   "c": "high",
+   "sources": [
+    {
+     "name": "coindesk.com",
+     "url": "https://www.coindesk.com/business/2026/11/30/galaxy-digital-leads-usd103-million-deal-to-help-unfreeze-sky-s-stusds-lending-pool"
+    },
+    {
+     "name": "cointelegraph.com",
+     "url": "https://cointelegraph.com/news/galaxy-leads-103m-sky-token-deal-to-repay-sky-co-founders-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+     "name": "theblock.co",
+     "url": "https://www.theblock.co/news/defi/2026-11-30-galaxy-led-investors-agree-buy-103-million-sky-replenish-stusds-pool-448105"
+    }
+   ],
+   "missing": "Precise execution hour for the settlement completion."
+  },
+  {
+   "t": "Upbit and Bithumb to Delist BLUR",
    "type": "delisting",
-   "status": "confirmed_upcoming",
+   "status": "officially_announced",
    "event_date": null,
    "coins": [
     "BLUR"
    ],
    "rel": "direct",
-   "b": "South Korean crypto exchanges Upbit and Bithumb have announced they will delist the Blur token.",
+   "b": "South Korean exchanges Upbit and Bithumb have announced plans to delist the BLUR token. This trading exit is expected to severely impact liquidity and access for BLUR in the South Korean market.",
    "per": {
-    "BLUR": "Likely to face significant downward pressure and decreased liquidity due to the loss of major South Korean exchange support."
+    "BLUR": "Facing removal from major South Korean exchanges Upbit and Bithumb, threatening local liquidity."
    },
    "direction": "negative",
    "quality": 87,
@@ -41,20 +83,62 @@
      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1zSVdFbXBuT2E0cTlGX1dHNmRzWHhTZHlkY2xhWHduQ19wZURkeGlhazJuQVpuQ1NHLVB2U3lLS0Y3VWxNV0dBeFBfNjc0WGo5YlpzT1g3ZkE?oc=5"
     }
    ],
-   "missing": "Specific delisting date"
+   "missing": "Exact date and time of the delisting execution."
   },
   {
-   "t": "XRP Ledger Lending System Activation",
+   "t": "Hyperliquid Added to Franklin Templeton Crypto Index ETF",
+   "type": "etf",
+   "status": "confirmed_upcoming",
+   "event_date": "2026-12-01",
+   "coins": [
+    "HYPE"
+   ],
+   "rel": "direct",
+   "b": "Asset manager Franklin Templeton is adding HYPE to its crypto index ETF effective December 1, 2026. The inclusion introduces institutional backing from a $1.8 trillion asset manager to the token.",
+   "per": {
+    "HYPE": "Set to join Franklin Templeton's crypto index ETF on December 1, bringing institutional exposure."
+   },
+   "direction": "positive",
+   "quality": 87,
+   "label": "STRONG CATALYST",
+   "parts": {
+    "credibility": 12,
+    "relevance": 25,
+    "impact": 20,
+    "novelty": 15,
+    "timing": 15
+   },
+   "impact": 9,
+   "s": "building",
+   "c": "high",
+   "sources": [
+    {
+     "name": "Cryptonews.net",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBid0pkUW1pUXFTXzN6YTRaX1BwTDBCQ2sydURnN205R1p5V2ViTk5XSjhvc0lGODYzSk1aSUdpREVNOUdEWENiekZxaWlCbU4tQ0Y2ZGE3SFpwZw?oc=5"
+    },
+    {
+     "name": "KuCoin",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNU1R4YjkwbnpqMWJWemEzZzVscTBnZUd3bWFSM2NNRVl1NHNWRHBnQVB1MUUyRWphMDFOOW5EanJlb3dYMHFZeTVxSHpvSFZnUlZsT3pwM2tqa2F5UjkwbkdaM1FvQTZRZ190Umh6a0dsSWpqQmx5b2Fmc0xsNHVCeGdnU0NMNDZ0MmxhMElZYkt0aDM3dGNN?oc=5"
+    },
+    {
+     "name": "CryptoTicker.io",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONkFoRkNNUWFkbGpLTTFvWjY4ZFd2U0VlREJVelRqYWVwMUxKSG9SVVNQX3ZPNExudVNnVy1DdkljRmdwNHV2OWJ3MEh5VWxUNTBDclBPbTlLbHptM2hXTDA4WDAzbVh2X3dKZV9jUkdIX3lHUE5jMndheWt1ckNzbkt3?oc=5"
+    }
+   ],
+   "missing": "Full list of other potential constituents added alongside HYPE."
+  },
+  {
+   "t": "XRP Ledger Adopts Lending Protocol Upgrade",
    "type": "mainnet",
-   "status": "officially_announced",
+   "status": "confirmed_upcoming",
    "event_date": null,
    "coins": [
     "XRP"
    ],
    "rel": "direct",
-   "b": "The XRP Ledger has cleared the necessary validator votes to implement a new lending system that allows XRP holders to earn interest by funding loans.",
+   "b": "Voters have approved a new lending system for the XRP Ledger, enabling XRP and stablecoin holders to fund off-chain vetted business loans. The feature brings new utility and interest payment mechanisms directly to the network.",
    "per": {
-    "XRP": "The ability to lend tokens for interest may increase utility and long-term holding demand."
+    "XRP": "Gains a native lending system upgrade allowing token holders to fund vetted business loans."
    },
    "direction": "positive",
    "quality": 86,
@@ -71,34 +155,34 @@
    "c": "high",
    "sources": [
     {
-     "name": "ad-hoc-news.de",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWDhVekQwZ3lJODRKWnlubVpBNDZ3U1VQQWNUYkZCclVLRjBOZ2JHNWlKYktVMTlaTkg0SFRsN0wxV3J4dnZ4RVhsSll2SUpMRTkyMUN5UHZmQVlIYjdNMVFqa3lwV2N2ajUxX3dIZkNZMzRYOWlSV0tadVFCX0twVTh0Njc5VXpfZ3VHXzZtREhjbGExSHlzaU5seERRLWMwVXJjbnVuVTg4Z2lWdUw0ajNiRDBDSTZua01TQ1F4WHRDWWJ6N0VlN2t1RnRIR0tPZEFWNS1vc0Q?oc=5"
+     "name": "TradingNEWS",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPajBzeHhJZkhWNm9RYWN5ek9GczJJTko0dE1KRDFJSm14R2pRTU9kbTE5LUNMT1lKMUItUGZYeGhUNlNhQjdhT1lvc0tYWi1MNHZiMkY5M1h1WjVwMnRtdW9Zb2o2cG10UXgwTG1DMHlwcTNjcHZ0ZTMwYVZGZGNEbjh5RGVEUmZRdUtkNHFzVExjd1FwelRCM3ZsSnctbUIxMTlJODBZd1VLSDZMQTQzdUpHS2tFc0NMQ0JyZW1BUGVHWXFpdEE?oc=5"
     },
     {
      "name": "coindesk.com",
      "url": "https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger"
     }
    ],
-   "missing": "Exact activation date"
+   "missing": "Exact rollout block height or timestamp for activation."
   },
   {
-   "t": "Binance Hong Kong Stock/ETF Launch",
-   "type": "listing",
+   "t": "ZetaChain Migration and Coinbase Snapshot in December",
+   "type": "mainnet",
    "status": "confirmed_upcoming",
    "event_date": "2026-12-01",
    "coins": [
-    "USDC"
+    "ZETA"
    ],
    "rel": "direct",
-   "b": "Binance is launching support for trading over 1,000 Hong Kong-listed securities and ETFs using USDC.",
+   "b": "ZetaChain is undergoing a network migration in December, prompting Coinbase to institute trading halts and snapshots. Users holding tokens on supported platforms must prepare for temporary access restrictions.",
    "per": {
-    "USDC": "Will be used as the base currency for the new Hong Kong stock trading product."
+    "ZETA": "Experiencing a migration event in December with exchange halts and snapshots on Coinbase."
    },
-   "direction": "positive",
-   "quality": 79,
+   "direction": "neutral",
+   "quality": 75,
    "label": "STRONG CATALYST",
    "parts": {
-    "credibility": 12,
+    "credibility": 8,
     "relevance": 25,
     "impact": 12,
     "novelty": 15,
@@ -109,69 +193,11 @@
    "c": "high",
    "sources": [
     {
-     "name": "The Defiant",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVjByZlkyeUdubXlod1pUSHZNWEN4XzZLRU9zNkxkVHR0cHdoN2ZVVVZ6VF9wWEdwcmtuOGlPR1BORkVMcTJxc2pHNnRNQnhuYU1XUGNCSlR2MHBPNm1MNHR5Umt0UTVnMEl4dUNHQ3RvTEx5WE9WeTVnT0d3VVhwbkZSeElUQkhkcDdjWUtvaTNaNHNlYUJKUkxUcEdTRDdlM0VpU3pSWQ?oc=5"
-    },
-    {
-     "name": "www.tokenpost.com",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5NZWJxeWNfSWpaXzMzLWlfWjJhZmEwMi1WUUZPMWFxNUtjUWxmR1FRRzlLaHNNWnRsUGtBVlJ6MjVCUE4zMXI4Sm5iMUtOdFVkME53bmh0V3o?oc=5"
-    },
-    {
-     "name": "Blockchain News",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeGJkYUQ0VmlmU0ZjeEFIQWdoZDRVNmhGTmNBN1FmVll5RDlIQ1RkeFFtZktoMWFQaUVFb04yMHpLZ3NQNWhKaUZBVk9FdlFzQzloYXhia1lXbTNKTV9HR1pHSnlFZDRNRnpsaGVpNzhiQVBMOHlobmVEcWJjeFZEdg?oc=5"
-    },
-    {
-     "name": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQXzN0cG5iaWNUZ0luRWhmX3NSRlJFRlRyMFhQS3RtNWlwVEFvMWJocmpEak1JQlFvU0hpWFpmYWtBTzJBejdsajJhUndZeUhTU1RER0pucFQ1ZE9RMEIzdVJKYzFvRzUzb0o3MWtEQWxoVVJQR0lDcUYxN3NzNENjb2xkZEZuYlFXYTZUUklHdUFsNjVJTzJfdnJBMXNMejV6QTBnb0REY3JCTF9iVUo1ZnBVVGlyVnVNVC1qTXJTVkZ3bmJuXzJPWmpiNHgxRzNUanBV?oc=5"
+     "name": "CryptoTicker.io",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQX2dCRllBaGZkaVdfR2Y0cnBxZXE4ZUFKNFlUemhoaWZhbjZ1X2FDOTVfS0NTekoxOW94SmxvSHM2MGpqNTREVUlXZk9EanZERXp6S0J0RWQwdmdfNVVIa0RsOERDbXFDOUxCbVlnOWR2eVQ3N0lka3VqakhNSzhfNG1Ua3pSMWNa?oc=5"
     }
    ],
-   "missing": "None"
-  },
-  {
-   "t": "Franklin Templeton Adds HYPE to Crypto Index ETF",
-   "type": "etf",
-   "status": "confirmed_upcoming",
-   "event_date": "2026-12-01",
-   "coins": [
-    "HYPE"
-   ],
-   "rel": "direct",
-   "b": "Franklin Templeton is expanding its EZPZ crypto index ETF to include Hyperliquid (HYPE) as its 8th asset.",
-   "per": {
-    "HYPE": "Inclusion in a major asset manager's ETF provides institutional legitimacy and potential buying pressure."
-   },
-   "direction": "positive",
-   "quality": 79,
-   "label": "STRONG CATALYST",
-   "parts": {
-    "credibility": 12,
-    "relevance": 25,
-    "impact": 12,
-    "novelty": 15,
-    "timing": 15
-   },
-   "impact": 8,
-   "s": "building",
-   "c": "high",
-   "sources": [
-    {
-     "name": "Cryptonews.net",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBid0pkUW1pUXFTXzN6YTRaX1BwTDBCQ2sydURnN205R1p5V2ViTk5XSjhvc0lGODYzSk1aSUdpREVNOUdEWENiekZxaWlCbU4tQ0Y2ZGE3SFpwZw?oc=5"
-    },
-    {
-     "name": "CoinMarketCap",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ud2hwbi15bW5UQ0F5a1lJcGRaWWlHRlExOHJJamlJS05NWDM0TEtPem1OWWdLSXhzeEsxVW91VDJ2TkxGc0R4OEtZdExLT2p0eWFreVpOQi1zYmo2Rl9PM0xKV1p2c3U0Tk1TbUVQMHo?oc=5"
-    },
-    {
-     "name": "Cryptonews",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPUUFwOHcwbmtnaEZ5WFBmUS13eWR2NllFbUZTWVlMSi1KYVlXaTNGRDNEbjRrUE9kY2xFVmtSam05dE5XZHpFRnNlSWU3RUpvdTVYbWxHUUFuM21PbmEtRFpaT3RqUHQ1TnRGbTBB?oc=5"
-    },
-    {
-     "name": "FXStreet",
-     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNcldRa3piNGg0QVprdkVocFJ1bFItQk5pNk1mTXNuc2dvcDhqeGhKd0pXdEo2YTVSeHhoLS1XLVBPdHd3N3VrNWUtUmJsYzRMZ2I2WmlTR1M2UERqalhxTHdpWEpoNWM5dThhZldnZzZBSDJ4SEc5VmRVRzZkeTdIa0RCRVE2TVRUcGhIT21wbGlLbTZlNm9FYXItYnJ0anhLaDlUWFlETzgwQXFGTjgtaVV3NG9DSGd4SkpnOThHem1LUUF1alBmanhXa2pydE9TU010SHEtWEZGUUxkcjBLQUlBeDIyLWpoaGl1WnotRQ?oc=5"
-    }
-   ],
-   "missing": "None"
+   "missing": "Exact dates for the snapshot and duration of the Coinbase halt."
   }
  ]
 }
