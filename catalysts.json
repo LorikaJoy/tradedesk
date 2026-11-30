@@ -1,56 +1,98 @@
 {
- "updated": "2026-11-30T01:10:41.252955+00:00",
+ "updated": "2026-11-30T09:50:20.505531+00:00",
  "cards": [
   {
-   "t": "Justin Sun Calls for Exchanges to Delist WLFI",
+   "t": "Blur Delisting from South Korean Exchanges",
    "type": "delisting",
-   "status": "ongoing",
+   "status": "confirmed_upcoming",
    "event_date": null,
    "coins": [
-    "WLFI"
+    "BLUR"
    ],
    "rel": "direct",
-   "b": "Justin Sun has called for exchanges to delist the Trump-backed World Liberty Financial (WLFI) token, issue warnings, and restrict deposits following a steep price crash and a public dispute with Binance.",
+   "b": "South Korean crypto exchanges Upbit and Bithumb have announced they will delist the Blur token.",
    "per": {
-    "WLFI": "Token faces severe selling pressure, depegging concerns on its USD1 stablecoin, and calls for exchange delistings."
+    "BLUR": "Likely to face significant downward pressure and decreased liquidity due to the loss of major South Korean exchange support."
    },
    "direction": "negative",
-   "quality": 91,
+   "quality": 87,
    "label": "NEGATIVE CATALYST",
    "parts": {
-    "credibility": 19,
+    "credibility": 12,
     "relevance": 25,
     "impact": 20,
     "novelty": 15,
-    "timing": 12
+    "timing": 15
    },
    "impact": 9,
    "s": "building",
    "c": "high",
    "sources": [
     {
-     "name": "cointelegraph.com",
-     "url": "https://cointelegraph.com/news/justin-sun-calls-for-trump-family-linked-wlfi-token-to-be-delisted?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+     "name": "The Defiant",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSzBFTWR3UzlvTnRFalN0RjF0NzFOclAweThmWGxBdGZxRndkN003Ml9WQy1UM1RiWEdhT3daY0NNNDlCbmwza3FEWmpRN0ttWndyUkcwNjQ4XzhEZTJ1Q1ZtM19lSHRYTUpZbUxrb0dNVXBTbXRuT2NoUkFHT2luc0tMQWlDRXNzX3c?oc=5"
     },
     {
-     "name": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWE5yYUE3c0J5ZVJfQ0d2dERLNld4UjRtWWY5UmZFS1dGeXBneS05TEN1b0RsbU85dGt6SDBQVWJ3LVNFYzIzNmJZbDBZZk9iNFA1ODVmNlVVWU92VzFmZkFvMEwzRnR1dkFPSVJlVk55OHRMOFVlajhCak13MlBvMkJRWkQ3cjBUVGFndE1qYXptaFRWNDNqWUZiblR4Z1E?oc=5"
+     "name": "CoinGabbar",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZ3FqNG9QNzhwMzZnYkxZbjd6Q0VrYm5fYUF4cHFEZ3lSZnR2cDRkVks2dDB0VGNDdWx6aUVZbXB3RUZhT2Z0VG5UZDVHOVU3Z1ZSZm5fOXp5aGw0a3NJYVhQWldoYTVJeWtfeXdadTI1cldoSk4tbExCSzBLdGItNzBpYVViNlRN?oc=5"
+    },
+    {
+     "name": "www.tokenpost.com",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1zSVdFbXBuT2E0cTlGX1dHNmRzWHhTZHlkY2xhWHduQ19wZURkeGlhazJuQVpuQ1NHLVB2U3lLS0Y3VWxNV0dBeFBfNjc0WGo5YlpzT1g3ZkE?oc=5"
     }
    ],
-   "missing": "Whether any specific exchange will act on the delisting request."
+   "missing": "Specific delisting date"
   },
   {
-   "t": "Franklin Templeton Adds Hyperliquid (HYPE) to EZPZ ETF",
-   "type": "etf",
-   "status": "confirmed_upcoming",
-   "event_date": "2025-12-01",
+   "t": "XRP Ledger Lending System Activation",
+   "type": "mainnet",
+   "status": "officially_announced",
+   "event_date": null,
    "coins": [
-    "HYPE"
+    "XRP"
    ],
    "rel": "direct",
-   "b": "Franklin Templeton is adding Hyperliquid's HYPE as its 8th asset to the EZPZ ETF on December 1.",
+   "b": "The XRP Ledger has cleared the necessary validator votes to implement a new lending system that allows XRP holders to earn interest by funding loans.",
    "per": {
-    "HYPE": "Inclusion in Franklin Templeton's EZPZ ETF expands institutional access starting December 1."
+    "XRP": "The ability to lend tokens for interest may increase utility and long-term holding demand."
+   },
+   "direction": "positive",
+   "quality": 86,
+   "label": "STRONG CATALYST",
+   "parts": {
+    "credibility": 19,
+    "relevance": 25,
+    "impact": 12,
+    "novelty": 15,
+    "timing": 15
+   },
+   "impact": 9,
+   "s": "building",
+   "c": "high",
+   "sources": [
+    {
+     "name": "ad-hoc-news.de",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWDhVekQwZ3lJODRKWnlubVpBNDZ3U1VQQWNUYkZCclVLRjBOZ2JHNWlKYktVMTlaTkg0SFRsN0wxV3J4dnZ4RVhsSll2SUpMRTkyMUN5UHZmQVlIYjdNMVFqa3lwV2N2ajUxX3dIZkNZMzRYOWlSV0tadVFCX0twVTh0Njc5VXpfZ3VHXzZtREhjbGExSHlzaU5seERRLWMwVXJjbnVuVTg4Z2lWdUw0ajNiRDBDSTZua01TQ1F4WHRDWWJ6N0VlN2t1RnRIR0tPZEFWNS1vc0Q?oc=5"
+    },
+    {
+     "name": "coindesk.com",
+     "url": "https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger"
+    }
+   ],
+   "missing": "Exact activation date"
+  },
+  {
+   "t": "Binance Hong Kong Stock/ETF Launch",
+   "type": "listing",
+   "status": "confirmed_upcoming",
+   "event_date": "2026-12-01",
+   "coins": [
+    "USDC"
+   ],
+   "rel": "direct",
+   "b": "Binance is launching support for trading over 1,000 Hong Kong-listed securities and ETFs using USDC.",
+   "per": {
+    "USDC": "Will be used as the base currency for the new Hong Kong stock trading product."
    },
    "direction": "positive",
    "quality": 79,
@@ -67,6 +109,56 @@
    "c": "high",
    "sources": [
     {
+     "name": "The Defiant",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVjByZlkyeUdubXlod1pUSHZNWEN4XzZLRU9zNkxkVHR0cHdoN2ZVVVZ6VF9wWEdwcmtuOGlPR1BORkVMcTJxc2pHNnRNQnhuYU1XUGNCSlR2MHBPNm1MNHR5Umt0UTVnMEl4dUNHQ3RvTEx5WE9WeTVnT0d3VVhwbkZSeElUQkhkcDdjWUtvaTNaNHNlYUJKUkxUcEdTRDdlM0VpU3pSWQ?oc=5"
+    },
+    {
+     "name": "www.tokenpost.com",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5NZWJxeWNfSWpaXzMzLWlfWjJhZmEwMi1WUUZPMWFxNUtjUWxmR1FRRzlLaHNNWnRsUGtBVlJ6MjVCUE4zMXI4Sm5iMUtOdFVkME53bmh0V3o?oc=5"
+    },
+    {
+     "name": "Blockchain News",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeGJkYUQ0VmlmU0ZjeEFIQWdoZDRVNmhGTmNBN1FmVll5RDlIQ1RkeFFtZktoMWFQaUVFb04yMHpLZ3NQNWhKaUZBVk9FdlFzQzloYXhia1lXbTNKTV9HR1pHSnlFZDRNRnpsaGVpNzhiQVBMOHlobmVEcWJjeFZEdg?oc=5"
+    },
+    {
+     "name": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQXzN0cG5iaWNUZ0luRWhmX3NSRlJFRlRyMFhQS3RtNWlwVEFvMWJocmpEak1JQlFvU0hpWFpmYWtBTzJBejdsajJhUndZeUhTU1RER0pucFQ1ZE9RMEIzdVJKYzFvRzUzb0o3MWtEQWxoVVJQR0lDcUYxN3NzNENjb2xkZEZuYlFXYTZUUklHdUFsNjVJTzJfdnJBMXNMejV6QTBnb0REY3JCTF9iVUo1ZnBVVGlyVnVNVC1qTXJTVkZ3bmJuXzJPWmpiNHgxRzNUanBV?oc=5"
+    }
+   ],
+   "missing": "None"
+  },
+  {
+   "t": "Franklin Templeton Adds HYPE to Crypto Index ETF",
+   "type": "etf",
+   "status": "confirmed_upcoming",
+   "event_date": "2026-12-01",
+   "coins": [
+    "HYPE"
+   ],
+   "rel": "direct",
+   "b": "Franklin Templeton is expanding its EZPZ crypto index ETF to include Hyperliquid (HYPE) as its 8th asset.",
+   "per": {
+    "HYPE": "Inclusion in a major asset manager's ETF provides institutional legitimacy and potential buying pressure."
+   },
+   "direction": "positive",
+   "quality": 79,
+   "label": "STRONG CATALYST",
+   "parts": {
+    "credibility": 12,
+    "relevance": 25,
+    "impact": 12,
+    "novelty": 15,
+    "timing": 15
+   },
+   "impact": 8,
+   "s": "building",
+   "c": "high",
+   "sources": [
+    {
+     "name": "Cryptonews.net",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBid0pkUW1pUXFTXzN6YTRaX1BwTDBCQ2sydURnN205R1p5V2ViTk5XSjhvc0lGODYzSk1aSUdpREVNOUdEWENiekZxaWlCbU4tQ0Y2ZGE3SFpwZw?oc=5"
+    },
+    {
      "name": "CoinMarketCap",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ud2hwbi15bW5UQ0F5a1lJcGRaWWlHRlExOHJJamlJS05NWDM0TEtPem1OWWdLSXhzeEsxVW91VDJ2TkxGc0R4OEtZdExLT2p0eWFreVpOQi1zYmo2Rl9PM0xKV1p2c3U0Tk1TbUVQMHo?oc=5"
     },
@@ -75,53 +167,11 @@
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPUUFwOHcwbmtnaEZ5WFBmUS13eWR2NllFbUZTWVlMSi1KYVlXaTNGRDNEbjRrUE9kY2xFVmtSam05dE5XZHpFRnNlSWU3RUpvdTVYbWxHUUFuM21PbmEtRFpaT3RqUHQ1TnRGbTBB?oc=5"
     },
     {
-     "name": "grafa.com",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQU0Y3UmNKWUl2Tzl1UTI1Z2RaUVk3OFFtN3NDQmFNbEd6T0ZJUENiVHJ4LWgtTDItLUZyNjh0enlTem03RkVnSDZFeUp0UDhybUJ4YWRSSG1ZYVVsNXlFRkdXeU02ODFvQmw2SC1hOGRpZE5EOTgwV2NkSTN0T3dUWXBDTDRBeTBIVzdGVg?oc=5"
-    },
-    {
-     "name": "ValueWalk",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5vdnRGSHdvenhmNzBHRDBhSURRSXZOcUtWbDkxbWhyNUN2ZTBuUDRlaEU5QTBWdGdJNFpXYUw1ZlIwRXQyc1l3a21BeFh6NndlY0s0MFFBMnYzVWRvSFpuX0Z2U21RQi1ZLXNqbUFBOXBSaU0?oc=5"
+     "name": "FXStreet",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNcldRa3piNGg0QVprdkVocFJ1bFItQk5pNk1mTXNuc2dvcDhqeGhKd0pXdEo2YTVSeHhoLS1XLVBPdHd3N3VrNWUtUmJsYzRMZ2I2WmlTR1M2UERqalhxTHdpWEpoNWM5dThhZldnZzZBSDJ4SEc5VmRVRzZkeTdIa0RCRVE2TVRUcGhIT21wbGlLbTZlNm9FYXItYnJ0anhLaDlUWFlETzgwQXFGTjgtaVV3NG9DSGd4SkpnOThHem1LUUF1alBmanhXa2pydE9TU010SHEtWEZGUUxkcjBLQUlBeDIyLWpoaGl1WnotRQ?oc=5"
     }
    ],
-   "missing": "Exact launch time and initial weighting amount."
-  },
-  {
-   "t": "XRPL Lending Amendment Clears Validator Approval Threshold",
-   "type": "mainnet",
-   "status": "confirmed_upcoming",
-   "event_date": null,
-   "coins": [
-    "XRP"
-   ],
-   "rel": "direct",
-   "b": "The XRP Ledger Lending Amendment has cleared the validator approval threshold, introducing native lending capabilities to the network.",
-   "per": {
-    "XRP": "Validator approval of the lending amendment brings native lending utility to the ledger."
-   },
-   "direction": "positive",
-   "quality": 64,
-   "label": "MODERATE CATALYST",
-   "parts": {
-    "credibility": 10,
-    "relevance": 12,
-    "impact": 12,
-    "novelty": 15,
-    "timing": 15
-   },
-   "impact": 6,
-   "s": "building",
-   "c": "medium",
-   "sources": [
-    {
-     "name": "ad-hoc-news.de",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWDhVekQwZ3lJODRKWnlubVpBNDZ3U1VQQWNUYkZCclVLRjBOZ2JHNWlKYktVMTlaTkg0SFRsN0wxV3J4dnZ4RVhsSll2SUpMRTkyMUN5UHZmQVlIYjdNMVFqa3lwV2N2ajUxX3dIZkNZMzRYOWlSV0tadVFCX0twVTh0Njc5VXpfZ3VHXzZtREhjbGExSHlzaU5seERRLWMwVXJjbnVuVTg4Z2lWdUw0ajNiRDBDSTZua01TQ1F4WHRDWWJ6N0VlN2t1RnRIR0tPZEFWNS1vc0Q?oc=5"
-    },
-    {
-     "name": "www.tokenpost.com",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXSU5qbnphQktyTkRvdzB1T1J2ZTZfemhBd1E2NnFFZk5xQTRYTHVlWklQbXpNZXRrU3RsRUVNcVBHYzNHRGFIbVlfZ3R6c0Facmctc1VsN3hkaUk?oc=5"
-    }
-   ],
-   "missing": "Exact activation block or enforcement timestamp."
+   "missing": "None"
   }
  ]
 }
