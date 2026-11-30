@@ -1,28 +1,24 @@
 {
- "updated": "2026-11-29T18:58:28.680019+00:00",
+ "updated": "2026-11-30T01:10:41.252955+00:00",
  "cards": [
   {
-   "t": "World Liberty Financial Token Plunges Amid Loan Repayments and Binance Dispute",
-   "type": "other",
+   "t": "Justin Sun Calls for Exchanges to Delist WLFI",
+   "type": "delisting",
    "status": "ongoing",
    "event_date": null,
    "coins": [
-    "WLFI",
-    "ETH",
-    "USD1"
+    "WLFI"
    ],
    "rel": "direct",
-   "b": "World Liberty Financial's WLFI token crashed over 50% and its USD1 stablecoin depegged as the project sold millions in Ethereum to repay debt and sparred with Binance over futures closures and exchange listings.",
+   "b": "Justin Sun has called for exchanges to delist the Trump-backed World Liberty Financial (WLFI) token, issue warnings, and restrict deposits following a steep price crash and a public dispute with Binance.",
    "per": {
-    "WLFI": "Plunged over 50% to record lows amid loan defense maneuvers and exchange controversies.",
-    "ETH": "Sold off by project wallets to repay debt and lower liquidation risk.",
-    "USD1": "Depegged from the dollar down to around $0.94 - $0.96."
+    "WLFI": "Token faces severe selling pressure, depegging concerns on its USD1 stablecoin, and calls for exchange delistings."
    },
    "direction": "negative",
-   "quality": 93,
+   "quality": 91,
    "label": "NEGATIVE CATALYST",
    "parts": {
-    "credibility": 21,
+    "credibility": 19,
     "relevance": 25,
     "impact": 20,
     "novelty": 15,
@@ -33,26 +29,18 @@
    "c": "high",
    "sources": [
     {
-     "name": "CNBC",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbmJxbHd5UnRjMURSQ2hqd3dKLTBneEc5eXJXaVA4Q3E5dWE3OFhsNGVCZ3pDdWVWcmpxLUtzSVg0ZnVZQ2VhLV9jUWw4UFNOZHAzcVJhcWgyY1c5V1U0cEFfTjYxWkNORkJvVEowc2VRR2sxa28xcjhHZUlhTFRldNIBhgFBVV95cUxPbktWU0M1eDdxVzFQTi13WWhVOTQyRzZwUGxLblRGRWo3OGYzVWo0ZEpjeHJ1MmFQQUk2U0thODZSM2FqRGxoLUpmd19xUndhYXpabHozbkRDYTRvYjZVX1RqMVFCWUxTZzdCMVhhYnRmZVJvbU9VVWJuUWR5WVFXbkJ4NzJUUQ?oc=5"
-    },
-    {
-     "name": "coindesk.com",
-     "url": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50"
-    },
-    {
-     "name": "theblock.co",
-     "url": "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602"
+     "name": "cointelegraph.com",
+     "url": "https://cointelegraph.com/news/justin-sun-calls-for-trump-family-linked-wlfi-token-to-be-delisted?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
      "name": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQR0k2LWY5T21IRlk3aVI0S3R0cnJ3bWFPVjRqWkJWZng2YjlHRVBZeFo3S2VsOWQ2M2x5TXNrYkRJM0djR1RkNDl1QVZzUEs3VU4wbnlmVmZ0TlU3V0RYcVBtOVlQYTkxQkNKd3VQendpOVNiUlFlSDZyb0FtQXo5UXgySjNTYnBVYWRmMXhMUGhWMUtYRHR6czNlM3c4dw?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWE5yYUE3c0J5ZVJfQ0d2dERLNld4UjRtWWY5UmZFS1dGeXBneS05TEN1b0RsbU85dGt6SDBQVWJ3LVNFYzIzNmJZbDBZZk9iNFA1ODVmNlVVWU92VzFmZkFvMEwzRnR1dkFPSVJlVk55OHRMOFVlajhCak13MlBvMkJRWkQ3cjBUVGFndE1qYXptaFRWNDNqWUZiblR4Z1E?oc=5"
     }
    ],
-   "missing": "Full accounting of remaining wallet reserves."
+   "missing": "Whether any specific exchange will act on the delisting request."
   },
   {
-   "t": "Franklin Templeton Adds HYPE to EZPZ ETF",
+   "t": "Franklin Templeton Adds Hyperliquid (HYPE) to EZPZ ETF",
    "type": "etf",
    "status": "confirmed_upcoming",
    "event_date": "2025-12-01",
@@ -60,21 +48,21 @@
     "HYPE"
    ],
    "rel": "direct",
-   "b": "Franklin Templeton is adding Hyperliquid's HYPE as the 8th asset to its EZPZ ETF on December 1, prompting a price rebound.",
+   "b": "Franklin Templeton is adding Hyperliquid's HYPE as its 8th asset to the EZPZ ETF on December 1.",
    "per": {
-    "HYPE": "Inclusion in Franklin Templeton's EZPZ ETF scheduled for December 1."
+    "HYPE": "Inclusion in Franklin Templeton's EZPZ ETF expands institutional access starting December 1."
    },
    "direction": "positive",
-   "quality": 87,
+   "quality": 79,
    "label": "STRONG CATALYST",
    "parts": {
     "credibility": 12,
     "relevance": 25,
-    "impact": 20,
+    "impact": 12,
     "novelty": 15,
     "timing": 15
    },
-   "impact": 9,
+   "impact": 8,
    "s": "building",
    "c": "high",
    "sources": [
@@ -87,83 +75,53 @@
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPUUFwOHcwbmtnaEZ5WFBmUS13eWR2NllFbUZTWVlMSi1KYVlXaTNGRDNEbjRrUE9kY2xFVmtSam05dE5XZHpFRnNlSWU3RUpvdTVYbWxHUUFuM21PbmEtRFpaT3RqUHQ1TnRGbTBB?oc=5"
     },
     {
+     "name": "grafa.com",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQU0Y3UmNKWUl2Tzl1UTI1Z2RaUVk3OFFtN3NDQmFNbEd6T0ZJUENiVHJ4LWgtTDItLUZyNjh0enlTem03RkVnSDZFeUp0UDhybUJ4YWRSSG1ZYVVsNXlFRkdXeU02ODFvQmw2SC1hOGRpZE5EOTgwV2NkSTN0T3dUWXBDTDRBeTBIVzdGVg?oc=5"
+    },
+    {
      "name": "ValueWalk",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5vdnRGSHdvenhmNzBHRDBhSURRSXZOcUtWbDkxbWhyNUN2ZTBuUDRlaEU5QTBWdGdJNFpXYUw1ZlIwRXQyc1l3a21BeFh6NndlY0s0MFFBMnYzVWRvSFpuX0Z2U21RQi1ZLXNqbUFBOXBSaU0?oc=5"
     }
    ],
-   "missing": "Exact time of day for the ETF addition."
+   "missing": "Exact launch time and initial weighting amount."
   },
   {
-   "t": "Fidelity Files S-1 for Chainlink ETF",
-   "type": "etf",
-   "status": "officially_announced",
+   "t": "XRPL Lending Amendment Clears Validator Approval Threshold",
+   "type": "mainnet",
+   "status": "confirmed_upcoming",
    "event_date": null,
    "coins": [
-    "LINK"
+    "XRP"
    ],
    "rel": "direct",
-   "b": "Fidelity filed an S-1 for a Chainlink ETF, making it the third US LINK fund application.",
+   "b": "The XRP Ledger Lending Amendment has cleared the validator approval threshold, introducing native lending capabilities to the network.",
    "per": {
-    "LINK": "Fidelity S-1 filing introduces the third US fund for the token."
+    "XRP": "Validator approval of the lending amendment brings native lending utility to the ledger."
    },
    "direction": "positive",
-   "quality": 75,
-   "label": "STRONG CATALYST",
-   "parts": {
-    "credibility": 8,
-    "relevance": 25,
-    "impact": 12,
-    "novelty": 15,
-    "timing": 15
-   },
-   "impact": 8,
-   "s": "building",
-   "c": "high",
-   "sources": [
-    {
-     "name": "Cryptonews",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5oY29vT3RRR1pNejhvR0FWWU82U1kzMHEwbm84ZEdUUUhsSjdNYVAwd3IxMTBMNzJod1FmUDREQVVfRHdSY2VBazlTcjFSY1lxOVFLVktNcFJ6RWg0bHB4SDhULWtrcjNpM2taTkVWeEx5U3BWR3NjdS1jUDk?oc=5"
-    }
-   ],
-   "missing": "Launch date and SEC review timeline."
-  },
-  {
-   "t": "Malaysia to Launch First Spot Bitcoin ETF on Bursa Malaysia",
-   "type": "etf",
-   "status": "confirmed_upcoming",
-   "event_date": "2025-12-02",
-   "coins": [
-    "BTC"
-   ],
-   "rel": "direct",
-   "b": "Malaysia is set to launch its first spot Bitcoin ETF, including a Shariah-compliant offering by Halogen Capital, on Bursa Malaysia on December 2.",
-   "per": {
-    "BTC": "Set to be featured in Malaysia's first spot Bitcoin ETF on Bursa Malaysia."
-   },
-   "direction": "positive",
-   "quality": 72,
+   "quality": 64,
    "label": "MODERATE CATALYST",
    "parts": {
     "credibility": 10,
     "relevance": 12,
-    "impact": 20,
+    "impact": 12,
     "novelty": 15,
     "timing": 15
    },
-   "impact": 7,
+   "impact": 6,
    "s": "building",
    "c": "medium",
    "sources": [
     {
-     "name": "Cryptonews.net",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBXYkVQcWlpZEhLVUJBTGFLS2plbDcyQ0hId1BmZUNZM05INGpXU29vdkVFTk43LU12QTZ5bzlCOW1SUGtmMTF5b2w5SDhtMk91OC1CSDBlUDY?oc=5"
+     "name": "ad-hoc-news.de",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWDhVekQwZ3lJODRKWnlubVpBNDZ3U1VQQWNUYkZCclVLRjBOZ2JHNWlKYktVMTlaTkg0SFRsN0wxV3J4dnZ4RVhsSll2SUpMRTkyMUN5UHZmQVlIYjdNMVFqa3lwV2N2ajUxX3dIZkNZMzRYOWlSV0tadVFCX0twVTh0Njc5VXpfZ3VHXzZtREhjbGExSHlzaU5seERRLWMwVXJjbnVuVTg4Z2lWdUw0ajNiRDBDSTZua01TQ1F4WHRDWWJ6N0VlN2t1RnRIR0tPZEFWNS1vc0Q?oc=5"
     },
     {
-     "name": "Hokanews",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ2JpM0JpZVJPTjJTZXRWTEN1ODlUNTE0ZXJhU3E0SXNHMWdvWks5bVRwaU1SZDNqWEF4Y1M3REo1QVQ5M3FGTFNHcVBIV1NDOVRUVzM5cnNOMzRSejJlQU9JY3dsNXBFM0JwanJyODNuOEVoU1FYN1RFUEpkLTRjTlVpY2NUZ1ZRblNmX2xZYmM?oc=5"
+     "name": "www.tokenpost.com",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXSU5qbnphQktyTkRvdzB1T1J2ZTZfemhBd1E2NnFFZk5xQTRYTHVlWklQbXpNZXRrU3RsRUVNcVBHYzNHRGFIbVlfZ3R6c0Facmctc1VsN3hkaUk?oc=5"
     }
    ],
-   "missing": "Approval documentation details."
+   "missing": "Exact activation block or enforcement timestamp."
   }
  ]
 }
