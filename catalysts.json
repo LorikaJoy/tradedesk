@@ -1,134 +1,8 @@
 {
- "updated": "2026-11-30T23:03:41.288109+00:00",
+ "updated": "2026-12-01T11:45:25.800128+00:00",
  "cards": [
   {
-   "t": "Galaxy Digital Leads $103M Deal to Unfreeze Sky stUSDS Pool",
-   "type": "treasury",
-   "status": "officially_announced",
-   "event_date": null,
-   "coins": [
-    "SKY"
-   ],
-   "rel": "direct",
-   "b": "Galaxy Digital is leading a $103 million investor group to acquire SKY tokens, utilizing $69 million to repay founder Rune Christensen's stUSDS debt and unfreeze the lending pool. The acquired tokens are subject to a lockup starting in September 2027.",
-   "per": {
-    "SKY": "Subject to a $103M investor buyout led by Galaxy to clear debt and resolve stUSDS liquidity freezes."
-   },
-   "direction": "positive",
-   "quality": 96,
-   "label": "STRONG CATALYST",
-   "parts": {
-    "credibility": 21,
-    "relevance": 25,
-    "impact": 20,
-    "novelty": 15,
-    "timing": 15
-   },
-   "impact": 10,
-   "s": "building",
-   "c": "high",
-   "sources": [
-    {
-     "name": "coindesk.com",
-     "url": "https://www.coindesk.com/business/2026/11/30/galaxy-digital-leads-usd103-million-deal-to-help-unfreeze-sky-s-stusds-lending-pool"
-    },
-    {
-     "name": "cointelegraph.com",
-     "url": "https://cointelegraph.com/news/galaxy-leads-103m-sky-token-deal-to-repay-sky-co-founders-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-     "name": "theblock.co",
-     "url": "https://www.theblock.co/news/defi/2026-11-30-galaxy-led-investors-agree-buy-103-million-sky-replenish-stusds-pool-448105"
-    }
-   ],
-   "missing": "Precise execution hour for the settlement completion."
-  },
-  {
-   "t": "Upbit and Bithumb to Delist BLUR",
-   "type": "delisting",
-   "status": "officially_announced",
-   "event_date": null,
-   "coins": [
-    "BLUR"
-   ],
-   "rel": "direct",
-   "b": "South Korean exchanges Upbit and Bithumb have announced plans to delist the BLUR token. This trading exit is expected to severely impact liquidity and access for BLUR in the South Korean market.",
-   "per": {
-    "BLUR": "Facing removal from major South Korean exchanges Upbit and Bithumb, threatening local liquidity."
-   },
-   "direction": "negative",
-   "quality": 87,
-   "label": "NEGATIVE CATALYST",
-   "parts": {
-    "credibility": 12,
-    "relevance": 25,
-    "impact": 20,
-    "novelty": 15,
-    "timing": 15
-   },
-   "impact": 9,
-   "s": "building",
-   "c": "high",
-   "sources": [
-    {
-     "name": "The Defiant",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSzBFTWR3UzlvTnRFalN0RjF0NzFOclAweThmWGxBdGZxRndkN003Ml9WQy1UM1RiWEdhT3daY0NNNDlCbmwza3FEWmpRN0ttWndyUkcwNjQ4XzhEZTJ1Q1ZtM19lSHRYTUpZbUxrb0dNVXBTbXRuT2NoUkFHT2luc0tMQWlDRXNzX3c?oc=5"
-    },
-    {
-     "name": "CoinGabbar",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZ3FqNG9QNzhwMzZnYkxZbjd6Q0VrYm5fYUF4cHFEZ3lSZnR2cDRkVks2dDB0VGNDdWx6aUVZbXB3RUZhT2Z0VG5UZDVHOVU3Z1ZSZm5fOXp5aGw0a3NJYVhQWldoYTVJeWtfeXdadTI1cldoSk4tbExCSzBLdGItNzBpYVViNlRN?oc=5"
-    },
-    {
-     "name": "www.tokenpost.com",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1zSVdFbXBuT2E0cTlGX1dHNmRzWHhTZHlkY2xhWHduQ19wZURkeGlhazJuQVpuQ1NHLVB2U3lLS0Y3VWxNV0dBeFBfNjc0WGo5YlpzT1g3ZkE?oc=5"
-    }
-   ],
-   "missing": "Exact date and time of the delisting execution."
-  },
-  {
-   "t": "Hyperliquid Added to Franklin Templeton Crypto Index ETF",
-   "type": "etf",
-   "status": "confirmed_upcoming",
-   "event_date": "2026-12-01",
-   "coins": [
-    "HYPE"
-   ],
-   "rel": "direct",
-   "b": "Asset manager Franklin Templeton is adding HYPE to its crypto index ETF effective December 1, 2026. The inclusion introduces institutional backing from a $1.8 trillion asset manager to the token.",
-   "per": {
-    "HYPE": "Set to join Franklin Templeton's crypto index ETF on December 1, bringing institutional exposure."
-   },
-   "direction": "positive",
-   "quality": 87,
-   "label": "STRONG CATALYST",
-   "parts": {
-    "credibility": 12,
-    "relevance": 25,
-    "impact": 20,
-    "novelty": 15,
-    "timing": 15
-   },
-   "impact": 9,
-   "s": "building",
-   "c": "high",
-   "sources": [
-    {
-     "name": "Cryptonews.net",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBid0pkUW1pUXFTXzN6YTRaX1BwTDBCQ2sydURnN205R1p5V2ViTk5XSjhvc0lGODYzSk1aSUdpREVNOUdEWENiekZxaWlCbU4tQ0Y2ZGE3SFpwZw?oc=5"
-    },
-    {
-     "name": "KuCoin",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNU1R4YjkwbnpqMWJWemEzZzVscTBnZUd3bWFSM2NNRVl1NHNWRHBnQVB1MUUyRWphMDFOOW5EanJlb3dYMHFZeTVxSHpvSFZnUlZsT3pwM2tqa2F5UjkwbkdaM1FvQTZRZ190Umh6a0dsSWpqQmx5b2Fmc0xsNHVCeGdnU0NMNDZ0MmxhMElZYkt0aDM3dGNN?oc=5"
-    },
-    {
-     "name": "CryptoTicker.io",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONkFoRkNNUWFkbGpLTTFvWjY4ZFd2U0VlREJVelRqYWVwMUxKSG9SVVNQX3ZPNExudVNnVy1DdkljRmdwNHV2OWJ3MEh5VWxUNTBDclBPbTlLbHptM2hXTDA4WDAzbVh2X3dKZV9jUkdIX3lHUE5jMndheWt1ckNzbkt3?oc=5"
-    }
-   ],
-   "missing": "Full list of other potential constituents added alongside HYPE."
-  },
-  {
-   "t": "XRP Ledger Adopts Lending Protocol Upgrade",
+   "t": "XRPL Lending Proposal Passes Voting",
    "type": "mainnet",
    "status": "confirmed_upcoming",
    "event_date": null,
@@ -136,9 +10,9 @@
     "XRP"
    ],
    "rel": "direct",
-   "b": "Voters have approved a new lending system for the XRP Ledger, enabling XRP and stablecoin holders to fund off-chain vetted business loans. The feature brings new utility and interest payment mechanisms directly to the network.",
+   "b": "The XRP Ledger lending upgrade won enough votes to allow XRP and stablecoin holders to fund loans to vetted businesses, bringing interest payments to the network.",
    "per": {
-    "XRP": "Gains a native lending system upgrade allowing token holders to fund vetted business loans."
+    "XRP": "Gains utility through the approved XRPL lending protocol upgrade enabling interest-bearing loans."
    },
    "direction": "positive",
    "quality": 86,
@@ -163,27 +37,175 @@
      "url": "https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger"
     }
    ],
-   "missing": "Exact rollout block height or timestamp for activation."
+   "missing": "Exact deployment timestamp on mainnet"
   },
   {
-   "t": "ZetaChain Migration and Coinbase Snapshot in December",
-   "type": "mainnet",
-   "status": "confirmed_upcoming",
-   "event_date": "2026-12-01",
+   "t": "Galaxy Digital Leads $103 Million Deal to Unfreeze Sky Lending Pool",
+   "type": "funding",
+   "status": "completed",
+   "event_date": null,
    "coins": [
-    "ZETA"
+    "SKY"
    ],
    "rel": "direct",
-   "b": "ZetaChain is undergoing a network migration in December, prompting Coinbase to institute trading halts and snapshots. Users holding tokens on supported platforms must prepare for temporary access restrictions.",
+   "b": "A consortium led by Galaxy Digital purchased $103 million in SKY tokens (including a $34 million Sky Foundation loan clearance and $69 million to repay founder Rune Christensen's stUSDS debt) to ease the liquidity crunch and unfreeze withdrawals.",
    "per": {
-    "ZETA": "Experiencing a migration event in December with exchange halts and snapshots on Coinbase."
+    "SKY": "Helped by a $103 million investor deal to clear debt and ease liquidity constraints."
    },
-   "direction": "neutral",
-   "quality": 75,
-   "label": "STRONG CATALYST",
+   "direction": "positive",
+   "quality": 85,
+   "label": "COMPLETED CATALYST",
+   "parts": {
+    "credibility": 19,
+    "relevance": 25,
+    "impact": 20,
+    "novelty": 15,
+    "timing": 6
+   },
+   "impact": 8,
+   "s": "fading",
+   "c": "high",
+   "sources": [
+    {
+     "name": "coindesk.com",
+     "url": "https://www.coindesk.com/business/2026/11/30/galaxy-digital-leads-usd103-million-deal-to-help-unfreeze-sky-s-stusds-lending-pool"
+    },
+    {
+     "name": "cointelegraph.com",
+     "url": "https://cointelegraph.com/news/galaxy-leads-103m-sky-token-deal-to-repay-sky-co-founders-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    }
+   ],
+   "missing": "Timeline for full withdrawal restoration"
+  },
+  {
+   "t": "South Korea\u2019s Upbit and Bithumb to Delist BLUR",
+   "type": "delisting",
+   "status": "officially_announced",
+   "event_date": null,
+   "coins": [
+    "BLUR"
+   ],
+   "rel": "direct",
+   "b": "South Korean exchanges Upbit and Bithumb have announced plans to delist the BLUR token.",
+   "per": {
+    "BLUR": "Facing removal from major South Korean trading platforms Upbit and Bithumb."
+   },
+   "direction": "negative",
+   "quality": 83,
+   "label": "NEGATIVE CATALYST",
    "parts": {
     "credibility": 8,
     "relevance": 25,
+    "impact": 20,
+    "novelty": 15,
+    "timing": 15
+   },
+   "impact": 8,
+   "s": "building",
+   "c": "high",
+   "sources": [
+    {
+     "name": "The Defiant",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSzBFTWR3UzlvTnRFalN0RjF0NzFOclAweThmWGxBdGZxRndkN003Ml9WQy1UM1RiWEdhT3daY0NNNDlCbmwza3FEWmpRN0ttWndyUkcwNjQ4XzhEZTJ1Q1ZtM19lSHRYTUpZbUxrb0dNVXBTbXRuT2NoUkFHT2luc0tMQWlDRXNzX3c?oc=5"
+    }
+   ],
+   "missing": "Specific delisting date and time"
+  },
+  {
+   "t": "Strategy Acquires Additional Bitcoin Ahead of MSCI Removal",
+   "type": "treasury",
+   "status": "completed",
+   "event_date": null,
+   "coins": [
+    "BTC"
+   ],
+   "rel": "direct",
+   "b": "Strategy purchased 1,195 Bitcoin for $71.5 million, bringing its total holdings to 852,500 BTC just as its shares face removal from MSCI equity indexes.",
+   "per": {
+    "BTC": "Backed by an additional 1,195 BTC purchase, though pressured by Strategy's MSCI index exclusion."
+   },
+   "direction": "mixed",
+   "quality": 79,
+   "label": "COMPLETED CATALYST",
+   "parts": {
+    "credibility": 21,
+    "relevance": 25,
+    "impact": 12,
+    "novelty": 15,
+    "timing": 6
+   },
+   "impact": 8,
+   "s": "fading",
+   "c": "high",
+   "sources": [
+    {
+     "name": "Kriptofoni",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBGdXpqb3lhTEhYbldCRlk2Slg3NE53ZWFDdVdHRTlmTkhiel9kdzFWbjN4ZXc3MERPSW1yWjhySjhSNWF6VFh1VExjN3pjXzFjbHNTck9NZVgwR2R3Q2dRY1pGU1hBVk9RdjAwQnB0ejc0UQ?oc=5"
+    },
+    {
+     "name": "cointelegraph.com",
+     "url": "https://cointelegraph.com/news/strategy-buy-1195-bitcoin-msci-index-removal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+     "name": "decrypt.co",
+     "url": "https://decrypt.co/384248/strategy-buys-71-5m-in-bitcoin-as-it-faces-removal-from-msci-stock-indexes"
+    }
+   ],
+   "missing": "Long-term market impact of the MSCI index exclusion"
+  },
+  {
+   "t": "Zcash Holders Vote for Faster 20-Second Block Times",
+   "type": "mainnet",
+   "status": "confirmed_upcoming",
+   "event_date": null,
+   "coins": [
+    "ZEC"
+   ],
+   "rel": "direct",
+   "b": "Nearly 99% of voting Zcash holders approved reducing block times from 25 seconds to 20 seconds, pending miner implementation progress.",
+   "per": {
+    "ZEC": "Poised for faster 20-second block times following an overwhelming community vote."
+   },
+   "direction": "positive",
+   "quality": 77,
+   "label": "STRONG CATALYST",
+   "parts": {
+    "credibility": 17,
+    "relevance": 25,
+    "impact": 5,
+    "novelty": 15,
+    "timing": 15
+   },
+   "impact": 8,
+   "s": "building",
+   "c": "high",
+   "sources": [
+    {
+     "name": "coindesk.com",
+     "url": "https://www.coindesk.com/tech/2026/12/01/zcash-holders-favor-faster-20-second-blocks-as-foundry-seeks-mining-fixes-first"
+    }
+   ],
+   "missing": "Exact activation date for the block time reduction"
+  },
+  {
+   "t": "Halogen Capital Launches Malaysia's First Retail Spot Bitcoin ETF",
+   "type": "etf",
+   "status": "confirmed_upcoming",
+   "event_date": null,
+   "coins": [
+    "BTC"
+   ],
+   "rel": "direct",
+   "b": "Halogen Capital is launching Malaysia's first Shariah-compliant retail spot Bitcoin ETF on Bursa Malaysia to open access for retail investors.",
+   "per": {
+    "BTC": "Gains a new retail-accessible Shariah-compliant spot ETF vehicle in Malaysia."
+   },
+   "direction": "positive",
+   "quality": 75,
+   "label": "STRONG CATALYST",
+   "parts": {
+    "credibility": 21,
+    "relevance": 12,
     "impact": 12,
     "novelty": 15,
     "timing": 15
@@ -193,11 +215,23 @@
    "c": "high",
    "sources": [
     {
-     "name": "CryptoTicker.io",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQX2dCRllBaGZkaVdfR2Y0cnBxZXE4ZUFKNFlUemhoaWZhbjZ1X2FDOTVfS0NTekoxOW94SmxvSHM2MGpqNTREVUlXZk9EanZERXp6S0J0RWQwdmdfNVVIa0RsOERDbXFDOUxCbVlnOWR2eVQ3N0lka3VqakhNSzhfNG1Ua3pSMWNa?oc=5"
+     "name": "grafa.com",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONW0tTkVOLUVMQ3BicGNaVjI1SVdIXzlkRFNjMlhQbUUzV055a0pSdUcyUUpDQ1NOLVF2eTBJRGhHaW1NNUFKMGJVanplR2EwT0JITDlTTUNSM01hMmRRM0s2cDRDN2d3bHUyZVkxb0JKS2NLRm9QLVpRd2FNX1FGQ3JPQk5OeVhORjlBclBRN3pRQQ?oc=5"
+    },
+    {
+     "name": "\ub514\uc9c0\ud138\ud22c\ub370\uc774",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOS3YxNWVfNTR2MHBCMlA4cGEzT2J0Vlp1dS1fSWM0WE1HNHhldXlvME9oU0s2NnN4Q20xSzNDOWREV3V2dGU2N00wOHpHWXE4WTJaNnBoS2JxenFseThFakFobzVVQW9qMGV1SXQyT1hkV1JkOTB5dVIxWVp0QU9qQ3Q3Z2ZXM0FtOFVVaFdDUHFFa2hzcHZkTHBCZWpzRDItYlF0OUtxbWtncHRmVC1ZOTRUWFBYYlll?oc=5"
+    },
+    {
+     "name": "Traders Union",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSG1CTEpCbnRFUjRvWVRLNEt1aDRwbHRuTFdsaWlSY19BQ05LbUhfM3poU3J5UHUyNGh0aDJaYVp4bHktdS1JT3BpWU1GbjZiLV9fcGRrbWFGc0pHcEQwNGZQaTl0OW9fSTk1T0dJQ19vLVpmRGQ4Q3FXWk1WVWQ1ZDNXU3A0cXozWWlzejVPTVZEWGVOcjU2am56N2dSUQ?oc=5"
+    },
+    {
+     "name": "coindesk.com",
+     "url": "https://www.coindesk.com/business/2026/11/30/malaysia-s-first-spot-bitcoin-etf-gives-retail-investors-a-shariah-compliant-way-to-buy-in"
     }
    ],
-   "missing": "Exact dates for the snapshot and duration of the Coinbase halt."
+   "missing": "Exact trading launch date"
   }
  ]
 }
