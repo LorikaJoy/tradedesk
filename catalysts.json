@@ -1,24 +1,66 @@
 {
- "updated": "2026-12-01T11:45:25.800128+00:00",
+ "updated": "2026-12-02T09:58:12.799597+00:00",
  "cards": [
   {
-   "t": "XRPL Lending Proposal Passes Voting",
-   "type": "mainnet",
+   "t": "Binance Lists Monad on Dec. 2",
+   "type": "listing",
    "status": "confirmed_upcoming",
-   "event_date": null,
+   "event_date": "2025-12-02",
    "coins": [
-    "XRP"
+    "MON"
    ],
    "rel": "direct",
-   "b": "The XRP Ledger lending upgrade won enough votes to allow XRP and stablecoin holders to fund loans to vetted businesses, bringing interest payments to the network.",
+   "b": "Binance announced it will list Monad (MON) with a Seed Tag applied and 850 million MON set aside for marketing and future market activities on Dec. 2.",
    "per": {
-    "XRP": "Gains utility through the approved XRPL lending protocol upgrade enabling interest-bearing loans."
+    "MON": "Binance spot listing scheduled for Dec. 2 with 850M MON allocated for marketing."
    },
    "direction": "positive",
-   "quality": 86,
+   "quality": 100,
    "label": "STRONG CATALYST",
    "parts": {
-    "credibility": 19,
+    "credibility": 25,
+    "relevance": 25,
+    "impact": 20,
+    "novelty": 15,
+    "timing": 15
+   },
+   "impact": 10,
+   "s": "building",
+   "c": "high",
+   "sources": [
+    {
+     "name": "bloomingbit",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1YTS1TX29hNlFPc3hmV0tvemoxNXppYU1rQm0xeWs2ZDMxNDIxSlNaREVxU3I3b3BZeER3NzFDUTFkeVU1UjVsQWM1aG5CQ3hvM2w4OQ?oc=5"
+    },
+    {
+     "name": "Binance",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaTBrTEpiLVJKSEZiYm13dDZRbkJUajA1ZVRNWm9SZV9yZ1NHeVZwT2tmWjZZWVpUTUJUOHM5SEZ2bjhPUlRTLUtOSmJuU1dSS1A2blNuRlZRMjNycnNLeWxrMkgxbmpGaWtVT0E2cVBib2dkcW5FMEZiTC1adGtJOHZ1Q3Ntb3lVTFVIaFlGdkk?oc=5"
+    },
+    {
+     "name": "Crypto News",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNGFvbjRCeUpHZDhnSWhGd0JBOUdDZjA3c01iOC1LZzJycUthVXgyUmVVdWVsOUlzSVVDNmszTlZNZXFVSVd2ZEZwcU52cS05UktXQl9aanZTT0VyVVRjYUFNQXhFWjZ1aWRtYm1xUlMtXzlRUE1DVmxtN3JwU0duQzg5b0h4T2NIeDc0bm9IQVM?oc=5"
+    }
+   ],
+   "missing": "Exact listing hour"
+  },
+  {
+   "t": "Fidelity Registers Hyperliquid Fund Trust in Delaware",
+   "type": "etf",
+   "status": "officially_announced",
+   "event_date": null,
+   "coins": [
+    "HYPE"
+   ],
+   "rel": "direct",
+   "b": "Fidelity registered a Hyperliquid Fund trust in Delaware, acting as a potential first step toward a spot HYPE ETF launch, though no SEC filing has been made yet.",
+   "per": {
+    "HYPE": "Fidelity trust registration fueled speculation of a potential spot HYPE ETF."
+   },
+   "direction": "positive",
+   "quality": 88,
+   "label": "STRONG CATALYST",
+   "parts": {
+    "credibility": 21,
     "relevance": 25,
     "impact": 12,
     "novelty": 15,
@@ -29,132 +71,70 @@
    "c": "high",
    "sources": [
     {
-     "name": "TradingNEWS",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPajBzeHhJZkhWNm9RYWN5ek9GczJJTko0dE1KRDFJSm14R2pRTU9kbTE5LUNMT1lKMUItUGZYeGhUNlNhQjdhT1lvc0tYWi1MNHZiMkY5M1h1WjVwMnRtdW9Zb2o2cG10UXgwTG1DMHlwcTNjcHZ0ZTMwYVZGZGNEbjh5RGVEUmZRdUtkNHFzVExjd1FwelRCM3ZsSnctbUIxMTlJODBZd1VLSDZMQTQzdUpHS2tFc0NMQ0JyZW1BUGVHWXFpdEE?oc=5"
+     "name": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTURhd1A5NjZyeEF2dDc4dUJ6YWRjeFloeGlFZ3RSbUJLTUxrdUJEZnVkbzYycEoxMWxERmVXdUJkRkNTa0ZhczloR1dLUFMzYnNHZDRjSlowRWFXTTZpd0MxeHZrVFdMd3ZCZTVUeWxxNXZKeGFtSXZHYjV4TkZfYjdXT0p3UnU2ZVB5UlVpMUtxanVRZDFMVU93NERHNWtPTUszWkJITEUwUQ?oc=5"
     },
     {
-     "name": "coindesk.com",
-     "url": "https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger"
+     "name": "The Block",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSDhaUHhZSFFzR3E1OTlESkN1M2J3eklkWDV1cldHTjN2ZFBfb1VpSFBtYnBqM1Q5eHBEVlRnVzJFQTFYMDM4UlNwWWxtbUk1a3p3b2VaVXVReF9xUlNNLTR2YzJpZkpJLWdweU5GN2MxV01jMndiMVRJNTZMQ1NVQkVSWlQxWkdHc2c0VjZyaFBwRUtTUzEtQ1cyajJWVzdzTGl4THI2QjFzNE9Lc3FVODlCRTdPMUxDaTg5eldDOTMtMDl5bGVj?oc=5"
+    },
+    {
+     "name": "CoinGape",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQT1JvVF8yamtfZVlteWZST3hBdGNkbjRQMGpkQ0tlMWJqZEo0REhaRlhMdjlPYi00OS16Ym8xWmkxZWVNd01FcTk5dXR1ajh3R3huM0lvYm5NSWZpZUZudGs1QllSMzlLd09rcmg3SGhndVZQWXlwSjdmbFhRc1Z2cHRadVNUNXVkMlpGZlRWY3hiRFpyVE01ZFo0VzFpN2s?oc=5"
     }
    ],
-   "missing": "Exact deployment timestamp on mainnet"
+   "missing": "SEC filing timeline"
   },
   {
-   "t": "Galaxy Digital Leads $103 Million Deal to Unfreeze Sky Lending Pool",
-   "type": "funding",
-   "status": "completed",
+   "t": "Upbit Lists Ritual, Space and Time, Tellor, and SushiSwap",
+   "type": "listing",
+   "status": "confirmed_upcoming",
    "event_date": null,
    "coins": [
-    "SKY"
+    "RITUAL",
+    "SXT",
+    "TRB",
+    "SUSHI"
    ],
    "rel": "direct",
-   "b": "A consortium led by Galaxy Digital purchased $103 million in SKY tokens (including a $34 million Sky Foundation loan clearance and $69 million to repay founder Rune Christensen's stUSDS debt) to ease the liquidity crunch and unfreeze withdrawals.",
+   "b": "Upbit announced the listing of four new altcoin trading pairs across three markets, adding Ritual, Space and Time, Tellor, and SushiSwap.",
    "per": {
-    "SKY": "Helped by a $103 million investor deal to clear debt and ease liquidity constraints."
+    "RITUAL": "Listed on Upbit across three markets, causing a sharp price surge.",
+    "SXT": "Added to Upbit markets.",
+    "TRB": "Added to Upbit markets.",
+    "SUSHI": "Added to Upbit markets."
    },
    "direction": "positive",
-   "quality": 85,
-   "label": "COMPLETED CATALYST",
+   "quality": 87,
+   "label": "STRONG CATALYST",
    "parts": {
-    "credibility": 19,
-    "relevance": 25,
-    "impact": 20,
-    "novelty": 15,
-    "timing": 6
-   },
-   "impact": 8,
-   "s": "fading",
-   "c": "high",
-   "sources": [
-    {
-     "name": "coindesk.com",
-     "url": "https://www.coindesk.com/business/2026/11/30/galaxy-digital-leads-usd103-million-deal-to-help-unfreeze-sky-s-stusds-lending-pool"
-    },
-    {
-     "name": "cointelegraph.com",
-     "url": "https://cointelegraph.com/news/galaxy-leads-103m-sky-token-deal-to-repay-sky-co-founders-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    }
-   ],
-   "missing": "Timeline for full withdrawal restoration"
-  },
-  {
-   "t": "South Korea\u2019s Upbit and Bithumb to Delist BLUR",
-   "type": "delisting",
-   "status": "officially_announced",
-   "event_date": null,
-   "coins": [
-    "BLUR"
-   ],
-   "rel": "direct",
-   "b": "South Korean exchanges Upbit and Bithumb have announced plans to delist the BLUR token.",
-   "per": {
-    "BLUR": "Facing removal from major South Korean trading platforms Upbit and Bithumb."
-   },
-   "direction": "negative",
-   "quality": 83,
-   "label": "NEGATIVE CATALYST",
-   "parts": {
-    "credibility": 8,
+    "credibility": 12,
     "relevance": 25,
     "impact": 20,
     "novelty": 15,
     "timing": 15
    },
-   "impact": 8,
+   "impact": 9,
    "s": "building",
    "c": "high",
    "sources": [
     {
-     "name": "The Defiant",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSzBFTWR3UzlvTnRFalN0RjF0NzFOclAweThmWGxBdGZxRndkN003Ml9WQy1UM1RiWEdhT3daY0NNNDlCbmwza3FEWmpRN0ttWndyUkcwNjQ4XzhEZTJ1Q1ZtM19lSHRYTUpZbUxrb0dNVXBTbXRuT2NoUkFHT2luc0tMQWlDRXNzX3c?oc=5"
-    }
-   ],
-   "missing": "Specific delisting date and time"
-  },
-  {
-   "t": "Strategy Acquires Additional Bitcoin Ahead of MSCI Removal",
-   "type": "treasury",
-   "status": "completed",
-   "event_date": null,
-   "coins": [
-    "BTC"
-   ],
-   "rel": "direct",
-   "b": "Strategy purchased 1,195 Bitcoin for $71.5 million, bringing its total holdings to 852,500 BTC just as its shares face removal from MSCI equity indexes.",
-   "per": {
-    "BTC": "Backed by an additional 1,195 BTC purchase, though pressured by Strategy's MSCI index exclusion."
-   },
-   "direction": "mixed",
-   "quality": 79,
-   "label": "COMPLETED CATALYST",
-   "parts": {
-    "credibility": 21,
-    "relevance": 25,
-    "impact": 12,
-    "novelty": 15,
-    "timing": 6
-   },
-   "impact": 8,
-   "s": "fading",
-   "c": "high",
-   "sources": [
-    {
-     "name": "Kriptofoni",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBGdXpqb3lhTEhYbldCRlk2Slg3NE53ZWFDdVdHRTlmTkhiel9kdzFWbjN4ZXc3MERPSW1yWjhySjhSNWF6VFh1VExjN3pjXzFjbHNTck9NZVgwR2R3Q2dRY1pGU1hBVk9RdjAwQnB0ejc0UQ?oc=5"
+     "name": "Cryptonews.net",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE91ak1lTjdfOFJaWjdTQVAtSUFieU00ZnhsbDNlX2w1SXlJTlFJX1VROWJhSEMxZDJoSTdyZExlR1hrTEw3ZkFZbU40T1RzQmxJTjUtNkhRcw?oc=5"
     },
     {
-     "name": "cointelegraph.com",
-     "url": "https://cointelegraph.com/news/strategy-buy-1195-bitcoin-msci-index-removal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+     "name": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQU3J2ZDAzd0liNHAzbkRGR1VjdHY3T2pkcFIzMWFZVFVXOEpEUG52LTZLUzltc3FCUENBQ29WQVdDbmVGS0d4eFNubFQ2WnlDeVRGZDRSUENVd1d3ajlrS0tMOHRDZjg5QkViTlo2dWMzdGNacFhEZ1QzaXNSeGFxOGU3eUtBRFI0ekdZNE13?oc=5"
     },
     {
-     "name": "decrypt.co",
-     "url": "https://decrypt.co/384248/strategy-buys-71-5m-in-bitcoin-as-it-faces-removal-from-msci-stock-indexes"
+     "name": "www.tokenpost.com",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5SeFNYOXl6bkljZ2M0ZHR5dWpJQS11Z0l1WjE3SS1lcW9zSDRqcl9BWTY2QXBjS0NPbVBCYXlhV2J0VENFWlR3SmNya05FZ3Q2azdsRTJnS1E?oc=5"
     }
    ],
-   "missing": "Long-term market impact of the MSCI index exclusion"
+   "missing": "Exact trading start times"
   },
   {
-   "t": "Zcash Holders Vote for Faster 20-Second Block Times",
+   "t": "Zcash Token Holders Favor Faster 20-Second Blocks",
    "type": "mainnet",
    "status": "confirmed_upcoming",
    "event_date": null,
@@ -162,9 +142,9 @@
     "ZEC"
    ],
    "rel": "direct",
-   "b": "Nearly 99% of voting Zcash holders approved reducing block times from 25 seconds to 20 seconds, pending miner implementation progress.",
+   "b": "Nearly 99% of voting ZEC holders backed reducing block times from 25 seconds to 20 seconds, while developers work on mining fixes.",
    "per": {
-    "ZEC": "Poised for faster 20-second block times following an overwhelming community vote."
+    "ZEC": "Community voted overwhelmingly to reduce block times to 20 seconds."
    },
    "direction": "positive",
    "quality": 77,
@@ -185,53 +165,47 @@
      "url": "https://www.coindesk.com/tech/2026/12/01/zcash-holders-favor-faster-20-second-blocks-as-foundry-seeks-mining-fixes-first"
     }
    ],
-   "missing": "Exact activation date for the block time reduction"
+   "missing": "Exact implementation date"
   },
   {
-   "t": "Halogen Capital Launches Malaysia's First Retail Spot Bitcoin ETF",
+   "t": "Abu Dhabi Exchange to List Grayscale Bitcoin and Ethereum ETFs",
    "type": "etf",
    "status": "confirmed_upcoming",
-   "event_date": null,
+   "event_date": "2025-12-09",
    "coins": [
-    "BTC"
+    "BTC",
+    "ETH"
    ],
    "rel": "direct",
-   "b": "Halogen Capital is launching Malaysia's first Shariah-compliant retail spot Bitcoin ETF on Bursa Malaysia to open access for retail investors.",
+   "b": "The Abu Dhabi Exchange is scheduled to list Grayscale's Bitcoin and Ethereum ETFs starting December 9.",
    "per": {
-    "BTC": "Gains a new retail-accessible Shariah-compliant spot ETF vehicle in Malaysia."
+    "BTC": "Grayscale Bitcoin ETF listing on the Abu Dhabi Exchange on Dec. 9.",
+    "ETH": "Grayscale Ethereum ETF listing on the Abu Dhabi Exchange on Dec. 9."
    },
    "direction": "positive",
-   "quality": 75,
-   "label": "STRONG CATALYST",
+   "quality": 64,
+   "label": "MODERATE CATALYST",
    "parts": {
-    "credibility": 21,
+    "credibility": 10,
     "relevance": 12,
     "impact": 12,
     "novelty": 15,
     "timing": 15
    },
-   "impact": 8,
+   "impact": 6,
    "s": "building",
-   "c": "high",
+   "c": "medium",
    "sources": [
     {
-     "name": "grafa.com",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONW0tTkVOLUVMQ3BicGNaVjI1SVdIXzlkRFNjMlhQbUUzV055a0pSdUcyUUpDQ1NOLVF2eTBJRGhHaW1NNUFKMGJVanplR2EwT0JITDlTTUNSM01hMmRRM0s2cDRDN2d3bHUyZVkxb0JKS2NLRm9QLVpRd2FNX1FGQ3JPQk5OeVhORjlBclBRN3pRQQ?oc=5"
+     "name": "Bitcoin Magazine",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4xdTdqTGM4aGsxVllzcW9Nb05ucGdBZDU3RHBpV1ZDcjdzYVl1dWVIMWVnMHdYRFpoT2FYUkZrMDZERzY2ay0xLWdCVVNBa3p6MllnRUh2a0N2UXplSmRRQU5pbzdLVEhjMDZKS21OWUFJdUtRal93?oc=5"
     },
     {
-     "name": "\ub514\uc9c0\ud138\ud22c\ub370\uc774",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOS3YxNWVfNTR2MHBCMlA4cGEzT2J0Vlp1dS1fSWM0WE1HNHhldXlvME9oU0s2NnN4Q20xSzNDOWREV3V2dGU2N00wOHpHWXE4WTJaNnBoS2JxenFseThFakFobzVVQW9qMGV1SXQyT1hkV1JkOTB5dVIxWVp0QU9qQ3Q3Z2ZXM0FtOFVVaFdDUHFFa2hzcHZkTHBCZWpzRDItYlF0OUtxbWtncHRmVC1ZOTRUWFBYYlll?oc=5"
-    },
-    {
-     "name": "Traders Union",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSG1CTEpCbnRFUjRvWVRLNEt1aDRwbHRuTFdsaWlSY19BQ05LbUhfM3poU3J5UHUyNGh0aDJaYVp4bHktdS1JT3BpWU1GbjZiLV9fcGRrbWFGc0pHcEQwNGZQaTl0OW9fSTk1T0dJQ19vLVpmRGQ4Q3FXWk1WVWQ1ZDNXU3A0cXozWWlzejVPTVZEWGVOcjU2am56N2dSUQ?oc=5"
-    },
-    {
-     "name": "coindesk.com",
-     "url": "https://www.coindesk.com/business/2026/11/30/malaysia-s-first-spot-bitcoin-etf-gives-retail-investors-a-shariah-compliant-way-to-buy-in"
+     "name": "FXDailyReport.Com",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQ0tYZFE5YU1vcUtjY29QbDdjd3l6S0JHb3ZvRjItenJkWkEyeWc5UU1oaFZzTU1yTEpNMTlMY0gxeWhjQ2czUXI0Z3FSalRoakFOSXpmOS1vUmlOc3JuUFZHWTUwdnZqOXJFbnBPT2FoeXZxY1pxck90b1lobUhadWFGOHVRc1FoNV9NNGJKMkRKVzdN?oc=5"
     }
    ],
-   "missing": "Exact trading launch date"
+   "missing": "Trading volume expectations"
   }
  ]
 }
