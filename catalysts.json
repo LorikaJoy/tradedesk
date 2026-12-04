@@ -1,73 +1,137 @@
 {
- "updated": "2026-12-04T08:05:39.251748+00:00",
+ "updated": "2026-12-04T23:39:02.071671+00:00",
  "cards": [
   {
-   "t": "Starknet Quantum-Resistant L1 Plans and Mainnet Target",
+   "t": "Fidelity Files for NEAR and Hyperliquid ETFs",
+   "type": "etf",
+   "status": "officially_announced",
+   "event_date": null,
+   "coins": [
+    "NEAR",
+    "HYPE"
+   ],
+   "rel": "direct",
+   "b": "Fidelity has officially filed S-1 registration and ETF applications with the SEC for exchange-traded funds tracking NEAR and Hyperliquid, with staking included for NEAR.",
+   "per": {
+    "NEAR": "Fidelity filed for a NEAR crypto ETF with staking features.",
+    "HYPE": "Fidelity filed for a Hyperliquid ETF with the SEC."
+   },
+   "direction": "positive",
+   "quality": 96,
+   "label": "STRONG CATALYST",
+   "parts": {
+    "credibility": 21,
+    "relevance": 25,
+    "impact": 20,
+    "novelty": 15,
+    "timing": 15
+   },
+   "impact": 10,
+   "s": "building",
+   "c": "high",
+   "sources": [
+    {
+     "name": "MLQ.ai",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMGZIQWdrQnhZZ3l1bGlxMnQtR2dmajR4NWNnTFU4ZDZnSXFpN1FHQ3pFdGhxYzRfUUU2bzRwNjEza2plajJ5elpmS1hUTVVhUXN2dkZuQnJNWHJ0N2tpS1JZVTlESVlmeHJJR1ZNUm1CZXp1UVNkYkxGb1JWN2xNWlFBM25SYU5QdHBIQlpB?oc=5"
+    },
+    {
+     "name": "Traders Union",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWFpqeHBuWkNjTmRHdENISkpTZEdDcjVYQWpRNlRvZVk1eHRjV3NrWHFGQWw1b2pzUjJoMFAxNmhvTVpsVEdHSFNoeFFHaUVKZjhPWGxYVzBGZEQ0blUxX2VTR093MDEzdzVwRXpncmFYc2hJSXVIRFoyMVNOX01LaGxQeDZUMExHX3FnRUcwQ0w1cUZDT2lsXzJjaEVqUURNeUFZ?oc=5"
+    },
+    {
+     "name": "Pluang",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOM2VWQ0EwLVJNRW5IbkU1aDNNU0lfZkhQVm5Rai1ucWNmY3ZWeTAtMDZCTTJjTndIb216QzFKckRBVHlMcVRiN2lxSzVPNnFBSGRYc2RtMWRGTU5TT3VWdHA5eXZPeGJ4dlZBSzUwVTZhbUV2VnhydWpNMUFiUTgzVVI4Y29hbUdvVjYtQ1NleFZIWmo4?oc=5"
+    },
+    {
+     "name": "PrimeXBT",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSzZ1bkUtV1pfTzdpSUduNHpoZG1GRThjWUVsLUxrM2dPUlE1Z1pvdGhUTEFod0dKREVTNnZVSUZQcUdTR3I0TnI4bVFxUXNOZjk5bnItSTVpRDlqT1ozbk54cmk0MjZlZThqSmZYTFZGdXdoVFVCa2djeTkybTA3R0FCbUFkdTBPQ0VhRkRDMF96U3NISGpaSnB2TQ?oc=5"
+    }
+   ],
+   "missing": "SEC approval timeline and launch dates."
+  },
+  {
+   "t": "Metaplanet Drops 100K Bitcoin Target and Opens Door to Sell 15% of Holdings",
+   "type": "treasury",
+   "status": "officially_announced",
+   "event_date": null,
+   "coins": [
+    "BTC"
+   ],
+   "rel": "direct",
+   "b": "Metaplanet has dropped its 100,000 BTC year-end target and the 2027 timeline for 210,000 BTC, announcing it can now sell up to 15% of its Bitcoin holdings to fund share buybacks.",
+   "per": {
+    "BTC": "Treasury firm Metaplanet may sell up to 15% of its Bitcoin stack to repurchase its own discounted stock."
+   },
+   "direction": "negative",
+   "quality": 96,
+   "label": "NEGATIVE CATALYST",
+   "parts": {
+    "credibility": 21,
+    "relevance": 25,
+    "impact": 20,
+    "novelty": 15,
+    "timing": 15
+   },
+   "impact": 10,
+   "s": "building",
+   "c": "high",
+   "sources": [
+    {
+     "name": "Blockchainreporter",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE00enppaDg5ZXdKd1lEYUNsb2pocmI2MWRHUWVFckhTaUYtRFVBeENGTnVIRmJNSlR6QzRNS3B6QnRIRzhXM21WZV91QklyeldxMFFRcDE4WFd4bEw3UTVyUFJLdEZaNzV0eEROLS1QaXR3UGc?oc=5"
+    },
+    {
+     "name": "cointelegraph.com",
+     "url": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+     "name": "cointelegraph.com",
+     "url": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+     "name": "decrypt.co",
+     "url": "https://decrypt.co/384545/metaplanet-could-sell-15-of-its-bitcoin-ditches-100000-btc-target"
+    }
+   ],
+   "missing": "Exact timing of potential Bitcoin sales or share buybacks."
+  },
+  {
+   "t": "Starknet Unveils Quantum-Resistant L1 Plans",
    "type": "mainnet",
    "status": "confirmed_upcoming",
-   "event_date": "2027-03-31",
+   "event_date": null,
    "coins": [
     "STRK"
    ],
    "rel": "direct",
-   "b": "Starknet has targeted a Q1 2027 mainnet launch alongside the unveiling of its quantum-resistant L1 plans, prompting a jump in STRK.",
+   "b": "Starknet unveiled plans for a quantum-resistant layer-1 network targeting a Q1 2027 mainnet launch, prompting a more than 40% jump in STRK.",
    "per": {
-    "STRK": "Advancing toward a Q1 2027 mainnet launch with quantum-resistant upgrades."
+    "STRK": "Advanced quantum-resistant L1 network development and upcoming launch plans catalyzed a 40%+ price surge."
    },
    "direction": "positive",
-   "quality": 84,
+   "quality": 94,
    "label": "STRONG CATALYST",
    "parts": {
-    "credibility": 17,
+    "credibility": 19,
     "relevance": 25,
-    "impact": 12,
+    "impact": 20,
     "novelty": 15,
     "timing": 15
    },
-   "impact": 8,
+   "impact": 9,
    "s": "building",
    "c": "high",
    "sources": [
+    {
+     "name": "Iolite\uff08\u30a2\u30a4\u30aa\u30e9\u30a4\u30c8\uff09",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ZTkM2UFhSUVVERkpzUWZfV2hXM0N0aS1Kam82cmRjZDZDRXNpNlFlNWxtejlfVzQxNWFoUEJKLWdhQVZfYkNxSkNDUGt6Z1RReHpRcA?oc=5"
+    },
     {
      "name": "cointelegraph.com",
      "url": "https://cointelegraph.com/news/strk-jumps-starknet-quantum-resistant-l1-nikita-bier?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
    ],
-   "missing": "Specific calendar day for the Q1 mainnet launch."
-  },
-  {
-   "t": "Zcash Bonsai Quantum-Safe Upgrade",
-   "type": "mainnet",
-   "status": "confirmed_upcoming",
-   "event_date": null,
-   "coins": [
-    "ZEC"
-   ],
-   "rel": "direct",
-   "b": "Zcash developers reached broad consensus to deploy the Bonsai signature scheme upgrade in December, driving ZEC gains amid quantum concerns.",
-   "per": {
-    "ZEC": "Preparing to deploy the quantum-safe Bonsai signature scheme upgrade in December."
-   },
-   "direction": "positive",
-   "quality": 84,
-   "label": "STRONG CATALYST",
-   "parts": {
-    "credibility": 17,
-    "relevance": 25,
-    "impact": 12,
-    "novelty": 15,
-    "timing": 15
-   },
-   "impact": 8,
-   "s": "building",
-   "c": "high",
-   "sources": [
-    {
-     "name": "decrypt.co",
-     "url": "https://decrypt.co/384534/zcash-pumps-bitcoin-crashes-quantum-safe-upgrade"
-    }
-   ],
-   "missing": "The exact deployment date in December."
+   "missing": "Exact mainnet launch date within Q1 2027."
   },
   {
    "t": "Upbit Lists STABLE, OUSD, and FDUSD",
@@ -80,29 +144,31 @@
     "FDUSD"
    ],
    "rel": "direct",
-   "b": "Upbit has officially announced the listing of STABLE, OUSD, and FDUSD for spot trading on December 4, 2026.",
+   "b": "Upbit is listing STABLE, OUSD, and FDUSD for spot trading on December 4, 2026. The listing announcement caused an initial 49% jump in STABLE before sliding.",
    "per": {
-    "STABLE": "Upbit listing on Dec 4 provides increased spot accessibility.",
-    "OUSD": "Upbit listing on Dec 4 provides increased spot accessibility.",
-    "FDUSD": "Upbit listing on Dec 4 provides increased spot accessibility."
+    "STABLE": "Upbit spot listing on December 4 drove high volatility and an initial 49% price jump."
    },
    "direction": "positive",
-   "quality": 79,
+   "quality": 87,
    "label": "STRONG CATALYST",
    "parts": {
     "credibility": 12,
     "relevance": 25,
-    "impact": 12,
+    "impact": 20,
     "novelty": 15,
     "timing": 15
    },
-   "impact": 8,
+   "impact": 9,
    "s": "building",
    "c": "high",
    "sources": [
     {
      "name": "Crypto Briefing",
      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBKdElPLVl0VktEcjNWTlNJM3ExZU5sc0VwYW1PbVhYdWN6TzVXV0Exbmhpa0JCUzBkT29nRTluRnlnS0lPS19aSlFVd0dXR0lRaE5DbTFNLWU0NzVMaUZ2Yk1GOHhNZjlDTWpnTzB6el9PRklZNVJJ?oc=5"
+    },
+    {
+     "name": "WEEX",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaGJZbXh3LXk0UktrRXp0eVhFQ2FLOGpmUC05cERiZWJGS0IxSDY2MWJkYVBDd2NkdVlYQVVNeTdwWFRHOXNDd3pVeDB3bmQwTVk3Y3lVRjV0cGRxZXFCaDRRcG10cVc2NzZsNHZVcjZhWW81SV9JTzR5dFlnWlFwMlgycUtNZGY4SXJDdC1SNFl4T1dkd1dHWnl2b1Rxbkk?oc=5"
     },
     {
      "name": "TradingView",
@@ -113,10 +179,44 @@
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYk1JQ28xYkktVVQtX2wwNUN4TkxwUDN3STV6WE9WRTlBWnhQTk5KUll6c3llTW5GUXJ0MDdXV2JWMzZvRnU5MTdZVzFGNFlVYjJuQmRsVG1aR0ZVNmNxZUlMdmhTOGs0eHFzZTI3Q2w1SnBQREVBbUQzV2JPcnRSdmp5MjVlemRzTjhERDhuaVFIUQ?oc=5"
     }
    ],
-   "missing": "Exact trading start times and pair details beyond spot trading."
+   "missing": "Exact trading start times beyond the date."
   },
   {
-   "t": "Coinbase to Suspend Trading in Five Assets Including AXIS",
+   "t": "ApeChain Exploit Triggers 268M APE Mint",
+   "type": "hack",
+   "status": "completed",
+   "event_date": null,
+   "coins": [
+    "APE"
+   ],
+   "rel": "direct",
+   "b": "An attacker exploited ApeChain by doubling token balances 28 times in a single transaction, bridging out 138 million tokens from an inflated 268M APE supply before the network was paused.",
+   "per": {
+    "APE": "ApeChain exploit allowed an attacker to conjure and bridge millions of tokens, driving ApeCoin to record lows."
+   },
+   "direction": "negative",
+   "quality": 83,
+   "label": "NEGATIVE CATALYST",
+   "parts": {
+    "credibility": 17,
+    "relevance": 25,
+    "impact": 20,
+    "novelty": 15,
+    "timing": 6
+   },
+   "impact": 8,
+   "s": "fading",
+   "c": "high",
+   "sources": [
+    {
+     "name": "decrypt.co",
+     "url": "https://decrypt.co/384472/apecoin-drops-to-record-low-after-apechain-exploit-conjures-268m-ape"
+    }
+   ],
+   "missing": "Whether funds can be recovered and when ApeChain will unpause."
+  },
+  {
+   "t": "Coinbase to Suspend Trading in Five Crypto Assets",
    "type": "delisting",
    "status": "confirmed_upcoming",
    "event_date": "2027-01-04",
@@ -124,9 +224,9 @@
     "AXIS"
    ],
    "rel": "direct",
-   "b": "Coinbase will suspend trading in five crypto assets, including AXIS, on January 4, 2027.",
+   "b": "Coinbase announced it will suspend trading in five crypto assets, including AXIS, on January 4, 2027.",
    "per": {
-    "AXIS": "Scheduled for trading suspension on Coinbase on January 4."
+    "AXIS": "Scheduled for a trading suspension on Coinbase on January 4, 2027."
    },
    "direction": "negative",
    "quality": 77,
@@ -147,83 +247,15 @@
      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9NVlNLbG1xSFRXR21QUFAxdjBaY0RkeWR0QUx1OVYxV2xCSVRMaTlHVnYxTzh1bV9Kb1dHRG00OG43LXpiTFNMblUxZ1FDQ0NZcnY1VFRZUnA?oc=5"
     },
     {
-     "name": "Wisevoter",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSkg0TllqMHVYYThxV1hUaThKS3VkUjVsQzZOdE9ZZ0x4V1EzSmFtTUtPNDRlckQ2RGRsNlZad3VOWU85S2EybVY3LWdqOFVteEpJbU1RSS1YN01TazFxa0paVUJQLTRkVWJFTER6Y0VaZnB1dFlHRmNXQmlpbXVGdFJETzVkMXVRVWc?oc=5"
-    },
-    {
      "name": "www.tokenpost.com",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yYWYzZTlkb0VJWlRBRXAyZ0RMcndjUFhjdGNHMllqWGhndGRLLVZpdXlrbno0ZWVMRnFoXzlnMlE3ekhLN0JmYi0weHJ3QmRnSWxPR0I5cjZsZw?oc=5"
-    }
-   ],
-   "missing": "The specific tickers of all five assets slated for suspension."
-  },
-  {
-   "t": "Ethereum Post-Quantum Validator Test",
-   "type": "mainnet",
-   "status": "confirmed_upcoming",
-   "event_date": null,
-   "coins": [
-    "ETH"
-   ],
-   "rel": "direct",
-   "b": "Developers aim to launch a post-quantum test across 182 nodes involving 65,536 validators to process quantum-resistant votes.",
-   "per": {
-    "ETH": "Undergoing a quantum-resistant validator test across nodes."
-   },
-   "direction": "positive",
-   "quality": 77,
-   "label": "STRONG CATALYST",
-   "parts": {
-    "credibility": 17,
-    "relevance": 25,
-    "impact": 5,
-    "novelty": 15,
-    "timing": 15
-   },
-   "impact": 8,
-   "s": "building",
-   "c": "high",
-   "sources": [
+    },
     {
-     "name": "cointelegraph.com",
-     "url": "https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+     "name": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSkg0TllqMHVYYThxV1hUaThKS3VkUjVsQzZOdE9ZZ0x4V1EzSmFtTUtPNDRlckQ2RGRsNlZad3VOWU85S2EybVY3LWdqOFVteEpJbU1RSS1YN01TazFxa0paVUJQLTRkVWJFTER6Y0VaZnB1dFlHRmNXQmlpbXVGdFJETzVkMXVRVWc?oc=5"
     }
    ],
-   "missing": "Exact hour of deployment."
-  },
-  {
-   "t": "Coinbase Disables ZetaChain Trading",
-   "type": "delisting",
-   "status": "confirmed_upcoming",
-   "event_date": "2026-12-07",
-   "coins": [
-    "ZETA"
-   ],
-   "rel": "direct",
-   "b": "Coinbase is scheduled to disable trading for ZetaChain starting from December 7.",
-   "per": {
-    "ZETA": "Trading disabled on Coinbase beginning December 7."
-   },
-   "direction": "negative",
-   "quality": 75,
-   "label": "NEGATIVE CATALYST",
-   "parts": {
-    "credibility": 8,
-    "relevance": 25,
-    "impact": 12,
-    "novelty": 15,
-    "timing": 15
-   },
-   "impact": 8,
-   "s": "building",
-   "c": "high",
-   "sources": [
-    {
-     "name": "CoinGabbar",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5YblJJNUxsZ0h2WF9fUFBiV1p2VXVqakxXOGlKQ0MtV2pfVzRPX2V4RGltQlFnMmtzQmhsUWc4WnFkOXdFeFMyX0JqS01sUlZkUFVCR3pBQlgtZkJ0RDFhRHVDMDBndVR3TWUyNVpmenFvN180dkdrU0s1OA?oc=5"
-    }
-   ],
-   "missing": "Exact time of the trading halt."
+   "missing": "The names of the other four suspended tokens."
   }
  ]
 }
