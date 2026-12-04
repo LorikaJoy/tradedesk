@@ -1,140 +1,42 @@
 {
- "updated": "2026-12-02T09:58:12.799597+00:00",
+ "updated": "2026-12-04T08:05:39.251748+00:00",
  "cards": [
   {
-   "t": "Binance Lists Monad on Dec. 2",
-   "type": "listing",
+   "t": "Starknet Quantum-Resistant L1 Plans and Mainnet Target",
+   "type": "mainnet",
    "status": "confirmed_upcoming",
-   "event_date": "2025-12-02",
+   "event_date": "2027-03-31",
    "coins": [
-    "MON"
+    "STRK"
    ],
    "rel": "direct",
-   "b": "Binance announced it will list Monad (MON) with a Seed Tag applied and 850 million MON set aside for marketing and future market activities on Dec. 2.",
+   "b": "Starknet has targeted a Q1 2027 mainnet launch alongside the unveiling of its quantum-resistant L1 plans, prompting a jump in STRK.",
    "per": {
-    "MON": "Binance spot listing scheduled for Dec. 2 with 850M MON allocated for marketing."
+    "STRK": "Advancing toward a Q1 2027 mainnet launch with quantum-resistant upgrades."
    },
    "direction": "positive",
-   "quality": 100,
+   "quality": 84,
    "label": "STRONG CATALYST",
    "parts": {
-    "credibility": 25,
-    "relevance": 25,
-    "impact": 20,
-    "novelty": 15,
-    "timing": 15
-   },
-   "impact": 10,
-   "s": "building",
-   "c": "high",
-   "sources": [
-    {
-     "name": "bloomingbit",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1YTS1TX29hNlFPc3hmV0tvemoxNXppYU1rQm0xeWs2ZDMxNDIxSlNaREVxU3I3b3BZeER3NzFDUTFkeVU1UjVsQWM1aG5CQ3hvM2w4OQ?oc=5"
-    },
-    {
-     "name": "Binance",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaTBrTEpiLVJKSEZiYm13dDZRbkJUajA1ZVRNWm9SZV9yZ1NHeVZwT2tmWjZZWVpUTUJUOHM5SEZ2bjhPUlRTLUtOSmJuU1dSS1A2blNuRlZRMjNycnNLeWxrMkgxbmpGaWtVT0E2cVBib2dkcW5FMEZiTC1adGtJOHZ1Q3Ntb3lVTFVIaFlGdkk?oc=5"
-    },
-    {
-     "name": "Crypto News",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNGFvbjRCeUpHZDhnSWhGd0JBOUdDZjA3c01iOC1LZzJycUthVXgyUmVVdWVsOUlzSVVDNmszTlZNZXFVSVd2ZEZwcU52cS05UktXQl9aanZTT0VyVVRjYUFNQXhFWjZ1aWRtYm1xUlMtXzlRUE1DVmxtN3JwU0duQzg5b0h4T2NIeDc0bm9IQVM?oc=5"
-    }
-   ],
-   "missing": "Exact listing hour"
-  },
-  {
-   "t": "Fidelity Registers Hyperliquid Fund Trust in Delaware",
-   "type": "etf",
-   "status": "officially_announced",
-   "event_date": null,
-   "coins": [
-    "HYPE"
-   ],
-   "rel": "direct",
-   "b": "Fidelity registered a Hyperliquid Fund trust in Delaware, acting as a potential first step toward a spot HYPE ETF launch, though no SEC filing has been made yet.",
-   "per": {
-    "HYPE": "Fidelity trust registration fueled speculation of a potential spot HYPE ETF."
-   },
-   "direction": "positive",
-   "quality": 88,
-   "label": "STRONG CATALYST",
-   "parts": {
-    "credibility": 21,
+    "credibility": 17,
     "relevance": 25,
     "impact": 12,
     "novelty": 15,
     "timing": 15
    },
-   "impact": 9,
+   "impact": 8,
    "s": "building",
    "c": "high",
    "sources": [
     {
-     "name": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTURhd1A5NjZyeEF2dDc4dUJ6YWRjeFloeGlFZ3RSbUJLTUxrdUJEZnVkbzYycEoxMWxERmVXdUJkRkNTa0ZhczloR1dLUFMzYnNHZDRjSlowRWFXTTZpd0MxeHZrVFdMd3ZCZTVUeWxxNXZKeGFtSXZHYjV4TkZfYjdXT0p3UnU2ZVB5UlVpMUtxanVRZDFMVU93NERHNWtPTUszWkJITEUwUQ?oc=5"
-    },
-    {
-     "name": "The Block",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSDhaUHhZSFFzR3E1OTlESkN1M2J3eklkWDV1cldHTjN2ZFBfb1VpSFBtYnBqM1Q5eHBEVlRnVzJFQTFYMDM4UlNwWWxtbUk1a3p3b2VaVXVReF9xUlNNLTR2YzJpZkpJLWdweU5GN2MxV01jMndiMVRJNTZMQ1NVQkVSWlQxWkdHc2c0VjZyaFBwRUtTUzEtQ1cyajJWVzdzTGl4THI2QjFzNE9Lc3FVODlCRTdPMUxDaTg5eldDOTMtMDl5bGVj?oc=5"
-    },
-    {
-     "name": "CoinGape",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQT1JvVF8yamtfZVlteWZST3hBdGNkbjRQMGpkQ0tlMWJqZEo0REhaRlhMdjlPYi00OS16Ym8xWmkxZWVNd01FcTk5dXR1ajh3R3huM0lvYm5NSWZpZUZudGs1QllSMzlLd09rcmg3SGhndVZQWXlwSjdmbFhRc1Z2cHRadVNUNXVkMlpGZlRWY3hiRFpyVE01ZFo0VzFpN2s?oc=5"
+     "name": "cointelegraph.com",
+     "url": "https://cointelegraph.com/news/strk-jumps-starknet-quantum-resistant-l1-nikita-bier?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
    ],
-   "missing": "SEC filing timeline"
+   "missing": "Specific calendar day for the Q1 mainnet launch."
   },
   {
-   "t": "Upbit Lists Ritual, Space and Time, Tellor, and SushiSwap",
-   "type": "listing",
-   "status": "confirmed_upcoming",
-   "event_date": null,
-   "coins": [
-    "RITUAL",
-    "SXT",
-    "TRB",
-    "SUSHI"
-   ],
-   "rel": "direct",
-   "b": "Upbit announced the listing of four new altcoin trading pairs across three markets, adding Ritual, Space and Time, Tellor, and SushiSwap.",
-   "per": {
-    "RITUAL": "Listed on Upbit across three markets, causing a sharp price surge.",
-    "SXT": "Added to Upbit markets.",
-    "TRB": "Added to Upbit markets.",
-    "SUSHI": "Added to Upbit markets."
-   },
-   "direction": "positive",
-   "quality": 87,
-   "label": "STRONG CATALYST",
-   "parts": {
-    "credibility": 12,
-    "relevance": 25,
-    "impact": 20,
-    "novelty": 15,
-    "timing": 15
-   },
-   "impact": 9,
-   "s": "building",
-   "c": "high",
-   "sources": [
-    {
-     "name": "Cryptonews.net",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE91ak1lTjdfOFJaWjdTQVAtSUFieU00ZnhsbDNlX2w1SXlJTlFJX1VROWJhSEMxZDJoSTdyZExlR1hrTEw3ZkFZbU40T1RzQmxJTjUtNkhRcw?oc=5"
-    },
-    {
-     "name": "Wisevoter",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQU3J2ZDAzd0liNHAzbkRGR1VjdHY3T2pkcFIzMWFZVFVXOEpEUG52LTZLUzltc3FCUENBQ29WQVdDbmVGS0d4eFNubFQ2WnlDeVRGZDRSUENVd1d3ajlrS0tMOHRDZjg5QkViTlo2dWMzdGNacFhEZ1QzaXNSeGFxOGU3eUtBRFI0ekdZNE13?oc=5"
-    },
-    {
-     "name": "www.tokenpost.com",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5SeFNYOXl6bkljZ2M0ZHR5dWpJQS11Z0l1WjE3SS1lcW9zSDRqcl9BWTY2QXBjS0NPbVBCYXlhV2J0VENFWlR3SmNya05FZ3Q2azdsRTJnS1E?oc=5"
-    }
-   ],
-   "missing": "Exact trading start times"
-  },
-  {
-   "t": "Zcash Token Holders Favor Faster 20-Second Blocks",
+   "t": "Zcash Bonsai Quantum-Safe Upgrade",
    "type": "mainnet",
    "status": "confirmed_upcoming",
    "event_date": null,
@@ -142,9 +44,131 @@
     "ZEC"
    ],
    "rel": "direct",
-   "b": "Nearly 99% of voting ZEC holders backed reducing block times from 25 seconds to 20 seconds, while developers work on mining fixes.",
+   "b": "Zcash developers reached broad consensus to deploy the Bonsai signature scheme upgrade in December, driving ZEC gains amid quantum concerns.",
    "per": {
-    "ZEC": "Community voted overwhelmingly to reduce block times to 20 seconds."
+    "ZEC": "Preparing to deploy the quantum-safe Bonsai signature scheme upgrade in December."
+   },
+   "direction": "positive",
+   "quality": 84,
+   "label": "STRONG CATALYST",
+   "parts": {
+    "credibility": 17,
+    "relevance": 25,
+    "impact": 12,
+    "novelty": 15,
+    "timing": 15
+   },
+   "impact": 8,
+   "s": "building",
+   "c": "high",
+   "sources": [
+    {
+     "name": "decrypt.co",
+     "url": "https://decrypt.co/384534/zcash-pumps-bitcoin-crashes-quantum-safe-upgrade"
+    }
+   ],
+   "missing": "The exact deployment date in December."
+  },
+  {
+   "t": "Upbit Lists STABLE, OUSD, and FDUSD",
+   "type": "listing",
+   "status": "confirmed_upcoming",
+   "event_date": "2026-12-04",
+   "coins": [
+    "STABLE",
+    "OUSD",
+    "FDUSD"
+   ],
+   "rel": "direct",
+   "b": "Upbit has officially announced the listing of STABLE, OUSD, and FDUSD for spot trading on December 4, 2026.",
+   "per": {
+    "STABLE": "Upbit listing on Dec 4 provides increased spot accessibility.",
+    "OUSD": "Upbit listing on Dec 4 provides increased spot accessibility.",
+    "FDUSD": "Upbit listing on Dec 4 provides increased spot accessibility."
+   },
+   "direction": "positive",
+   "quality": 79,
+   "label": "STRONG CATALYST",
+   "parts": {
+    "credibility": 12,
+    "relevance": 25,
+    "impact": 12,
+    "novelty": 15,
+    "timing": 15
+   },
+   "impact": 8,
+   "s": "building",
+   "c": "high",
+   "sources": [
+    {
+     "name": "Crypto Briefing",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBKdElPLVl0VktEcjNWTlNJM3ExZU5sc0VwYW1PbVhYdWN6TzVXV0Exbmhpa0JCUzBkT29nRTluRnlnS0lPS19aSlFVd0dXR0lRaE5DbTFNLWU0NzVMaUZ2Yk1GOHhNZjlDTWpnTzB6el9PRklZNVJJ?oc=5"
+    },
+    {
+     "name": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVkg2dFRQMTFSOXB5QTUxRkNpLW5ySW9RNDlpNEtoLTNXbTR5YWxYcDBLdnkzRjRRbkNETzVDeXBvczB3d2g3WU5hYzZ5TlRNVzI3S08wRk5DWkgwOVlpLVBVVmliWmV1R255aUxSdEhaQ2czcVVMSGZONG93VVZweFhiZk9XRkFONzBVRTREU3BYQVFPcjg2MDRUeFlONWtubjkzNFZJTm5tcFdmc0lPVEhsSm5TVnp0LWc?oc=5"
+    },
+    {
+     "name": "CoinGabbar",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYk1JQ28xYkktVVQtX2wwNUN4TkxwUDN3STV6WE9WRTlBWnhQTk5KUll6c3llTW5GUXJ0MDdXV2JWMzZvRnU5MTdZVzFGNFlVYjJuQmRsVG1aR0ZVNmNxZUlMdmhTOGs0eHFzZTI3Q2w1SnBQREVBbUQzV2JPcnRSdmp5MjVlemRzTjhERDhuaVFIUQ?oc=5"
+    }
+   ],
+   "missing": "Exact trading start times and pair details beyond spot trading."
+  },
+  {
+   "t": "Coinbase to Suspend Trading in Five Assets Including AXIS",
+   "type": "delisting",
+   "status": "confirmed_upcoming",
+   "event_date": "2027-01-04",
+   "coins": [
+    "AXIS"
+   ],
+   "rel": "direct",
+   "b": "Coinbase will suspend trading in five crypto assets, including AXIS, on January 4, 2027.",
+   "per": {
+    "AXIS": "Scheduled for trading suspension on Coinbase on January 4."
+   },
+   "direction": "negative",
+   "quality": 77,
+   "label": "NEGATIVE CATALYST",
+   "parts": {
+    "credibility": 10,
+    "relevance": 25,
+    "impact": 12,
+    "novelty": 15,
+    "timing": 15
+   },
+   "impact": 8,
+   "s": "building",
+   "c": "high",
+   "sources": [
+    {
+     "name": "www.tokenpost.com",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9NVlNLbG1xSFRXR21QUFAxdjBaY0RkeWR0QUx1OVYxV2xCSVRMaTlHVnYxTzh1bV9Kb1dHRG00OG43LXpiTFNMblUxZ1FDQ0NZcnY1VFRZUnA?oc=5"
+    },
+    {
+     "name": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSkg0TllqMHVYYThxV1hUaThKS3VkUjVsQzZOdE9ZZ0x4V1EzSmFtTUtPNDRlckQ2RGRsNlZad3VOWU85S2EybVY3LWdqOFVteEpJbU1RSS1YN01TazFxa0paVUJQLTRkVWJFTER6Y0VaZnB1dFlHRmNXQmlpbXVGdFJETzVkMXVRVWc?oc=5"
+    },
+    {
+     "name": "www.tokenpost.com",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yYWYzZTlkb0VJWlRBRXAyZ0RMcndjUFhjdGNHMllqWGhndGRLLVZpdXlrbno0ZWVMRnFoXzlnMlE3ekhLN0JmYi0weHJ3QmRnSWxPR0I5cjZsZw?oc=5"
+    }
+   ],
+   "missing": "The specific tickers of all five assets slated for suspension."
+  },
+  {
+   "t": "Ethereum Post-Quantum Validator Test",
+   "type": "mainnet",
+   "status": "confirmed_upcoming",
+   "event_date": null,
+   "coins": [
+    "ETH"
+   ],
+   "rel": "direct",
+   "b": "Developers aim to launch a post-quantum test across 182 nodes involving 65,536 validators to process quantum-resistant votes.",
+   "per": {
+    "ETH": "Undergoing a quantum-resistant validator test across nodes."
    },
    "direction": "positive",
    "quality": 77,
@@ -161,51 +185,45 @@
    "c": "high",
    "sources": [
     {
-     "name": "coindesk.com",
-     "url": "https://www.coindesk.com/tech/2026/12/01/zcash-holders-favor-faster-20-second-blocks-as-foundry-seeks-mining-fixes-first"
+     "name": "cointelegraph.com",
+     "url": "https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
    ],
-   "missing": "Exact implementation date"
+   "missing": "Exact hour of deployment."
   },
   {
-   "t": "Abu Dhabi Exchange to List Grayscale Bitcoin and Ethereum ETFs",
-   "type": "etf",
+   "t": "Coinbase Disables ZetaChain Trading",
+   "type": "delisting",
    "status": "confirmed_upcoming",
-   "event_date": "2025-12-09",
+   "event_date": "2026-12-07",
    "coins": [
-    "BTC",
-    "ETH"
+    "ZETA"
    ],
    "rel": "direct",
-   "b": "The Abu Dhabi Exchange is scheduled to list Grayscale's Bitcoin and Ethereum ETFs starting December 9.",
+   "b": "Coinbase is scheduled to disable trading for ZetaChain starting from December 7.",
    "per": {
-    "BTC": "Grayscale Bitcoin ETF listing on the Abu Dhabi Exchange on Dec. 9.",
-    "ETH": "Grayscale Ethereum ETF listing on the Abu Dhabi Exchange on Dec. 9."
+    "ZETA": "Trading disabled on Coinbase beginning December 7."
    },
-   "direction": "positive",
-   "quality": 64,
-   "label": "MODERATE CATALYST",
+   "direction": "negative",
+   "quality": 75,
+   "label": "NEGATIVE CATALYST",
    "parts": {
-    "credibility": 10,
-    "relevance": 12,
+    "credibility": 8,
+    "relevance": 25,
     "impact": 12,
     "novelty": 15,
     "timing": 15
    },
-   "impact": 6,
+   "impact": 8,
    "s": "building",
-   "c": "medium",
+   "c": "high",
    "sources": [
     {
-     "name": "Bitcoin Magazine",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4xdTdqTGM4aGsxVllzcW9Nb05ucGdBZDU3RHBpV1ZDcjdzYVl1dWVIMWVnMHdYRFpoT2FYUkZrMDZERzY2ay0xLWdCVVNBa3p6MllnRUh2a0N2UXplSmRRQU5pbzdLVEhjMDZKS21OWUFJdUtRal93?oc=5"
-    },
-    {
-     "name": "FXDailyReport.Com",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQ0tYZFE5YU1vcUtjY29QbDdjd3l6S0JHb3ZvRjItenJkWkEyeWc5UU1oaFZzTU1yTEpNMTlMY0gxeWhjQ2czUXI0Z3FSalRoakFOSXpmOS1vUmlOc3JuUFZHWTUwdnZqOXJFbnBPT2FoeXZxY1pxck90b1lobUhadWFGOHVRc1FoNV9NNGJKMkRKVzdN?oc=5"
+     "name": "CoinGabbar",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5YblJJNUxsZ0h2WF9fUFBiV1p2VXVqakxXOGlKQ0MtV2pfVzRPX2V4RGltQlFnMmtzQmhsUWc4WnFkOXdFeFMyX0JqS01sUlZkUFVCR3pBQlgtZkJ0RDFhRHVDMDBndVR3TWUyNVpmenFvN180dkdrU0s1OA?oc=5"
     }
    ],
-   "missing": "Trading volume expectations"
+   "missing": "Exact time of the trading halt."
   }
  ]
 }
