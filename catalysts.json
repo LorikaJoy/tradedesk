@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-05T04:43:50.826447+00:00",
+ "updated": "2026-12-05T13:49:06.240363+00:00",
  "cards": [
   {
-   "t": "Fidelity files for NEAR and Hyperliquid ETFs",
+   "t": "Fidelity Files for NEAR and Hyperliquid ETFs",
    "type": "etf",
-   "status": "confirmed_upcoming",
+   "status": "officially_announced",
    "event_date": null,
    "coins": [
     "NEAR",
     "HYPE"
    ],
    "rel": "direct",
-   "b": "Fidelity has officially filed registration documents with the SEC for new exchange-traded products tracking NEAR and Hyperliquid.",
+   "b": "Fidelity has officially filed with the SEC for exchange-traded funds tracking NEAR and Hyperliquid, expanding its altcoin product lineup.",
    "per": {
-    "NEAR": "Fidelity's filing is a significant institutional development for the token.",
-    "HYPE": "Fidelity's filing is a significant institutional development for the token."
+    "NEAR": "Fidelity filed for a NEAR exchange-traded fund with cash staking payouts.",
+    "HYPE": "Fidelity filed for a staking-enabled HYPE spot ETP."
    },
    "direction": "positive",
    "quality": 96,
@@ -31,205 +31,85 @@
    "c": "high",
    "sources": [
     {
-     "name": "MLQ.ai",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMGZIQWdrQnhZZ3l1bGlxMnQtR2dmajR4NWNnTFU4ZDZnSXFpN1FHQ3pFdGhxYzRfUUU2bzRwNjEza2plajJ5elpmS1hUTVVhUXN2dkZuQnJNWHJ0N2tpS1JZVTlESVlmeHJJR1ZNUm1CZXp1UVNkYkxGb1JWN2xNWlFBM25SYU5QdHBIQlpB?oc=5"
+     "name": "bloomingbit",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5JMVRZaGxETmhtWEFodHFtTXdCeWZkaVNQZjZfMlFOWDhEMnl4SXo5RThKdEhSclprdmxNdXlQY3V1dU4tX0tVNkZoU2JiWURuZ0hPNQ?oc=5"
     },
     {
-     "name": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVGI3dHJHZ3ZQSmNQVmVPakI0Q3hseUN6ZnNBcDRGZnJ0cWw5aUN0d2Z2UE9ucG14c2NVMERTdmViaGw0Uko0QWIwZjJpbmVjNnJSclpSdG95a2Q1NS01dG95RnExY2IwTklOR21maC1OUjBfU096ZjVEM2sxSkR3RUhMS2dJajRMLXlUUkUxU1lUMUFwSjJiNDRVZGFxTkJTT05DSHRqbU50SzVCTzNUWFJSZmxuQmVzMWJj?oc=5"
+     "name": "BigGo Finance",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QdzFDQ2xEdU1EX0tqYnZaaHBMTnJab0VNRkJ2bVFGdHRvRTE2UElxQkozUjV0cUdKbmwwVzhZUUUzeXo0dmlVNUdDQVZWNldRNnAxTGVuMGFsaUFLZ3BQMFR4TUxmSTFDLVFBb2k3MU9ocFZsNmc?oc=5"
     },
     {
-     "name": "Traders Union",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWFpqeHBuWkNjTmRHdENISkpTZEdDcjVYQWpRNlRvZVk1eHRjV3NrWHFGQWw1b2pzUjJoMFAxNmhvTVpsVEdHSFNoeFFHaUVKZjhPWGxYVzBGZEQ0blUxX2VTR093MDEzdzVwRXpncmFYc2hJSXVIRFoyMVNOX01LaGxQeDZUMExHX3FnRUcwQ0w1cUZDT2lsXzJjaEVqUURNeUFZ?oc=5"
-    },
-    {
-     "name": "PrimeXBT",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSzZ1bkUtV1pfTzdpSUduNHpoZG1GRThjWUVsLUxrM2dPUlE1Z1pvdGhUTEFod0dKREVTNnZVSUZQcUdTR3I0TnI4bVFxUXNOZjk5bnItSTVpRDlqT1ozbk54cmk0MjZlZThqSmZYTFZGdXdoVFVCa2djeTkybTA3R0FCbUFkdTBPQ0VhRkRDMF96U3NISGpaSnB2TQ?oc=5"
+     "name": "theblock.co",
+     "url": "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740"
     }
    ],
-   "missing": "Specific approval dates"
+   "missing": "Exact approval and trading dates are not yet specified."
   },
   {
-   "t": "Zcash quantum-safe upgrade planned",
+   "t": "Bitcoin Developers Plan Quantum-Resistant Proposals for January",
    "type": "mainnet",
    "status": "confirmed_upcoming",
-   "event_date": null,
+   "event_date": "2027-01-31",
    "coins": [
-    "ZEC"
+    "BTC"
    ],
    "rel": "direct",
-   "b": "Zcash developers reached consensus to deploy a quantum-safe signature scheme called Bonsai in December.",
+   "b": "Bitcoin core developers and contributors are moving up their post-quantum timeline, promising quantum security upgrade proposals by the end of January.",
    "per": {
-    "ZEC": "The announcement of the upgrade triggered a 17% price increase despite broader market volatility."
+    "BTC": "Developers are rushing post-quantum proposals to address looming encryption threats."
    },
    "direction": "positive",
-   "quality": 84,
+   "quality": 94,
    "label": "STRONG CATALYST",
    "parts": {
-    "credibility": 17,
+    "credibility": 19,
     "relevance": 25,
-    "impact": 12,
+    "impact": 20,
     "novelty": 15,
     "timing": 15
    },
-   "impact": 8,
+   "impact": 9,
    "s": "building",
    "c": "high",
    "sources": [
+    {
+     "name": "cointelegraph.com",
+     "url": "https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
     {
      "name": "decrypt.co",
-     "url": "https://decrypt.co/384534/zcash-pumps-bitcoin-crashes-quantum-safe-upgrade"
+     "url": "https://decrypt.co/384548/morning-minute-bitcoin-core-developers-promise-quantum-proposals-by-end-of-january"
     }
    ],
-   "missing": "Exact activation date within December"
+   "missing": "The exact technical specifications and adoption timeline by miners remain to be finalized."
   },
   {
-   "t": "Starknet quantum-resistant L1 plans",
-   "type": "mainnet",
-   "status": "confirmed_upcoming",
-   "event_date": "2027-03-31",
-   "coins": [
-    "STRK"
-   ],
-   "rel": "direct",
-   "b": "Starknet has unveiled plans for a quantum-resistant Layer 1 and is targeting a Q1 2027 mainnet launch.",
-   "per": {
-    "STRK": "The announcement led to a price jump of over 40%."
-   },
-   "direction": "positive",
-   "quality": 84,
-   "label": "STRONG CATALYST",
-   "parts": {
-    "credibility": 17,
-    "relevance": 25,
-    "impact": 12,
-    "novelty": 15,
-    "timing": 15
-   },
-   "impact": 8,
-   "s": "building",
-   "c": "high",
-   "sources": [
-    {
-     "name": "cointelegraph.com",
-     "url": "https://cointelegraph.com/news/strk-jumps-starknet-quantum-resistant-l1-nikita-bier?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    }
-   ],
-   "missing": "None"
-  },
-  {
-   "t": "Ethereum quantum-resistant validation test",
-   "type": "mainnet",
-   "status": "confirmed_upcoming",
-   "event_date": "2026-12-08",
-   "coins": [
-    "ETH"
-   ],
-   "rel": "direct",
-   "b": "Developers are scheduled to launch a test across 182 nodes to evaluate vote processing signed with quantum-resistant keys.",
-   "per": {
-    "ETH": "Part of ongoing security infrastructure testing."
-   },
-   "direction": "positive",
-   "quality": 84,
-   "label": "STRONG CATALYST",
-   "parts": {
-    "credibility": 17,
-    "relevance": 25,
-    "impact": 12,
-    "novelty": 15,
-    "timing": 15
-   },
-   "impact": 8,
-   "s": "building",
-   "c": "high",
-   "sources": [
-    {
-     "name": "cointelegraph.com",
-     "url": "https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    }
-   ],
-   "missing": "None"
-  },
-  {
-   "t": "Upbit lists STABLE, OUSD, and FDUSD",
-   "type": "listing",
-   "status": "completed",
-   "event_date": "2026-12-04",
-   "coins": [
-    "STABLE",
-    "OUSD",
-    "FDUSD"
-   ],
-   "rel": "direct",
-   "b": "Upbit initiated spot trading for STABLE, OUSD, and FDUSD on December 4, 2026.",
-   "per": {
-    "STABLE": "STABLE experienced a temporary price spike followed by a decline after the listing news."
-   },
-   "direction": "positive",
-   "quality": 70,
-   "label": "COMPLETED CATALYST",
-   "parts": {
-    "credibility": 12,
-    "relevance": 25,
-    "impact": 12,
-    "novelty": 15,
-    "timing": 6
-   },
-   "impact": 7,
-   "s": "fading",
-   "c": "medium",
-   "sources": [
-    {
-     "name": "Cryptonews.net",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE81LXNKcTJLV0lmckt0RE1aMUVraThncXBQRzZXYm5qa1N3TndJaWVoTkNqXy1qVC15MDVITHJOM1E5aEFUTFY3UElKRjc0d2tKTlB5U2wyVQ?oc=5"
-    },
-    {
-     "name": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVkg2dFRQMTFSOXB5QTUxRkNpLW5ySW9RNDlpNEtoLTNXbTR5YWxYcDBLdnkzRjRRbkNETzVDeXBvczB3d2g3WU5hYzZ5TlRNVzI3S08wRk5DWkgwOVlpLVBVVmliWmV1R255aUxSdEhaQ2czcVVMSGZONG93VVZweFhiZk9XRkFONzBVRTREU3BYQVFPcjg2MDRUeFlONWtubjkzNFZJTm5tcFdmc0lPVEhsSm5TVnp0LWc?oc=5"
-    },
-    {
-     "name": "CoinGabbar",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYk1JQ28xYkktVVQtX2wwNUN4TkxwUDN3STV6WE9WRTlBWnhQTk5KUll6c3llTW5GUXJ0MDdXV2JWMzZvRnU5MTdZVzFGNFlVYjJuQmRsVG1aR0ZVNmNxZUlMdmhTOGs0eHFzZTI3Q2w1SnBQREVBbUQzV2JPcnRSdmp5MjVlemRzTjhERDhuaVFIUQ?oc=5"
-    }
-   ],
-   "missing": "None"
-  },
-  {
-   "t": "Metaplanet strategy shift on Bitcoin holdings",
-   "type": "treasury",
-   "status": "confirmed_upcoming",
+   "t": "Metaplanet Considers Selling 15% of Bitcoin Holdings for Share Buyback",
+   "type": "buyback",
+   "status": "officially_announced",
    "event_date": null,
    "coins": [
     "BTC"
    ],
-   "rel": "indirect",
-   "b": "Metaplanet dropped its 100,000 BTC target and is considering selling up to 15% of its Bitcoin treasury to buy back its own shares.",
+   "rel": "direct",
+   "b": "Metaplanet dropped its 100,000 Bitcoin target and opened the door to selling approximately 15% of its holdings to fund share buybacks.",
    "per": {
-    "BTC": "Potential sell pressure from a known corporate treasury holder."
+    "BTC": "Treasury holdings may face potential sales of roughly 15% to support share buybacks."
    },
-   "direction": "negative",
-   "quality": 68,
-   "label": "NEGATIVE CATALYST",
+   "direction": "mixed",
+   "quality": 88,
+   "label": "STRONG CATALYST",
    "parts": {
     "credibility": 21,
-    "relevance": 12,
-    "impact": 5,
+    "relevance": 25,
+    "impact": 12,
     "novelty": 15,
     "timing": 15
    },
-   "impact": 7,
+   "impact": 9,
    "s": "building",
-   "c": "medium",
+   "c": "high",
    "sources": [
-    {
-     "name": "Blockchainreporter",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE00enppaDg5ZXdKd1lEYUNsb2pocmI2MWRHUWVFckhTaUYtRFVBeENGTnVIRmJNSlR6QzRNS3B6QnRIRzhXM21WZV91QklyeldxMFFRcDE4WFd4bEw3UTVyUFJLdEZaNzV0eEROLS1QaXR3UGc?oc=5"
-    },
-    {
-     "name": "cointelegraph.com",
-     "url": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
     {
      "name": "cointelegraph.com",
      "url": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
@@ -237,9 +117,13 @@
     {
      "name": "decrypt.co",
      "url": "https://decrypt.co/384545/metaplanet-could-sell-15-of-its-bitcoin-ditches-100000-btc-target"
+    },
+    {
+     "name": "theblock.co",
+     "url": "https://www.theblock.co/news/markets/2026-12-04-metaplanet-to-sell-15-of-bitcoin-450130"
     }
    ],
-   "missing": "Date of potential sales"
+   "missing": "The exact timing and execution details of the potential token sales and buybacks are unannounced."
   }
  ]
 }
