@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T13:49:06.240363+00:00",
+ "updated": "2026-12-05T21:40:47.074138+00:00",
  "cards": [
   {
    "t": "Fidelity Files for NEAR and Hyperliquid ETFs",
@@ -7,14 +7,12 @@
    "status": "officially_announced",
    "event_date": null,
    "coins": [
-    "NEAR",
-    "HYPE"
+    "NEAR"
    ],
    "rel": "direct",
-   "b": "Fidelity has officially filed with the SEC for exchange-traded funds tracking NEAR and Hyperliquid, expanding its altcoin product lineup.",
+   "b": "Fidelity has officially filed S-1 applications with the SEC for new exchange-traded funds tracking NEAR and Hyperliquid, including staking features for NEAR.",
    "per": {
-    "NEAR": "Fidelity filed for a NEAR exchange-traded fund with cash staking payouts.",
-    "HYPE": "Fidelity filed for a staking-enabled HYPE spot ETP."
+    "NEAR": "Fidelity's ETF filing could boost institutional demand and visibility."
    },
    "direction": "positive",
    "quality": 96,
@@ -39,91 +37,15 @@
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QdzFDQ2xEdU1EX0tqYnZaaHBMTnJab0VNRkJ2bVFGdHRvRTE2UElxQkozUjV0cUdKbmwwVzhZUUUzeXo0dmlVNUdDQVZWNldRNnAxTGVuMGFsaUFLZ3BQMFR4TUxmSTFDLVFBb2k3MU9ocFZsNmc?oc=5"
     },
     {
-     "name": "theblock.co",
-     "url": "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740"
-    }
-   ],
-   "missing": "Exact approval and trading dates are not yet specified."
-  },
-  {
-   "t": "Bitcoin Developers Plan Quantum-Resistant Proposals for January",
-   "type": "mainnet",
-   "status": "confirmed_upcoming",
-   "event_date": "2027-01-31",
-   "coins": [
-    "BTC"
-   ],
-   "rel": "direct",
-   "b": "Bitcoin core developers and contributors are moving up their post-quantum timeline, promising quantum security upgrade proposals by the end of January.",
-   "per": {
-    "BTC": "Developers are rushing post-quantum proposals to address looming encryption threats."
-   },
-   "direction": "positive",
-   "quality": 94,
-   "label": "STRONG CATALYST",
-   "parts": {
-    "credibility": 19,
-    "relevance": 25,
-    "impact": 20,
-    "novelty": 15,
-    "timing": 15
-   },
-   "impact": 9,
-   "s": "building",
-   "c": "high",
-   "sources": [
-    {
-     "name": "cointelegraph.com",
-     "url": "https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+     "name": "MLQ.ai",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMGZIQWdrQnhZZ3l1bGlxMnQtR2dmajR4NWNnTFU4ZDZnSXFpN1FHQ3pFdGhxYzRfUUU2bzRwNjEza2plajJ5elpmS1hUTVVhUXN2dkZuQnJNWHJ0N2tpS1JZVTlESVlmeHJJR1ZNUm1CZXp1UVNkYkxGb1JWN2xNWlFBM25SYU5QdHBIQlpB?oc=5"
     },
     {
-     "name": "decrypt.co",
-     "url": "https://decrypt.co/384548/morning-minute-bitcoin-core-developers-promise-quantum-proposals-by-end-of-january"
+     "name": "BigGo Finance",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1SQkMyVDI2c0NQeEFFQzBYMTZ5eGV2VmxaSkI0OUNzMGVSU19kY0Jja3VBU2ZhdWYxZU54d1FtT1BIR3N5M0NaRng0bTM2UlRZbldIUnNwZ1lENDFBVmQtb2ptRjl5bF8yY25INjFvSWtReVNPWEE?oc=5"
     }
    ],
-   "missing": "The exact technical specifications and adoption timeline by miners remain to be finalized."
-  },
-  {
-   "t": "Metaplanet Considers Selling 15% of Bitcoin Holdings for Share Buyback",
-   "type": "buyback",
-   "status": "officially_announced",
-   "event_date": null,
-   "coins": [
-    "BTC"
-   ],
-   "rel": "direct",
-   "b": "Metaplanet dropped its 100,000 Bitcoin target and opened the door to selling approximately 15% of its holdings to fund share buybacks.",
-   "per": {
-    "BTC": "Treasury holdings may face potential sales of roughly 15% to support share buybacks."
-   },
-   "direction": "mixed",
-   "quality": 88,
-   "label": "STRONG CATALYST",
-   "parts": {
-    "credibility": 21,
-    "relevance": 25,
-    "impact": 12,
-    "novelty": 15,
-    "timing": 15
-   },
-   "impact": 9,
-   "s": "building",
-   "c": "high",
-   "sources": [
-    {
-     "name": "cointelegraph.com",
-     "url": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-     "name": "decrypt.co",
-     "url": "https://decrypt.co/384545/metaplanet-could-sell-15-of-its-bitcoin-ditches-100000-btc-target"
-    },
-    {
-     "name": "theblock.co",
-     "url": "https://www.theblock.co/news/markets/2026-12-04-metaplanet-to-sell-15-of-bitcoin-450130"
-    }
-   ],
-   "missing": "The exact timing and execution details of the potential token sales and buybacks are unannounced."
+   "missing": "Approval dates and specific fee structures."
   }
  ]
 }
