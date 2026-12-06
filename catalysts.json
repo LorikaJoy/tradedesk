@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T21:40:47.074138+00:00",
+ "updated": "2026-12-06T02:46:05.334715+00:00",
  "cards": [
   {
    "t": "Fidelity Files for NEAR and Hyperliquid ETFs",
@@ -7,12 +7,14 @@
    "status": "officially_announced",
    "event_date": null,
    "coins": [
-    "NEAR"
+    "NEAR",
+    "HYPE"
    ],
    "rel": "direct",
-   "b": "Fidelity has officially filed S-1 applications with the SEC for new exchange-traded funds tracking NEAR and Hyperliquid, including staking features for NEAR.",
+   "b": "Fidelity has officially filed with the SEC for new exchange-traded funds tracking NEAR (including a version with cash staking payouts) and Hyperliquid.",
    "per": {
-    "NEAR": "Fidelity's ETF filing could boost institutional demand and visibility."
+    "NEAR": "Fidelity filed an S-1 for a NEAR ETF featuring cash staking payouts.",
+    "HYPE": "Fidelity filed for a Hyperliquid ETF."
    },
    "direction": "positive",
    "quality": 96,
@@ -37,15 +39,15 @@
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QdzFDQ2xEdU1EX0tqYnZaaHBMTnJab0VNRkJ2bVFGdHRvRTE2UElxQkozUjV0cUdKbmwwVzhZUUUzeXo0dmlVNUdDQVZWNldRNnAxTGVuMGFsaUFLZ3BQMFR4TUxmSTFDLVFBb2k3MU9ocFZsNmc?oc=5"
     },
     {
-     "name": "MLQ.ai",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMGZIQWdrQnhZZ3l1bGlxMnQtR2dmajR4NWNnTFU4ZDZnSXFpN1FHQ3pFdGhxYzRfUUU2bzRwNjEza2plajJ5elpmS1hUTVVhUXN2dkZuQnJNWHJ0N2tpS1JZVTlESVlmeHJJR1ZNUm1CZXp1UVNkYkxGb1JWN2xNWlFBM25SYU5QdHBIQlpB?oc=5"
-    },
-    {
      "name": "BigGo Finance",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1SQkMyVDI2c0NQeEFFQzBYMTZ5eGV2VmxaSkI0OUNzMGVSU19kY0Jja3VBU2ZhdWYxZU54d1FtT1BIR3N5M0NaRng0bTM2UlRZbldIUnNwZ1lENDFBVmQtb2ptRjl5bF8yY25INjFvSWtReVNPWEE?oc=5"
+    },
+    {
+     "name": "Crypto News",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE50LXhXQlVKQUFmMnZDcjE1M1Q1b2dmRjdfaFFrV0s1R1hFRlZuTEEtUWUyWTlVUi1Hc1VqY1FEX2NmZWdZdzNKdUlRWVhMdlRhSjQ1QWNadDJuanRtTG9SeEdpRXpGWWJHQ1ZnNw?oc=5"
     }
    ],
-   "missing": "Approval dates and specific fee structures."
+   "missing": "Approval dates and final fee structures are not yet known."
   }
  ]
 }
