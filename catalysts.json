@@ -1,92 +1,8 @@
 {
- "updated": "2026-12-06T19:26:24.338523+00:00",
+ "updated": "2026-12-07T01:23:10.028929+00:00",
  "cards": [
   {
-   "t": "Ethereum Foundation Urges Tornado Cash Users to Withdraw Funds",
-   "type": "other",
-   "status": "ongoing",
-   "event_date": null,
-   "coins": [
-    "ETH"
-   ],
-   "rel": "direct",
-   "b": "The Ethereum Foundation flagged a vulnerability in the BN254 curve used by Tornado Cash and other privacy tools, urging users to calmly withdraw their funds over the coming weeks.",
-   "per": {
-    "ETH": "Smart contract privacy tools utilizing the flagged curve face security risks, though the foundation noted regular ETH holders do not need to take action."
-   },
-   "direction": "negative",
-   "quality": 91,
-   "label": "NEGATIVE CATALYST",
-   "parts": {
-    "credibility": 19,
-    "relevance": 25,
-    "impact": 20,
-    "novelty": 15,
-    "timing": 12
-   },
-   "impact": 9,
-   "s": "building",
-   "c": "high",
-   "sources": [
-    {
-     "name": "decrypt.co",
-     "url": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw"
-    },
-    {
-     "name": "theblock.co",
-     "url": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811"
-    }
-   ],
-   "missing": "Exact timeline for patch deployments by affected privacy protocols."
-  },
-  {
-   "t": "Starknet Proposes Quantum-Resistant Layer-1 Blockchain",
-   "type": "mainnet",
-   "status": "confirmed_upcoming",
-   "event_date": "2027-03-31",
-   "coins": [
-    "STRK"
-   ],
-   "rel": "direct",
-   "b": "Starknet has proposed an independent, quantum-resistant Layer-1 blockchain split from Ethereum, targeting a Q1 2027 launch following community backing for independent post-quantum research.",
-   "per": {
-    "STRK": "The proposed independent quantum-resistant L1 and community backing drove strong positive sentiment and price gains."
-   },
-   "direction": "positive",
-   "quality": 87,
-   "label": "STRONG CATALYST",
-   "parts": {
-    "credibility": 12,
-    "relevance": 25,
-    "impact": 20,
-    "novelty": 15,
-    "timing": 15
-   },
-   "impact": 9,
-   "s": "building",
-   "c": "high",
-   "sources": [
-    {
-     "name": "BitKE",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE40c0w3dHZLR3BUOWZhVEFwZTlaNmtsZlhLWktNd3F6TUdhSXVfWGprSnVsLXp1dXZ1N19pSTdwMDZBWHZleHYtZE11WWNWVHg4X3RsNFl5cWRjYUhqYXYyeDBmeTFsbDY2LW51enRLOA?oc=5"
-    },
-    {
-     "name": "CoinMarketCap",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWmtLZE5DRDE5MVJIaXE5U3BpcGFhaU0yaVlUTTZ1ZjlkY05FNTZLZFlucXEtbWc0eHpDUmM0VmpUSjQ3T3FqbU5KbkxEMWotMVU5TlJ2Z0NmaWxhZEVrWmFCcTZieGJLajBxOFpjMFVaOU1xdHZ0c0QtTmtKZW5pUnlyWFpxQXF1bjRB?oc=5"
-    },
-    {
-     "name": "\ub514\uc9c0\ud138\ud22c\ub370\uc774",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQ2VpQU11YXZMUVlISnVWeDZzV2FoUGE1bHBPa3pfS1dQVUo1OGE0Z3hKRFl6a3FZYVREdDNkaGhYOXlrX1R2U2lOQktBbGZIWE5kLWR4UUl3anFWV2NNWUI0VkVBV3ZnZ21ZTlF4OVdRTTFpZ3BxMEQzSFhDUWRpeVhkTWhDclRtQUt3X2hSMUZma19GN3VXQ1FpUExGaEFscUZaa0dINUFEdXNwcWNvOHRET0VTWUZucmc?oc=5"
-    },
-    {
-     "name": "CoinMarketCap",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeDBMZ21qcGdzc3MyTGdZVElZNkRjVzd5b2NrYlE4d1BOZ2VXZlRoem1oa0ZfTUFhc0RkT0hZZzJ5VGluNTJYMjJocFotdm9GdUFBZy1IMG1KWVFzUkZyYnhmcmppM1NBejI0dzVaNXJtV19Qd096RS1FRnlxeWdfSkZucjIxVGpNZnNOQzhtUy1nMkkzQ3lKWlJRQjc5dGEtcmN5aFhR?oc=5"
-    }
-   ],
-   "missing": "Exact launch date within Q1 2027 and technical architecture details."
-  },
-  {
-   "t": "Zilliqa Hard Fork and Ethereum Migration Scheduled",
+   "t": "Zilliqa Network Migration to Ethereum and Hard Fork",
    "type": "mainnet",
    "status": "confirmed_upcoming",
    "event_date": "2026-12-18",
@@ -94,9 +10,9 @@
     "ZIL"
    ],
    "rel": "direct",
-   "b": "Zilliqa is migrating to Ethereum and has scheduled a hard fork for December 18, 2026.",
+   "b": "Zilliqa is migrating to Ethereum alongside a hard fork scheduled for December 18.",
    "per": {
-    "ZIL": "The token is moving to Ethereum via a hard fork on December 18."
+    "ZIL": "Undergoing a network migration to Ethereum and a hard fork on December 18."
    },
    "direction": "positive",
    "quality": 83,
@@ -117,10 +33,10 @@
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01RDBWNEVUd25PbG9VZmpnV2xwdHVIZ3JSTzQxeXZ3Z2ZVVDhvMEs4ZkJZX09NLU1nQmg2V1h2SVFaN0tReFRJeFo0eXRJSlh0S09pNk9CYWFKbE9PczhtR0RBZ1R4Q0w2RGxOcnlOSjhXYUZUb0d5c1VWR1B1bHc?oc=5"
     }
    ],
-   "missing": "Specific block height and migration mechanism details."
+   "missing": "Specific block height or exact time of the hard fork is not provided."
   },
   {
-   "t": "CEX.IO to Delist Pi Network Token",
+   "t": "CEX.IO Delisting PI Token",
    "type": "delisting",
    "status": "confirmed_upcoming",
    "event_date": "2026-12-24",
@@ -128,7 +44,7 @@
     "PI"
    ],
    "rel": "direct",
-   "b": "CEX.IO has announced it will end trading for the Pi Network token (PI) on December 24, 2026.",
+   "b": "CEX.IO has announced that it will end trading for PI on December 24.",
    "per": {
     "PI": "Trading support on CEX.IO ends on December 24."
    },
@@ -151,45 +67,7 @@
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMjROa2J0R2hBMUNRTU5GaGREc19kc2hYUUoxcHJFeUZUc3l0amZmckNmRGhqSU5XMTdFWERhNkUtbUxHV0xBaWtsdHh4aU5lb1pJQ1hHbExYeVBkMENrUWg3czY3N0JNTEFvMDE1alFPZzdzRl8zR1ZobjZDMVA1YVZrVTNhU2M?oc=5"
     }
    ],
-   "missing": "Whether other exchanges plan similar delistings."
-  },
-  {
-   "t": "Binance Launches $10 Million Post-Quantum Upgrade Program",
-   "type": "funding",
-   "status": "officially_announced",
-   "event_date": null,
-   "coins": [
-    "BNB"
-   ],
-   "rel": "direct",
-   "b": "Binance announced a post-quantum upgrade plan for blockchain security that includes cold-wallet migration and at least $10 million dedicated to security work addressing AI-driven encryption threats.",
-   "per": {
-    "BNB": "The security initiative aims to protect ecosystem infrastructure from emerging quantum threats."
-   },
-   "direction": "positive",
-   "quality": 73,
-   "label": "MODERATE CATALYST",
-   "parts": {
-    "credibility": 19,
-    "relevance": 12,
-    "impact": 12,
-    "novelty": 15,
-    "timing": 15
-   },
-   "impact": 7,
-   "s": "building",
-   "c": "medium",
-   "sources": [
-    {
-     "name": "cointelegraph.com",
-     "url": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-     "name": "The Indian Express",
-     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPcFlpU3pIUWtPWnZGZnFBVnhfMldTZlRjTkRuMXo4VEhUSnMwck1paWtDZVdvN05PRENtaUlLR1pnSGdpOEZnckVXQk5XdmN5blVKYVFxN05xdmdER0xqbXByNkZ2cHhaaDNkTDhpMGlUNFNWU0RmWi1BaDZxS0pKQnNNcGhBNFZDREVYQ3BYOXY5WkpFY2hjOHh4NjJlMW0yRFlZMjZ5UXlLY3JSOWJ6V05EMDJ5QXRVdW1hUUVKcjNOZi1kdGdKaExUT2JwVmJQMk12cVRnYzR1UzVuNU9NVG1yWWZoMW4xYjVxM3lTT1RuM0Y0YVIwMVBGd9IBggJBVV95cUxNbmNDS1BTcHJjb0UtY296cVI0U2plRzhlY0dmQ3RNUjlDcFhpMGkzN21mRlhNZUlIS2M2aWMzNkZTVS1JSkp4MW1VTUZleXlvNDRTLWpPU2VibmZ3SWQzdkJ3Ri1qbjdrcGotdlg5MEQ1bld6cG15bXBzaTlSZWFnSllzbWR3N01aWlJvRkwwWndzcE1TdG9rcHRHNV9GcVZqc0Z0eDVqMGx2VGMtU0hGTEhVeXpWYmxSSFJ5MFI5Z1FKZ0R5V0hCOU1xclhUWEQ5NnNKcExfdTh6U1pCRHc1WTE0Q05nUjZyN1JFdUpReWsxS1NqUUZUNW1fc0ZTcEpDanc?oc=5"
-    }
-   ],
-   "missing": "Allocation breakdown of the $10 million fund."
+   "missing": "Reason for delisting is not specified in the headline."
   }
  ]
 }
