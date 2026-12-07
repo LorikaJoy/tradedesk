@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-07T01:23:10.028929+00:00",
+ "updated": "2026-12-07T10:09:56.408944+00:00",
  "cards": [
   {
-   "t": "Zilliqa Network Migration to Ethereum and Hard Fork",
-   "type": "mainnet",
-   "status": "confirmed_upcoming",
-   "event_date": "2026-12-18",
+   "t": "Upbit lists STRK",
+   "type": "listing",
+   "status": "officially_announced",
+   "event_date": null,
    "coins": [
-    "ZIL"
+    "STRK"
    ],
    "rel": "direct",
-   "b": "Zilliqa is migrating to Ethereum alongside a hard fork scheduled for December 18.",
+   "b": "Upbit has announced the listing of Starknet (STRK) on its platform, which led to an immediate price increase.",
    "per": {
-    "ZIL": "Undergoing a network migration to Ethereum and a hard fork on December 18."
+    "STRK": "Upbit listing announcement"
    },
    "direction": "positive",
-   "quality": 83,
+   "quality": 75,
    "label": "STRONG CATALYST",
    "parts": {
-    "credibility": 8,
+    "credibility": 0,
     "relevance": 25,
     "impact": 20,
     "novelty": 15,
@@ -27,47 +27,66 @@
    "impact": 8,
    "s": "building",
    "c": "high",
-   "sources": [
-    {
-     "name": "CryptoTicker.io",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01RDBWNEVUd25PbG9VZmpnV2xwdHVIZ3JSTzQxeXZ3Z2ZVVDhvMEs4ZkJZX09NLU1nQmg2V1h2SVFaN0tReFRJeFo0eXRJSlh0S09pNk9CYWFKbE9PczhtR0RBZ1R4Q0w2RGxOcnlOSjhXYUZUb0d5c1VWR1B1bHc?oc=5"
-    }
-   ],
-   "missing": "Specific block height or exact time of the hard fork is not provided."
+   "sources": [],
+   "missing": "Specific listing time"
   },
   {
-   "t": "CEX.IO Delisting PI Token",
-   "type": "delisting",
-   "status": "confirmed_upcoming",
-   "event_date": "2026-12-24",
+   "t": "Upbit lists SAPIEN",
+   "type": "listing",
+   "status": "officially_announced",
+   "event_date": null,
    "coins": [
-    "PI"
+    "SAPIEN"
    ],
    "rel": "direct",
-   "b": "CEX.IO has announced that it will end trading for PI on December 24.",
+   "b": "Upbit announced it will list SAPIEN with BTC and USDT trading pairs.",
    "per": {
-    "PI": "Trading support on CEX.IO ends on December 24."
+    "SAPIEN": "Upbit listing announcement"
    },
-   "direction": "negative",
+   "direction": "positive",
    "quality": 75,
-   "label": "NEGATIVE CATALYST",
+   "label": "STRONG CATALYST",
    "parts": {
-    "credibility": 8,
+    "credibility": 0,
     "relevance": 25,
-    "impact": 12,
+    "impact": 20,
     "novelty": 15,
     "timing": 15
    },
    "impact": 8,
    "s": "building",
    "c": "high",
-   "sources": [
-    {
-     "name": "CryptoTicker.io",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMjROa2J0R2hBMUNRTU5GaGREc19kc2hYUUoxcHJFeUZUc3l0amZmckNmRGhqSU5XMTdFWERhNkUtbUxHV0xBaWtsdHh4aU5lb1pJQ1hHbExYeVBkMENrUWg3czY3N0JNTEFvMDE1alFPZzdzRl8zR1ZobjZDMVA1YVZrVTNhU2M?oc=5"
-    }
+   "sources": [],
+   "missing": "Specific listing time"
+  },
+  {
+   "t": "US Treasury delays MEXC ban",
+   "type": "regulation",
+   "status": "delayed",
+   "event_date": "2027-01-09",
+   "coins": [
+    "MEXC"
    ],
-   "missing": "Reason for delisting is not specified in the headline."
+   "rel": "direct",
+   "b": "The U.S. Treasury has delayed the implementation of a fund transfer ban on crypto exchange MEXC until January 9, 2027.",
+   "per": {
+    "MEXC": "Ban delayed until Jan 9"
+   },
+   "direction": "positive",
+   "quality": 64,
+   "label": "MODERATE CATALYST",
+   "parts": {
+    "credibility": 0,
+    "relevance": 25,
+    "impact": 20,
+    "novelty": 15,
+    "timing": 4
+   },
+   "impact": 6,
+   "s": "fading",
+   "c": "medium",
+   "sources": [],
+   "missing": "Reason for the delay"
   }
  ]
 }
