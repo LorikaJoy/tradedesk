@@ -1,24 +1,64 @@
 {
- "updated": "2026-12-07T23:48:38.232657+00:00",
+ "updated": "2026-12-08T09:25:24.493907+00:00",
  "cards": [
   {
-   "t": "Fidelity Files for Staking ETFs for Hyperliquid and NEAR",
-   "type": "etf",
+   "t": "Binance Margin and Loans Delists GLMR and PORTO",
+   "type": "delisting",
    "status": "confirmed_upcoming",
-   "event_date": null,
+   "event_date": "2026-12-11",
    "coins": [
-    "HYPE",
-    "NEAR"
+    "GLMR",
+    "PORTO"
    ],
    "rel": "direct",
-   "b": "Fidelity filed for staking ETFs tied to Hyperliquid (HYPE) and NEAR tokens.",
+   "b": "Binance Margin and Loans will delist GLMR and PORTO on December 11, 2026.",
    "per": {
-    "HYPE": "Fidelity filed for a HYPE fund/staking ETF.",
-    "NEAR": "Fidelity filed for a staking ETF tied to NEAR."
+    "GLMR": "Margin and loan support being removed on Dec 11.",
+    "PORTO": "Margin and loan support being removed on Dec 11."
    },
-   "direction": "positive",
+   "direction": "negative",
+   "quality": 92,
+   "label": "NEGATIVE CATALYST",
+   "parts": {
+    "credibility": 25,
+    "relevance": 25,
+    "impact": 12,
+    "novelty": 15,
+    "timing": 15
+   },
+   "impact": 9,
+   "s": "building",
+   "c": "high",
+   "sources": [
+    {
+     "name": "Binance",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVTRyNTdEMlRjR0wtZU5QNXRZN2pQNXJNc0J3ejMtenFnQjVzTTRkcUZrbGxiMUdNZkp6OGx2YUxjNVJnWUJpUUJybDlaSi1UcHN0ZmVDUU8wMlFVaHRXVmhQSXNQRVE5QU1Fci1vQWhpSUE5UHlEQmdWSkZWUzM1ay1QSzdrRERMbFl6cDN6V1k?oc=5"
+    }
+   ],
+   "missing": "Exact time of margin delisting."
+  },
+  {
+   "t": "Binance Delists GLMR, GNS, HEI and MOVR Spot Pairs",
+   "type": "delisting",
+   "status": "confirmed_upcoming",
+   "event_date": "2026-12-22",
+   "coins": [
+    "GLMR",
+    "GNS",
+    "HEI",
+    "MOVR"
+   ],
+   "rel": "direct",
+   "b": "Binance announced it will delist spot trading pairs for GLMR, GNS, HEI, and MOVR on December 22.",
+   "per": {
+    "GLMR": "Spot pairs being delisted on Binance on Dec 22.",
+    "GNS": "Spot pairs being delisted on Binance on Dec 22.",
+    "HEI": "Spot pairs being delisted on Binance on Dec 22.",
+    "MOVR": "Spot pairs being delisted on Binance on Dec 22."
+   },
+   "direction": "negative",
    "quality": 87,
-   "label": "STRONG CATALYST",
+   "label": "NEGATIVE CATALYST",
    "parts": {
     "credibility": 12,
     "relevance": 25,
@@ -31,86 +71,40 @@
    "c": "high",
    "sources": [
     {
-     "name": "24/7 Wall St.",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQazZVS2JMV0xZY3g4LXV1Tl9iOS1xU0hubl9JZUhiUFJWUlJUaVA5RTBjUkcwQXFZQjFTaDMzakgzdHh3Z3VaMUV6ZkZQVlhrZFFHbk5LMDJxSVFxbWJNb0RvTnlsa2JHTkRXeFpSV2VURy01Wi1vRktGM0hHdmhjaGdtM0FCaTdnMzRFVkdQdG1TZ0xQYTE4MElHNmNPZ0NMT0tVYS1IWmR5WEFNaTI4RndqcWpJZV9EWmdVZ3NQZnItX1l4YW4w?oc=5"
+     "name": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYVc2NHhYQnZrR0p6a0lXN1NPUDBFbDFQOFFINUhfTHliZ09FV2RSbkFvTU9Ua3gtSmhCS1I1dHhZN3p0Z25TUGlJdS05RTZKelZaX0ZaQmpYdDJ5SmFKcUdmSUMtTmE2ci1KbnNfc3I5bzEtOExMeV9mcjlabV9hUjB3WktUcUQyU2tpbUZxVE5kajhJLVJxbG13cXV5eGF4U2xDNVhqRV9jdzRqTmEwWXA1QUVacDl2cmpHdmdib1VxSGZ6?oc=5"
     },
     {
-     "name": "Crypto Briefing",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9TNi16YTd6LXdFZ2J2SHowX1BXQm0tUHk1NHlZWVQ4a0xmTEpBRHNLQUc0TnRqT0JJTVI5UERrUmprYVo1bDhBOUpxSWNRNE00elBpRUZVR2Z2NDhuQm9uLWpSSEZaczhTMFFDdnViakFkS3Vl?oc=5"
+     "name": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMUtJUkkyaE9TY1Q1R1Q3UERHUGRfYmZiN2FaQUdCSzA3MXltVzRmRVhQQkxJbDdJbXZsZEVHd2xESzVRaGtVVk92QzlEcWh3Yi1GNWM1eGNmTFVINFRtb1hMUU5xUXhFTjlNdnIyVkZPR2tIby1OeGVvNW9MZnAtTUk4NTdGU01zcFJ6WXMtZzZXemNmVXlENjFCWUplTm5wVFE?oc=5"
     },
     {
-     "name": "unchainedcrypto.com",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNElSRktjbFlKcGJSa25UMGpzUkpSMmhxRjZWM0RWb2x5LXcyYmFOQUthVTVrdG9aZjBYLWxGTE52MEhnWHlDSmdHYVhfM3hJbWd1X3RuWDJ5Nzc0TXpYbmVOR0FzQl9Fd0M2UTY5Y0NCZGxOMGUteTUzQV9GZ1cyUXV4dVZaZE9FUlRjOVpWNVBaQWliZVE?oc=5"
+     "name": "U.Today",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE83V2R2a3ZtTXhOQTRwbkZaSVZxT3k3M0U4MHBFNHFXNE0xeTZJWE15aXc5TVh2TFZva0xTMFAtMzZoNlR1ay1LYzlMQ2I2VzlCY01CX0Jvc2xvM2JGTjUzTmo2aU9yR1duczlmY29R0gFzQVVfeXFMTlE2bnBtYlhlRlZEelZoWnR0YVExOEZmUGQ5RzhWUV92YlVKY25ZVlZpTXFweTJGSFQ5MkREcmpMal9tNzlPdzAxNk0tb1dyZ0JDekRHTHZ6RjhvZzdud0JCWDJFU2dVT0t3ZnVMWXRCcTZNcw?oc=5"
     }
    ],
-   "missing": "Approval dates and ticker symbols."
+   "missing": "Exact hour of delisting."
   },
   {
-   "t": "Smarter Web Company Sells BTC to Repay Coinbase Debt",
-   "type": "treasury",
-   "status": "completed",
-   "event_date": null,
-   "coins": [
-    "BTC"
-   ],
-   "rel": "direct",
-   "b": "The Smarter Web Company sold 805 BTC to fully repay its Coinbase credit facility.",
-   "per": {
-    "BTC": "Sold 805 Bitcoin, cutting its treasury holdings by 28%."
-   },
-   "direction": "negative",
-   "quality": 79,
-   "label": "NEGATIVE CATALYST",
-   "parts": {
-    "credibility": 21,
-    "relevance": 25,
-    "impact": 12,
-    "novelty": 15,
-    "timing": 6
-   },
-   "impact": 8,
-   "s": "fading",
-   "c": "high",
-   "sources": [
-    {
-     "name": "www.tokenpost.com",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1kdzh6bnVZWHJaMnA5M2JwQ3ZFOVp3ODN0aDF1bjRteXJ2aEhMSWp0RVJ1TDRKeUJTUzE4UHdEZlE5WENpVHNhb2haSU42RVhoVTFKbzhfUTk?oc=5"
-    },
-    {
-     "name": "TheStreet",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQczVEZkF0TVI2c1I4dEJCOHVVNE5aQzZ4QWRtVkZRbHBpb3lkTjY3cVdIZkswcEpJb1VkRUQxNnFwU05DcWFBa0I2VTR3dnI4WGN3b0VTQUtDaElUNGpaeGxLOG9FVXBieDhqbXMxX2toWFBjakw5MndBRlJNR3dYelMwUm5ncXhEZjJrcHlMVDE2NHFzNXk2NUk0dHV6N2thbmxzTjhnajc?oc=5"
-    },
-    {
-     "name": "decrypt.co",
-     "url": "https://decrypt.co/384669/uks-smarter-web-company-sells-over-a-quarter-of-its-bitcoin-to-repay-coinbase-loan"
-    },
-    {
-     "name": "theblock.co",
-     "url": "https://www.theblock.co/news/business/2026-12-07-smarter-web-sells-805-btc-cutting-bitcoin-treasury-by-28-to-clear-coinbase-debt-450886"
-    }
-   ],
-   "missing": "Exact execution price of the 805 BTC sale."
-  },
-  {
-   "t": "Upbit Listing Plan for Sapien",
-   "type": "listing",
+   "t": "Stacks 4.1 Hard Fork",
+   "type": "mainnet",
    "status": "confirmed_upcoming",
-   "event_date": null,
+   "event_date": "2026-12-09",
    "coins": [
-    "SAPIEN"
+    "STX"
    ],
    "rel": "direct",
-   "b": "Upbit announced plans to list Sapien with BTC and USDT trading pairs, prompting a 29% jump in perpetual contracts.",
+   "b": "The Stacks 4.1 hard fork is scheduled for December 9, acting as a key network pivot.",
    "per": {
-    "SAPIEN": "Perpetual contracts jumped 29% following the listing plan."
+    "STX": "Hard fork network upgrade on December 9."
    },
    "direction": "positive",
-   "quality": 77,
+   "quality": 83,
    "label": "STRONG CATALYST",
    "parts": {
-    "credibility": 10,
+    "credibility": 8,
     "relevance": 25,
-    "impact": 12,
+    "impact": 20,
     "novelty": 15,
     "timing": 15
    },
@@ -119,28 +113,24 @@
    "c": "high",
    "sources": [
     {
-     "name": "www.tokenpost.com",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE85SHBFMnNjNi1jYV9fdGNuTzl5V0NyLWl0bEJlQ21NdkdkRWhZLVN3VnRjYW82dmx3Ynd5ZkJJWnpNbzBfNDRMQ19YYjBHRzlQcWpvVFpScWI?oc=5"
-    },
-    {
-     "name": "Wisevoter",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMnNUMnVyZ2Zlei11VDBmN2ktc0tDc1RzTDJubVloR1ZoWU9tLUpmVFZucTBJa053MFZrdmJkZTROeFFfRmhPMS1OMnBmNXRJLWliTVlFaFdvQlFPWlNnQWJsalR0SXJKX1lqeGl4NzZ2Z2V1UGx4ZDFrdzhxajFMLVlzdw?oc=5"
+     "name": "Blockchain News",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOc3oxYWprSlFsVkg2czVLTjk5N1NwQ2phUTZGNzBvaTFMT1FEQVl3WFRhWkhrNFF4MU9QMDdONTBzNWV5andGMlVReG5jYktBbFZFdDZXRDJKa1RYY2dWWGpwN3l5M09HcUxNdDJvQkFhWDNtSTZ6YXdpY0EydkU5WEE1WVNudnZ3YkxEMmRub0JtTmpmZkE?oc=5"
     }
    ],
-   "missing": "Exact listing date and time."
+   "missing": "Exact block height and exact timestamp of the fork."
   },
   {
-   "t": "Bithumb and Binance List FHE Perpetual Contracts",
+   "t": "Binance Alpha Plans Saturn (STRN) Listing",
    "type": "listing",
    "status": "confirmed_upcoming",
-   "event_date": null,
+   "event_date": "2026-12-09",
    "coins": [
-    "FHE"
+    "STRN"
    ],
    "rel": "direct",
-   "b": "FHE perpetual contracts surged 22% following listing announcements on Binance and Bithumb.",
+   "b": "Binance Alpha plans to list the Saturn (STRN) token on December 9.",
    "per": {
-    "FHE": "Perpetual futures jumped 22% after the exchange listing announcements."
+    "STRN": "Scheduled for listing on Binance Alpha on Dec 9."
    },
    "direction": "positive",
    "quality": 75,
@@ -158,27 +148,57 @@
    "sources": [
     {
      "name": "www.tokenpost.com",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52U0tsVVZMYzZfQ19IeW5rVGlNQVRlakU3VDV2STFOc0R4TXVFMF9vZG50V00xUFJ5aGVMTXlha1U1eHd0dnZaVXVpeWlpS2o3aTd5cW5TOXYwdw?oc=5"
-    },
-    {
-     "name": "www.tokenpost.com",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HLVJEQy0zZHdobFZvdC1qV0VjU3QzY0pVazhWLW5kYWkwLUdTNjlueVA1VVdwMHJVOWtZVDhnSFMzMW42RU03bjNFNnVQNWZLaWN5UjI3am5tZw?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB0RktnZHByU2NLWlNFNk5sYU1YaVVlMWcxZThwam9jd1FqMHVMLUg0TTdjalRWaTFwRkxqV01kVG1lMTZHUnNVM043VW1OOWNNYUJJdnBRUUM?oc=5"
     }
    ],
-   "missing": "Exact trading start times."
+   "missing": "Exact listing time."
   },
   {
-   "t": "ICE Futures US Accepts USDC as Collateral",
-   "type": "other",
+   "t": "Upbit Lists Hyperliquid's HYPE",
+   "type": "listing",
+   "status": "completed",
+   "event_date": null,
+   "coins": [
+    "HYPE"
+   ],
+   "rel": "direct",
+   "b": "Upbit has listed Hyperliquid's HYPE token with Korean Won, Bitcoin, and USDT trading pairs.",
+   "per": {
+    "HYPE": "Listed on Upbit against KRW, BTC, and USDT."
+   },
+   "direction": "positive",
+   "quality": 74,
+   "label": "COMPLETED CATALYST",
+   "parts": {
+    "credibility": 8,
+    "relevance": 25,
+    "impact": 20,
+    "novelty": 15,
+    "timing": 6
+   },
+   "impact": 7,
+   "s": "fading",
+   "c": "medium",
+   "sources": [
+    {
+     "name": "CoinMarketCap",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9heWtWdXg0Tmxqdk9PLXZwaTNQUVBkZkR5aFVmTS12QUdNMzRrdmhpeDB4dE40MUh2cGJRM1ZKdzk4RXFYeHdveGVJMkJOQl9vWjE3M0dQVXJKbEdWOXV0N2FWTFdHekxiS05XUXRCUFNlbkFtVV9PMmh5cGppQmM?oc=5"
+    }
+   ],
+   "missing": "Exact listing timestamp."
+  },
+  {
+   "t": "ICE Futures U.S. Accepts USDC Collateral",
+   "type": "regulation",
    "status": "confirmed_upcoming",
    "event_date": "2026-12-21",
    "coins": [
     "USDC"
    ],
    "rel": "direct",
-   "b": "NYSE parent ICE Futures U.S. moves to accept USDC as collateral for crypto futures starting December 21.",
+   "b": "NYSE parent ICE Futures U.S. is moving to accept USDC as collateral for crypto futures starting December 21.",
    "per": {
-    "USDC": "Will be accepted as collateral for crypto futures on ICE Futures U.S."
+    "USDC": "Accepted as collateral for crypto futures on ICE Futures U.S. starting December 21."
    },
    "direction": "positive",
    "quality": 73,
@@ -203,129 +223,7 @@
      "url": "https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
    ],
-   "missing": "Full rollout schedule for weekend margin calls."
-  },
-  {
-   "t": "Strategy Buys Additional Bitcoin",
-   "type": "treasury",
-   "status": "completed",
-   "event_date": null,
-   "coins": [
-    "BTC"
-   ],
-   "rel": "direct",
-   "b": "Michael Saylor's Strategy bought another 500 BTC, bringing its total holdings to 853,000 BTC.",
-   "per": {
-    "BTC": "Brought total holdings to 853,000 BTC despite unrealized losses."
-   },
-   "direction": "positive",
-   "quality": 72,
-   "label": "COMPLETED CATALYST",
-   "parts": {
-    "credibility": 21,
-    "relevance": 25,
-    "impact": 5,
-    "novelty": 15,
-    "timing": 6
-   },
-   "impact": 7,
-   "s": "fading",
-   "c": "medium",
-   "sources": [
-    {
-     "name": "The Block",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOV2QtczNLdGhMSDhJTktFYThiQ2tiMFFMZGx0Um84c0hVTVJ4OWJ1S0tpMko0Snh3Zm9jM1ZORmdDX2xaOHo3UHduSmJsSVZzN3B2LUhRNkdFMkpzX1V6OExpc040SlBfeHRfNURaMTVoZDFkMkVlZlZHS0tJTDZGQVhjMGluWGpFLWFxT0VneVVuSFNmUUhFLUlXS19WNlNtRkx0TlNpZGFhZzBoQTZHa1AtQ2JjVE1PUUxNV2ZfbmVNeUdCbWRza3lDWGN2OTBnTlpIM29WN042aHBH?oc=5"
-    },
-    {
-     "name": "cointelegraph.com",
-     "url": "https://cointelegraph.com/news/strategy-buy-500-bitcoin-unrealized-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-     "name": "decrypt.co",
-     "url": "https://decrypt.co/384675/strategy-buys-24m-in-bitcoin-says-the-fear-is-louder-than-the-threat"
-    }
-   ],
-   "missing": "Exact purchase settlement times."
-  },
-  {
-   "t": "Upbit Lists Starknet (STRK)",
-   "type": "listing",
-   "status": "completed",
-   "event_date": null,
-   "coins": [
-    "STRK"
-   ],
-   "rel": "direct",
-   "b": "Upbit opened Bitcoin and USDT spot markets for Starknet (STRK), causing the token to climb about 7% within an hour.",
-   "per": {
-    "STRK": "Rose roughly 7% within an hour of the Upbit listing and doubled over the week."
-   },
-   "direction": "positive",
-   "quality": 70,
-   "label": "COMPLETED CATALYST",
-   "parts": {
-    "credibility": 12,
-    "relevance": 25,
-    "impact": 12,
-    "novelty": 15,
-    "timing": 6
-   },
-   "impact": 7,
-   "s": "fading",
-   "c": "medium",
-   "sources": [
-    {
-     "name": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOHNOckJMelNQU2NDSHFNNTFwWmdWdy0yWjZocmVqNWpLbWRrNjR2Y1pUWmN0ZnNFNjJ5TklldE0waHFyLU9KMlVQaXo2Smo5M1RuYmwtZTJjemRrLVhfQlkxVXo4U2FINUwtOGV0UC1jSXYwZ1UtY0ItOUkydDViNV9Oa1VOOFdtQVBjazlDVG8xME1TVm53?oc=5"
-    },
-    {
-     "name": "Crypto Briefing",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9JY1pIaXZVSWJ0bVFvZjAzRXU2djFwZ1k2RERYY2FPcWU4TDdhWThQcGd1SW9WODRBcUZEYXM3RW5jYk5jcnBmUlMxSC1aVmsyczVnVUhfSW9RZzRKUXlUSWtOS1B4WWV1RU5DSTlBZw?oc=5"
-    },
-    {
-     "name": "Crypto News",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1yRlMycFNaamV0Wk1VSzBXc3U1eU5JMXFwVGt5R1Q1ZHZpRXNWbzVsWGNpMDViYTlwVllHM3J0TjVSc05ybFItbE80SnhqN0pwRHA4OU0zMG9mZldWNDkzMXFqUzZ1c0ZCa2VqeTd3Q0VJLWtWSXc?oc=5"
-    },
-    {
-     "name": "Pluang",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5KaFhpSHh5THl1dmFIWENDOEd0Q1ViYkx4SmU1Qm1WRWpsOFNhZC1ZRVNTdk5wdHRXWGZtV29pTk5CSUhEY3NaeFRfY3pHOHlvdE5DUUFQUWRnOHFrQTY1ekgtQTRHU29qV0xRcEdISzdad1ZGMnBHWE9EMzA?oc=5"
-    }
-   ],
-   "missing": "Exact hour of listing completion."
-  },
-  {
-   "t": "Strive Scoops Up 758 BTC",
-   "type": "treasury",
-   "status": "completed",
-   "event_date": null,
-   "coins": [
-    "BTC"
-   ],
-   "rel": "direct",
-   "b": "Strive added 758 BTC for $35 million, bringing its total bitcoin holdings to 44,210 BTC.",
-   "per": {
-    "BTC": "Holdings increased to 44,210 BTC after a $35 million purchase."
-   },
-   "direction": "positive",
-   "quality": 68,
-   "label": "COMPLETED CATALYST",
-   "parts": {
-    "credibility": 17,
-    "relevance": 25,
-    "impact": 5,
-    "novelty": 15,
-    "timing": 6
-   },
-   "impact": 7,
-   "s": "fading",
-   "c": "medium",
-   "sources": [
-    {
-     "name": "theblock.co",
-     "url": "https://www.theblock.co/news/business/2026-12-07-strive-scoops-up-758-btc-35-million-largest-public-company-bitcoin-holder-after-strategy-451115"
-    }
-   ],
-   "missing": "Exact settlement date."
+   "missing": "Exact adoption volume expected."
   }
  ]
 }
