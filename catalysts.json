@@ -1,95 +1,241 @@
 {
- "updated": "2026-12-09T06:02:15.188020+00:00",
+ "updated": "2026-12-09T20:50:01.486172+00:00",
  "cards": [
   {
-   "t": "ApeChain Targets Restart Following Exploit and Security Checks",
-   "type": "mainnet",
+   "t": "Upbit Lists IOTX for Spot Trading",
+   "type": "listing",
    "status": "confirmed_upcoming",
-   "event_date": "2026-12-XX",
+   "event_date": "2026-12-09",
    "coins": [
-    "APE"
+    "IOTX"
    ],
    "rel": "direct",
-   "b": "ApeChain is targeting a Tuesday restart after deploying a $750K bounty and completing initial patch tests following a $9.9 million exploit.",
+   "b": "Upbit is listing IoTeX (IOTX) for spot trading by December 9, 2026.",
    "per": {
-    "APE": "Network restart is scheduled following security patch implementation."
+    "IOTX": "Upbit spot trading launch scheduled for December 9, 2026."
    },
    "direction": "positive",
-   "quality": 94,
+   "quality": 77,
    "label": "STRONG CATALYST",
    "parts": {
-    "credibility": 19,
+    "credibility": 10,
     "relevance": 25,
-    "impact": 20,
+    "impact": 12,
     "novelty": 15,
     "timing": 15
    },
-   "impact": 9,
-   "s": "building",
-   "c": "high",
-   "sources": [
-    {
-     "name": "Cryptopolitan",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBZbFRxSkRjYzlaSGhnMDh2Ukg0OFNHZkVOT2h1RVkzOW4wYUpSRUpTdC02UlBsOVdwMXBFX2hNaXB4X0YycER3b3FaT3A2bU43Zy1GWHpNV2w4T0NCcndmRnJ2UHNTZ0dpaWNtZ2hFaExxT01yT2c?oc=5"
-    },
-    {
-     "name": "cointelegraph.com",
-     "url": "https://cointelegraph.com/news/apechain-restart-following-ai-cybersecurity-checks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    }
-   ],
-   "missing": "Exact calendar date for the restart beyond 'Tuesday'."
-  },
-  {
-   "t": "Binance to Delist Moonbeam, Gains Network, Heima and Moonriver Spot Pairs",
-   "type": "delisting",
-   "status": "confirmed_upcoming",
-   "event_date": "2026-12-22",
-   "coins": [
-    "GLMR",
-    "GNS",
-    "HEI",
-    "MOVR"
-   ],
-   "rel": "direct",
-   "b": "Binance has announced it will remove four cryptocurrencies (Moonbeam, Gains Network, Heima, and Moonriver) and end their spot trading pairs on December 22, 2026.",
-   "per": {
-    "GLMR": "Binance spot trading support ends on December 22, 2026.",
-    "GNS": "Binance spot trading support ends on December 22, 2026.",
-    "HEI": "Binance spot trading support ends on December 22, 2026.",
-    "MOVR": "Binance spot trading support ends on December 22, 2026."
-   },
-   "direction": "negative",
-   "quality": 87,
-   "label": "NEGATIVE CATALYST",
-   "parts": {
-    "credibility": 12,
-    "relevance": 25,
-    "impact": 20,
-    "novelty": 15,
-    "timing": 15
-   },
-   "impact": 9,
+   "impact": 8,
    "s": "building",
    "c": "high",
    "sources": [
     {
      "name": "BeInCrypto",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE13dS13dVNlamZCQlV5TEhtbzh0M1RvWHBhZXYxNUJKRWU5UFdTWnBicEZ3bTNPSFlsbmtTYUtHeTZpV1dfV2ZsZ1BQRjFicERjOHpsY09KNF90OGlwdEV5MjhLczhUaGZqb0xtU25hTjJpdw?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAydVhzNkpiV1poSFFjSUJmOUJiYS1iLVNVNFAyaC1HTHh6bGh2WUpyNlE4SC1tR21RNnI5LXVNTHM0NUU3b3c1ZWpRS19zQzEtR05LMkt4T25vODR3SjFmWHB5VmdrVklqS1BIXzRUOUNyZGZy?oc=5"
     },
     {
      "name": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeVhYaFUyMnBPWWxTVTdMRlE1VU9uOW9kMk1TMnNiN0FmNEJpV1dPdXd0eVpzY1QxQTlTR1lXS0RSdVlJM1hNR0l4Zm02QnZvcFlWdzBNYmxLMFlCMTVKbWZyT0xoNS1FMHdLb21RaS1uNXhybjd5Z0N5LXA3V1RSamlTWEJpTzlGZlZJYzUwMUx0MHlkZ0gzNVVOMDgxbHNuanNGZU9n?oc=5"
-    },
-    {
-     "name": "BigGo Finance",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9INm5xM0liUjQySVVJbC11emZ0bl9yejhOWUdkNHlHZ2ctT1AyYTliWHFVUkpOVXoyeWVKQjAzNHhRamtYVmoyNmNTSUJGYzBmWU5oVXRJWGc0MDY4QlNYRjl2NkYtaHlpVFgwZnRzc1NJd2ZvUHc?oc=5"
-    },
-    {
-     "name": "99Bitcoins",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBoREJiOV91UnFrSzk1RWRjV2VDQkxqUTc3c3FmZjQxTm15V1JiMS1sanVWTzhkS3dQVEt2aXJKTmQ2ZWVTWVg2ZXZQTEpDNzVGcDZBSTRRdUZNSkdBVkF3VExkejBwT2o5TDd4V3g5TVZCYkFfa2kwU1hiZHZGUQ?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQc0wzZ01tSjNnM05oem93My15YWM0TS0yZTVrXy1YRlViR3B3UVIxaHVMbWRyZm5RcEd4ZFJhYWFTMFhsUEJrVE43cEJUTnl0Z1A2YVBxa3pLaGcwR0hKLUhpYXhfc3A5MmJFZzF3empqdUszbk1mM01TUlJhUW5ya2xIS1RIYmg5TWJYUXQyTEVrdWFhaG5mc0ZmMnpXTmh1QldzRTBIcERrZ3VEYVgyenNybU5vZldCM3c?oc=5"
     }
    ],
-   "missing": "Exact time of delisting on December 22."
+   "missing": "Exact hour of the listing beyond the date."
+  },
+  {
+   "t": "Bithumb Lists Saturn (STRN)",
+   "type": "listing",
+   "status": "officially_announced",
+   "event_date": null,
+   "coins": [
+    "STRN"
+   ],
+   "rel": "direct",
+   "b": "Bithumb has announced the listing and trading schedule for Saturn (STRN).",
+   "per": {
+    "STRN": "Upcoming Bithumb listing with revealed trading schedule."
+   },
+   "direction": "positive",
+   "quality": 77,
+   "label": "STRONG CATALYST",
+   "parts": {
+    "credibility": 10,
+    "relevance": 25,
+    "impact": 12,
+    "novelty": 15,
+    "timing": 15
+   },
+   "impact": 8,
+   "s": "building",
+   "c": "high",
+   "sources": [
+    {
+     "name": "Kriptofoni",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBuanAybThuVzFEcXd3Zll4a1pZZGVUVFhRc0Ffb29wU1IyVzN3U3FTVHVsVWRKaVVQODROT21FZHZhM1Q4SWJzOVNPY0tJYW5fcFlnRnB0akdJQjJUeHBMODBPQ1V6N1JVUVFidGZHamRPOUY1?oc=5"
+    },
+    {
+     "name": "CoinGabbar",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYzJaeWtLU0JPY1VvZTVWWWdnbk0zUVFLNnNYalR6ZjJ6Q0NnNENneEc4d0RROGZpdWZ4RXRZeHptQ21JMDRrUHdWUUlQaFY1RFlVSkNwVC1Ea3ZOcFFtb25iSmRqZ295QVVuaF9RTFdCNGlma3J2OFZjb1VUb2NpS1RDY3pxNFFLS0pxWXZUVnY?oc=5"
+    }
+   ],
+   "missing": "Exact trading start date and time."
+  },
+  {
+   "t": "Fidelity Files for NEAR and Hyperliquid ETFs",
+   "type": "etf",
+   "status": "officially_announced",
+   "event_date": null,
+   "coins": [
+    "NEAR",
+    "HYPE"
+   ],
+   "rel": "direct",
+   "b": "Fidelity has filed applications for NEAR and Hyperliquid exchange-traded funds.",
+   "per": {
+    "NEAR": "Subject of a new Fidelity ETF filing.",
+    "HYPE": "Subject of a new Fidelity ETF filing."
+   },
+   "direction": "positive",
+   "quality": 77,
+   "label": "STRONG CATALYST",
+   "parts": {
+    "credibility": 10,
+    "relevance": 25,
+    "impact": 12,
+    "novelty": 15,
+    "timing": 15
+   },
+   "impact": 8,
+   "s": "building",
+   "c": "high",
+   "sources": [
+    {
+     "name": "Blockhead",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRGdlN2xyUC1faWpMX3BzSEx0dm1qZEZOLUx4blNnZmtJWV96NjBFc0ZTVGZiV2x5ZmpXcUFDQVU1ZXREVWg2aDdTbGhtcmZkbDdZa1hrZndRRGphRmJqTTZRVVdIYXZCMTM4UFlGR3BNUlF3RGdSVFdLeVlCMm5GZmZhTzlBNFVf?oc=5"
+    },
+    {
+     "name": "openPR.com",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQb2NodGdkM3l5aDNKcng0SkhtUjh1UFZsa1VYRXRwZVRmejY1MVUzdE05SjM4ODU3eVhJU3ZHamtocUxVSWhyQzNRVjVhVlBHbUR0eUYwaWhCWExUejY4WENDNGFDRnJPZkhvMHhTRjR5WktEeFUxSFRSNTF2WUV1RTNfMzVQNnRTZVNiLS0zXzNBaWNZb0hOZw?oc=5"
+    }
+   ],
+   "missing": "Regulatory approval timelines and exchange listing dates."
+  },
+  {
+   "t": "Upbit Lists Verona and JOE",
+   "type": "listing",
+   "status": "confirmed_upcoming",
+   "event_date": "2026-12-09",
+   "coins": [
+    "JOE"
+   ],
+   "rel": "direct",
+   "b": "Upbit will list Verona and JOE for trading starting at 11:00 UTC on December 9, 2026.",
+   "per": {
+    "JOE": "Listing on Upbit at 11:00 UTC on Dec 9, 2026."
+   },
+   "direction": "positive",
+   "quality": 75,
+   "label": "STRONG CATALYST",
+   "parts": {
+    "credibility": 8,
+    "relevance": 25,
+    "impact": 12,
+    "novelty": 15,
+    "timing": 15
+   },
+   "impact": 8,
+   "s": "building",
+   "c": "high",
+   "sources": [
+    {
+     "name": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5lTUswNmdObXlNTFd6dnVwZEZjZ0VYS2MwU3ZNRGhhMkNtaXg3dVBIQVltMGxkaFNYR1E1cjZYTlVqMDhvRmdhdi0tQ1N6djlOdThMOEFMRkhoZG55VURhb3NiNmd4X3QyaFhBRXNXTHBFM2s0VXFuSjdaN21kdw?oc=5"
+    }
+   ],
+   "missing": "Details on Verona ticker symbol if different."
+  },
+  {
+   "t": "GameStop Liquidates Entire Bitcoin Treasury",
+   "type": "treasury",
+   "status": "completed",
+   "event_date": null,
+   "coins": [
+    "BTC"
+   ],
+   "rel": "direct",
+   "b": "GameStop sold its entire Bitcoin treasury, offloading 3,858 BTC for $328.7 million during the quarter ended October 31.",
+   "per": {
+    "BTC": "Facing sell pressure as GameStop completely exits its treasury holding."
+   },
+   "direction": "negative",
+   "quality": 74,
+   "label": "NEGATIVE CATALYST",
+   "parts": {
+    "credibility": 21,
+    "relevance": 12,
+    "impact": 20,
+    "novelty": 15,
+    "timing": 6
+   },
+   "impact": 7,
+   "s": "fading",
+   "c": "medium",
+   "sources": [
+    {
+     "name": "cointelegraph.com",
+     "url": "https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+     "name": "decrypt.co",
+     "url": "https://decrypt.co/384856/gamestop-sells-329m-in-bitcoin-exiting-the-treasury-it-built-for-500m"
+    },
+    {
+     "name": "theblock.co",
+     "url": "https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545"
+    }
+   ],
+   "missing": "The exact date of the final sale execution."
+  },
+  {
+   "t": "Volatility Shares Schedules 3x Leveraged Crypto ETPs",
+   "type": "etf",
+   "status": "confirmed_upcoming",
+   "event_date": null,
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "rel": "direct",
+   "b": "Volatility Shares is scheduled to launch 3x leveraged Bitcoin and Ethereum ETFs and ETPs.",
+   "per": {
+    "BTC": "Targeted by upcoming 3x leveraged ETP products by Volatility Shares.",
+    "ETH": "Targeted by upcoming 3x leveraged ETP products by Volatility Shares."
+   },
+   "direction": "positive",
+   "quality": 66,
+   "label": "MODERATE CATALYST",
+   "parts": {
+    "credibility": 12,
+    "relevance": 12,
+    "impact": 12,
+    "novelty": 15,
+    "timing": 15
+   },
+   "impact": 7,
+   "s": "building",
+   "c": "medium",
+   "sources": [
+    {
+     "name": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTEVuQnd0cC05dkVtbEtFZ1liNDFPRGI2a2tLMmpySDdINzlKQUhNR01MUmJadzdiZ2pPcWdPNzFodW1BMVRkYzRpajdNQ0x2Qk1YcllqM3c2SWJIamV6NzZWVThQWkhrM25BUkRmRmt1dTNhNWtiY0hsdW1BRWtYcVdYY2R6NVZCajNoaUwzVGZyejNEMFMzRy1EakpQdHE2YXZ2U0h5X1dhNXBKd2FNX25PQVZIWXpsVi13NjVrMEpaOFdLbnh4cEtWd3gzUVpyUnc?oc=5"
+    },
+    {
+     "name": "KuCoin",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRDI3eTZZTGljbUtCMUdxQ0d2VnotYnJnMmFkMkhlNGdFb1pRbTZ6Mzh6RE9wRXdZRk5NaTA5UDdxTlpSMG5Sc2ZzYmlGLWE1NEc2Yk5LWEMtcDJUT3RJUzFva0lyb2p2anlpVVNOeXljQlEydE1iOHlXR2tnQVU3YzBzRFRRQVdWUi1UMlMxOFRId0pkRmsxQkVaZ0R5SlRtc2c?oc=5"
+    },
+    {
+     "name": "The Coin Republic",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUGJYS1dSZU5uT0FGUTdyZG0wRlJXMFRzUFo5bS1uQjZRQWNDRVhqUWlMeEZvSGlWZHprWTd3bjBDamNyV2ljLTk4NVJLbkxnRHo5VmJQZGVYY3NrczFPZThhazdxeW1GX3NHaDlkSFpJTUNrTGdnT0FRa1hHdjNHUVJFOWJfZlFHUXJLS2xHMUthTU1UYXlBdlRTUFUtZ2d5TnNnR29LM1VaTC1HS0pFU0E5WdIBuAFBVV95cUxOcC01X2s1dHVEUk5PV0tpZTA4M0VpckdrTVJYZjkzRURVakpRN2ZyTHhSa0hybHBwLTRiaTVYcDhETVdCVHVuMjVpVVREZjBUVU92R1JVRGc4Ti1tYkZUYVZpZHowR2FxdnF1STl3MTBpRXpOYXBrSGdRcm9ad1hQQmJ4NmQ2NFFYNF94RzBXd095ZTJhbDItU0V0RjhfekV1QUhxejYzaWQ4ZTh0c1NuZ29PR1lDSHZI?oc=5"
+    }
+   ],
+   "missing": "Exact launch dates."
   }
  ]
 }
