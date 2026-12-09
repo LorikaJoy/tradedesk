@@ -1,4 +1,95 @@
 {
- "updated": "2026-12-08T21:30:24.024447+00:00",
- "cards": []
+ "updated": "2026-12-09T06:02:15.188020+00:00",
+ "cards": [
+  {
+   "t": "ApeChain Targets Restart Following Exploit and Security Checks",
+   "type": "mainnet",
+   "status": "confirmed_upcoming",
+   "event_date": "2026-12-XX",
+   "coins": [
+    "APE"
+   ],
+   "rel": "direct",
+   "b": "ApeChain is targeting a Tuesday restart after deploying a $750K bounty and completing initial patch tests following a $9.9 million exploit.",
+   "per": {
+    "APE": "Network restart is scheduled following security patch implementation."
+   },
+   "direction": "positive",
+   "quality": 94,
+   "label": "STRONG CATALYST",
+   "parts": {
+    "credibility": 19,
+    "relevance": 25,
+    "impact": 20,
+    "novelty": 15,
+    "timing": 15
+   },
+   "impact": 9,
+   "s": "building",
+   "c": "high",
+   "sources": [
+    {
+     "name": "Cryptopolitan",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBZbFRxSkRjYzlaSGhnMDh2Ukg0OFNHZkVOT2h1RVkzOW4wYUpSRUpTdC02UlBsOVdwMXBFX2hNaXB4X0YycER3b3FaT3A2bU43Zy1GWHpNV2w4T0NCcndmRnJ2UHNTZ0dpaWNtZ2hFaExxT01yT2c?oc=5"
+    },
+    {
+     "name": "cointelegraph.com",
+     "url": "https://cointelegraph.com/news/apechain-restart-following-ai-cybersecurity-checks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    }
+   ],
+   "missing": "Exact calendar date for the restart beyond 'Tuesday'."
+  },
+  {
+   "t": "Binance to Delist Moonbeam, Gains Network, Heima and Moonriver Spot Pairs",
+   "type": "delisting",
+   "status": "confirmed_upcoming",
+   "event_date": "2026-12-22",
+   "coins": [
+    "GLMR",
+    "GNS",
+    "HEI",
+    "MOVR"
+   ],
+   "rel": "direct",
+   "b": "Binance has announced it will remove four cryptocurrencies (Moonbeam, Gains Network, Heima, and Moonriver) and end their spot trading pairs on December 22, 2026.",
+   "per": {
+    "GLMR": "Binance spot trading support ends on December 22, 2026.",
+    "GNS": "Binance spot trading support ends on December 22, 2026.",
+    "HEI": "Binance spot trading support ends on December 22, 2026.",
+    "MOVR": "Binance spot trading support ends on December 22, 2026."
+   },
+   "direction": "negative",
+   "quality": 87,
+   "label": "NEGATIVE CATALYST",
+   "parts": {
+    "credibility": 12,
+    "relevance": 25,
+    "impact": 20,
+    "novelty": 15,
+    "timing": 15
+   },
+   "impact": 9,
+   "s": "building",
+   "c": "high",
+   "sources": [
+    {
+     "name": "BeInCrypto",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE13dS13dVNlamZCQlV5TEhtbzh0M1RvWHBhZXYxNUJKRWU5UFdTWnBicEZ3bTNPSFlsbmtTYUtHeTZpV1dfV2ZsZ1BQRjFicERjOHpsY09KNF90OGlwdEV5MjhLczhUaGZqb0xtU25hTjJpdw?oc=5"
+    },
+    {
+     "name": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeVhYaFUyMnBPWWxTVTdMRlE1VU9uOW9kMk1TMnNiN0FmNEJpV1dPdXd0eVpzY1QxQTlTR1lXS0RSdVlJM1hNR0l4Zm02QnZvcFlWdzBNYmxLMFlCMTVKbWZyT0xoNS1FMHdLb21RaS1uNXhybjd5Z0N5LXA3V1RSamlTWEJpTzlGZlZJYzUwMUx0MHlkZ0gzNVVOMDgxbHNuanNGZU9n?oc=5"
+    },
+    {
+     "name": "BigGo Finance",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9INm5xM0liUjQySVVJbC11emZ0bl9yejhOWUdkNHlHZ2ctT1AyYTliWHFVUkpOVXoyeWVKQjAzNHhRamtYVmoyNmNTSUJGYzBmWU5oVXRJWGc0MDY4QlNYRjl2NkYtaHlpVFgwZnRzc1NJd2ZvUHc?oc=5"
+    },
+    {
+     "name": "99Bitcoins",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBoREJiOV91UnFrSzk1RWRjV2VDQkxqUTc3c3FmZjQxTm15V1JiMS1sanVWTzhkS3dQVEt2aXJKTmQ2ZWVTWVg2ZXZQTEpDNzVGcDZBSTRRdUZNSkdBVkF3VExkejBwT2o5TDd4V3g5TVZCYkFfa2kwU1hiZHZGUQ?oc=5"
+    }
+   ],
+   "missing": "Exact time of delisting on December 22."
+  }
+ ]
 }
