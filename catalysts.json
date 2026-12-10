@@ -1,8 +1,92 @@
 {
- "updated": "2026-12-09T20:50:01.486172+00:00",
+ "updated": "2026-12-10T09:09:34.742702+00:00",
  "cards": [
   {
-   "t": "Upbit Lists IOTX for Spot Trading",
+   "t": "Ethereum Foundation Targets Q1 2027 'Hegot\u00e1' Upgrade for Quantum Security",
+   "type": "mainnet",
+   "status": "confirmed_upcoming",
+   "event_date": "2027-03-31",
+   "coins": [
+    "ETH"
+   ],
+   "rel": "direct",
+   "b": "The Ethereum Foundation entered 'war mode' to accelerate its Hegot\u00e1 upgrade to the first quarter of 2027, introducing quantum-resistant wallet tech and securing the execution layer.",
+   "per": {
+    "ETH": "Targeting Q1 2027 for the Hegot\u00e1 upgrade to implement quantum security features."
+   },
+   "direction": "positive",
+   "quality": 94,
+   "label": "STRONG CATALYST",
+   "parts": {
+    "credibility": 19,
+    "relevance": 25,
+    "impact": 20,
+    "novelty": 15,
+    "timing": 15
+   },
+   "impact": 9,
+   "s": "building",
+   "c": "high",
+   "sources": [
+    {
+     "name": "cointelegraph.com",
+     "url": "https://cointelegraph.com/news/ethereum-foundation-declares-post-quantum-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+     "name": "decrypt.co",
+     "url": "https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade"
+    }
+   ],
+   "missing": "Exact day in Q1 2027 for the upgrade deployment."
+  },
+  {
+   "t": "Binance Wallet and Spot Trading TGE for Predict.fun (PREDICT)",
+   "type": "listing",
+   "status": "confirmed_upcoming",
+   "event_date": "2026-12-11",
+   "coins": [
+    "PREDICT"
+   ],
+   "rel": "direct",
+   "b": "Binance Wallet has set the PREDICT Token Generation Event (TGE) and Binance Alpha spot trading to open on December 11, 2026, alongside a Season 1 airdrop.",
+   "per": {
+    "PREDICT": "TGE and spot trading launch on Binance on December 11, 2026 at 10:00 UTC."
+   },
+   "direction": "positive",
+   "quality": 87,
+   "label": "STRONG CATALYST",
+   "parts": {
+    "credibility": 12,
+    "relevance": 25,
+    "impact": 20,
+    "novelty": 15,
+    "timing": 15
+   },
+   "impact": 9,
+   "s": "building",
+   "c": "high",
+   "sources": [
+    {
+     "name": "www.tokenpost.com",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5BVVpoakc4c0UwR2ItbzY2VjVYVFFOc2pORHdfSjlWZDk0cTFRWWJMVGhBRTl6OEpoZkVISDlIZEhaTmt4RGlIZms0Y29ndEp2ZlhEcmFZN2Q?oc=5"
+    },
+    {
+     "name": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9qMEFnTUVUcGs5WDdGS1BIem8yanVEMDFFZ296N2RoWUVlZkZHWGhEVVU0NHcxWkc4UDNnNndDSXFOdE8zdVNsb1J1R0htckxOUndmSW03VkRXR3g4UldhZVk1a1BLSEhJZ0V0bnZSRGtfdnhLMmVmcUtoTWliMzQ?oc=5"
+    },
+    {
+     "name": "CoinGabbar",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORmllQlo2MFVJNHlialoyVV9kWFNKUHpYemZDaWluUFUwUlYzYUdoMERtamQ2MTNwUFZtb2kwN3ZwQnMyalU0OURZcUFrMlo0Xy1UTVJJVjNoczNWVnZLek8wYU9XaU1tQWtkQXUzOUtNeHZtSk01bF9QMmZic0RNUWlKM0tXY2FlSi04Tl9ybw?oc=5"
+    },
+    {
+     "name": "bloomingbit",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE91LV92Qk13ZTBpTkFjdUpuSU1HVVE5Q1RBVEtEMGc1STI3LUtONEpjc21RS1ZQeWpBb2JfT0VhZGt3aGVhYnJ3VEZ4NnFfUTNCWTZTeg?oc=5"
+    }
+   ],
+   "missing": "Initial circulating supply and listing price details."
+  },
+  {
+   "t": "Upbit Lists IoTeX (IOTX) for Spot Trading",
    "type": "listing",
    "status": "confirmed_upcoming",
    "event_date": "2026-12-09",
@@ -10,17 +94,17 @@
     "IOTX"
    ],
    "rel": "direct",
-   "b": "Upbit is listing IoTeX (IOTX) for spot trading by December 9, 2026.",
+   "b": "Upbit scheduled the listing of IoTeX (IOTX) for spot trading by December 9, 2026, driving buying pressure and a price surge.",
    "per": {
-    "IOTX": "Upbit spot trading launch scheduled for December 9, 2026."
+    "IOTX": "Listed on Upbit for spot trading by December 9, 2026."
    },
    "direction": "positive",
-   "quality": 77,
+   "quality": 85,
    "label": "STRONG CATALYST",
    "parts": {
     "credibility": 10,
     "relevance": 25,
-    "impact": 12,
+    "impact": 20,
     "novelty": 15,
     "timing": 15
    },
@@ -28,35 +112,35 @@
    "s": "building",
    "c": "high",
    "sources": [
-    {
-     "name": "BeInCrypto",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAydVhzNkpiV1poSFFjSUJmOUJiYS1iLVNVNFAyaC1HTHh6bGh2WUpyNlE4SC1tR21RNnI5LXVNTHM0NUU3b3c1ZWpRS19zQzEtR05LMkt4T25vODR3SjFmWHB5VmdrVklqS1BIXzRUOUNyZGZy?oc=5"
-    },
     {
      "name": "TradingView",
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQc0wzZ01tSjNnM05oem93My15YWM0TS0yZTVrXy1YRlViR3B3UVIxaHVMbWRyZm5RcEd4ZFJhYWFTMFhsUEJrVE43cEJUTnl0Z1A2YVBxa3pLaGcwR0hKLUhpYXhfc3A5MmJFZzF3empqdUszbk1mM01TUlJhUW5ya2xIS1RIYmg5TWJYUXQyTEVrdWFhaG5mc0ZmMnpXTmh1QldzRTBIcERrZ3VEYVgyenNybU5vZldCM3c?oc=5"
+    },
+    {
+     "name": "Coin Edition",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNkRlT3o4QTNoaUJrcnVwM3N1QldGSlRQUWRHaDdSLTJHS0FjMXJ0VjZ1XzBfS2xMcTJ5V2J1a09wNEdQejE5RklQZUw2aWRaNktQOFZBRlg3X2MydXJ1OFo0MWh4a3A2eUlWRi1IbUlmdWFZdnJRN0JESlNFLVBBZnNhUlVZUmFVVUJGN1M3UFZ6aE5TMjY1SHc4Z05nN1N0QWhxYg?oc=5"
     }
    ],
-   "missing": "Exact hour of the listing beyond the date."
+   "missing": "Exact trading hour."
   },
   {
-   "t": "Bithumb Lists Saturn (STRN)",
-   "type": "listing",
-   "status": "officially_announced",
-   "event_date": null,
+   "t": "Coinbase Halts Centrifuge (CFG) Trading",
+   "type": "delisting",
+   "status": "confirmed_upcoming",
+   "event_date": "2026-12-18",
    "coins": [
-    "STRN"
+    "CFG"
    ],
    "rel": "direct",
-   "b": "Bithumb has announced the listing and trading schedule for Saturn (STRN).",
+   "b": "Coinbase announced it will halt trading for Centrifuge (CFG) on December 18, 2026.",
    "per": {
-    "STRN": "Upcoming Bithumb listing with revealed trading schedule."
+    "CFG": "Trading halted on Coinbase on December 18."
    },
-   "direction": "positive",
-   "quality": 77,
-   "label": "STRONG CATALYST",
+   "direction": "negative",
+   "quality": 75,
+   "label": "NEGATIVE CATALYST",
    "parts": {
-    "credibility": 10,
+    "credibility": 8,
     "relevance": 25,
     "impact": 12,
     "novelty": 15,
@@ -67,68 +151,26 @@
    "c": "high",
    "sources": [
     {
-     "name": "Kriptofoni",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBuanAybThuVzFEcXd3Zll4a1pZZGVUVFhRc0Ffb29wU1IyVzN3U3FTVHVsVWRKaVVQODROT21FZHZhM1Q4SWJzOVNPY0tJYW5fcFlnRnB0akdJQjJUeHBMODBPQ1V6N1JVUVFidGZHamRPOUY1?oc=5"
-    },
-    {
-     "name": "CoinGabbar",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYzJaeWtLU0JPY1VvZTVWWWdnbk0zUVFLNnNYalR6ZjJ6Q0NnNENneEc4d0RROGZpdWZ4RXRZeHptQ21JMDRrUHdWUUlQaFY1RFlVSkNwVC1Ea3ZOcFFtb25iSmRqZ295QVVuaF9RTFdCNGlma3J2OFZjb1VUb2NpS1RDY3pxNFFLS0pxWXZUVnY?oc=5"
+     "name": "CryptoTicker.io",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE83bjM5Ym1FNlNHeFVvaXZ5NFZvclk1czZXdUlZMlJTQ2ktN0lTUFZBcU42bzFGSl9MaENtNlQ2RmZNUF9TTUZOSVZYb0RDZTVwMGN0Q2NOQUdIc2F0UXVxbVFIanBvbWcxUlZvb0dVVnk2YmRQTWZ3?oc=5"
     }
    ],
-   "missing": "Exact trading start date and time."
+   "missing": "Reason for the trading halt."
   },
   {
-   "t": "Fidelity Files for NEAR and Hyperliquid ETFs",
-   "type": "etf",
-   "status": "officially_announced",
-   "event_date": null,
-   "coins": [
-    "NEAR",
-    "HYPE"
-   ],
-   "rel": "direct",
-   "b": "Fidelity has filed applications for NEAR and Hyperliquid exchange-traded funds.",
-   "per": {
-    "NEAR": "Subject of a new Fidelity ETF filing.",
-    "HYPE": "Subject of a new Fidelity ETF filing."
-   },
-   "direction": "positive",
-   "quality": 77,
-   "label": "STRONG CATALYST",
-   "parts": {
-    "credibility": 10,
-    "relevance": 25,
-    "impact": 12,
-    "novelty": 15,
-    "timing": 15
-   },
-   "impact": 8,
-   "s": "building",
-   "c": "high",
-   "sources": [
-    {
-     "name": "Blockhead",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRGdlN2xyUC1faWpMX3BzSEx0dm1qZEZOLUx4blNnZmtJWV96NjBFc0ZTVGZiV2x5ZmpXcUFDQVU1ZXREVWg2aDdTbGhtcmZkbDdZa1hrZndRRGphRmJqTTZRVVdIYXZCMTM4UFlGR3BNUlF3RGdSVFdLeVlCMm5GZmZhTzlBNFVf?oc=5"
-    },
-    {
-     "name": "openPR.com",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQb2NodGdkM3l5aDNKcng0SkhtUjh1UFZsa1VYRXRwZVRmejY1MVUzdE05SjM4ODU3eVhJU3ZHamtocUxVSWhyQzNRVjVhVlBHbUR0eUYwaWhCWExUejY4WENDNGFDRnJPZkhvMHhTRjR5WktEeFUxSFRSNTF2WUV1RTNfMzVQNnRTZVNiLS0zXzNBaWNZb0hOZw?oc=5"
-    }
-   ],
-   "missing": "Regulatory approval timelines and exchange listing dates."
-  },
-  {
-   "t": "Upbit Lists Verona and JOE",
+   "t": "Binance.US Lists XYO and XL1",
    "type": "listing",
    "status": "confirmed_upcoming",
-   "event_date": "2026-12-09",
+   "event_date": null,
    "coins": [
-    "JOE"
+    "XYO",
+    "XL1"
    ],
    "rel": "direct",
-   "b": "Upbit will list Verona and JOE for trading starting at 11:00 UTC on December 9, 2026.",
+   "b": "Binance.US scheduled the listing of XYO and XL1, with trading starting Thursday at 10 pm ET.",
    "per": {
-    "JOE": "Listing on Upbit at 11:00 UTC on Dec 9, 2026."
+    "XYO": "Listing on Binance.US with trading starting Thursday at 10 pm ET.",
+    "XL1": "Listing on Binance.US with trading starting Thursday at 10 pm ET."
    },
    "direction": "positive",
    "quality": 75,
@@ -146,10 +188,10 @@
    "sources": [
     {
      "name": "Wisevoter",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5lTUswNmdObXlNTFd6dnVwZEZjZ0VYS2MwU3ZNRGhhMkNtaXg3dVBIQVltMGxkaFNYR1E1cjZYTlVqMDhvRmdhdi0tQ1N6djlOdThMOEFMRkhoZG55VURhb3NiNmd4X3QyaFhBRXNXTHBFM2s0VXFuSjdaN21kdw?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5DVEFyRU9aSjBMc2x2WFBkdWRGQzAwUU1TT2lXdHVPTXJ4T0czRzd6TTZna29WSFpBT2VZVzNLajBIdGU4OTJQZ29hTWQySXBFOEtwc2xiSkV6ekRDbXAtc1cwNDFRdWVSUy1lQUUydFRJVU14UWNsQUFxQXM?oc=5"
     }
    ],
-   "missing": "Details on Verona ticker symbol if different."
+   "missing": "Exact calendar date for the upcoming Thursday."
   },
   {
    "t": "GameStop Liquidates Entire Bitcoin Treasury",
@@ -160,9 +202,9 @@
     "BTC"
    ],
    "rel": "direct",
-   "b": "GameStop sold its entire Bitcoin treasury, offloading 3,858 BTC for $328.7 million during the quarter ended October 31.",
+   "b": "GameStop sold its entire Bitcoin holdings, dumping $328.7 million in Bitcoin to bring its treasury balance to zero less than 18 months after its initial purchase.",
    "per": {
-    "BTC": "Facing sell pressure as GameStop completely exits its treasury holding."
+    "BTC": "Facing sell pressure as corporate holder GameStop liquidates its entire $328.7M position."
    },
    "direction": "negative",
    "quality": 74,
@@ -179,63 +221,19 @@
    "c": "medium",
    "sources": [
     {
+     "name": "Altcoin Buzz",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdDZVMm5OWjFTYWwtNnU2VnNqU09NRmNXTFBXOHBXRDVRZlFFOGhMZmJmVDdMVGJQRTVoMHhfSVlIS2pTSGNxSndiZTRzUVhxaUJDYUNhVzB0V1Zva2d3RFgybmUzMjN1Y2liaW9aN3A0d2daVUZCcWRWTnQ3Rm1sckpFTVVrLTlQcHc?oc=5"
+    },
+    {
      "name": "cointelegraph.com",
      "url": "https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
      "name": "decrypt.co",
      "url": "https://decrypt.co/384856/gamestop-sells-329m-in-bitcoin-exiting-the-treasury-it-built-for-500m"
-    },
-    {
-     "name": "theblock.co",
-     "url": "https://www.theblock.co/news/business/2026-12-08-gamestop-exits-bitcoin-treasury-452545"
     }
    ],
-   "missing": "The exact date of the final sale execution."
-  },
-  {
-   "t": "Volatility Shares Schedules 3x Leveraged Crypto ETPs",
-   "type": "etf",
-   "status": "confirmed_upcoming",
-   "event_date": null,
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "rel": "direct",
-   "b": "Volatility Shares is scheduled to launch 3x leveraged Bitcoin and Ethereum ETFs and ETPs.",
-   "per": {
-    "BTC": "Targeted by upcoming 3x leveraged ETP products by Volatility Shares.",
-    "ETH": "Targeted by upcoming 3x leveraged ETP products by Volatility Shares."
-   },
-   "direction": "positive",
-   "quality": 66,
-   "label": "MODERATE CATALYST",
-   "parts": {
-    "credibility": 12,
-    "relevance": 12,
-    "impact": 12,
-    "novelty": 15,
-    "timing": 15
-   },
-   "impact": 7,
-   "s": "building",
-   "c": "medium",
-   "sources": [
-    {
-     "name": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTEVuQnd0cC05dkVtbEtFZ1liNDFPRGI2a2tLMmpySDdINzlKQUhNR01MUmJadzdiZ2pPcWdPNzFodW1BMVRkYzRpajdNQ0x2Qk1YcllqM3c2SWJIamV6NzZWVThQWkhrM25BUkRmRmt1dTNhNWtiY0hsdW1BRWtYcVdYY2R6NVZCajNoaUwzVGZyejNEMFMzRy1EakpQdHE2YXZ2U0h5X1dhNXBKd2FNX25PQVZIWXpsVi13NjVrMEpaOFdLbnh4cEtWd3gzUVpyUnc?oc=5"
-    },
-    {
-     "name": "KuCoin",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRDI3eTZZTGljbUtCMUdxQ0d2VnotYnJnMmFkMkhlNGdFb1pRbTZ6Mzh6RE9wRXdZRk5NaTA5UDdxTlpSMG5Sc2ZzYmlGLWE1NEc2Yk5LWEMtcDJUT3RJUzFva0lyb2p2anlpVVNOeXljQlEydE1iOHlXR2tnQVU3YzBzRFRRQVdWUi1UMlMxOFRId0pkRmsxQkVaZ0R5SlRtc2c?oc=5"
-    },
-    {
-     "name": "The Coin Republic",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUGJYS1dSZU5uT0FGUTdyZG0wRlJXMFRzUFo5bS1uQjZRQWNDRVhqUWlMeEZvSGlWZHprWTd3bjBDamNyV2ljLTk4NVJLbkxnRHo5VmJQZGVYY3NrczFPZThhazdxeW1GX3NHaDlkSFpJTUNrTGdnT0FRa1hHdjNHUVJFOWJfZlFHUXJLS2xHMUthTU1UYXlBdlRTUFUtZ2d5TnNnR29LM1VaTC1HS0pFU0E5WdIBuAFBVV95cUxOcC01X2s1dHVEUk5PV0tpZTA4M0VpckdrTVJYZjkzRURVakpRN2ZyTHhSa0hybHBwLTRiaTVYcDhETVdCVHVuMjVpVVREZjBUVU92R1JVRGc4Ti1tYkZUYVZpZHowR2FxdnF1STl3MTBpRXpOYXBrSGdRcm9ad1hQQmJ4NmQ2NFFYNF94RzBXd095ZTJhbDItU0V0RjhfekV1QUhxejYzaWQ4ZTh0c1NuZ29PR1lDSHZI?oc=5"
-    }
-   ],
-   "missing": "Exact launch dates."
+   "missing": "The exact date of the final liquidation sale."
   }
  ]
 }
