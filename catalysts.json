@@ -1,46 +1,8 @@
 {
- "updated": "2026-12-10T09:09:34.742702+00:00",
+ "updated": "2026-12-11T02:34:20.852251+00:00",
  "cards": [
   {
-   "t": "Ethereum Foundation Targets Q1 2027 'Hegot\u00e1' Upgrade for Quantum Security",
-   "type": "mainnet",
-   "status": "confirmed_upcoming",
-   "event_date": "2027-03-31",
-   "coins": [
-    "ETH"
-   ],
-   "rel": "direct",
-   "b": "The Ethereum Foundation entered 'war mode' to accelerate its Hegot\u00e1 upgrade to the first quarter of 2027, introducing quantum-resistant wallet tech and securing the execution layer.",
-   "per": {
-    "ETH": "Targeting Q1 2027 for the Hegot\u00e1 upgrade to implement quantum security features."
-   },
-   "direction": "positive",
-   "quality": 94,
-   "label": "STRONG CATALYST",
-   "parts": {
-    "credibility": 19,
-    "relevance": 25,
-    "impact": 20,
-    "novelty": 15,
-    "timing": 15
-   },
-   "impact": 9,
-   "s": "building",
-   "c": "high",
-   "sources": [
-    {
-     "name": "cointelegraph.com",
-     "url": "https://cointelegraph.com/news/ethereum-foundation-declares-post-quantum-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-     "name": "decrypt.co",
-     "url": "https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade"
-    }
-   ],
-   "missing": "Exact day in Q1 2027 for the upgrade deployment."
-  },
-  {
-   "t": "Binance Wallet and Spot Trading TGE for Predict.fun (PREDICT)",
+   "t": "Binance schedules Predict (PREDICT) TGE and trading",
    "type": "listing",
    "status": "confirmed_upcoming",
    "event_date": "2026-12-11",
@@ -48,26 +10,30 @@
     "PREDICT"
    ],
    "rel": "direct",
-   "b": "Binance Wallet has set the PREDICT Token Generation Event (TGE) and Binance Alpha spot trading to open on December 11, 2026, alongside a Season 1 airdrop.",
+   "b": "Binance has scheduled the Token Generation Event (TGE) for PREDICT on December 11 at 4 a.m. ET, with spot trading opening at 10:00 UTC.",
    "per": {
-    "PREDICT": "TGE and spot trading launch on Binance on December 11, 2026 at 10:00 UTC."
+    "PREDICT": "TGE and trading launch scheduled for December 11."
    },
    "direction": "positive",
-   "quality": 87,
+   "quality": 100,
    "label": "STRONG CATALYST",
    "parts": {
-    "credibility": 12,
+    "credibility": 25,
     "relevance": 25,
     "impact": 20,
     "novelty": 15,
     "timing": 15
    },
-   "impact": 9,
+   "impact": 10,
    "s": "building",
    "c": "high",
    "sources": [
     {
-     "name": "www.tokenpost.com",
+     "name": "Binance",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbnEwbUJVN1FvZWlsZEQ1SlJLNkZfTDczcHBvNlFGVFNYLWx6NkpXTm52Q0Z5RzhRNnV3dG5aV0JyUjhXaWlTM09ncktUMFRtalZqQ1FDbnZ6NFc1WW5ZZU43TXlaM29vemEyM3piQ1VEVGhWYzRuXzYxTnBhdHBxM0d6Rm8xZFBhWXFhMklXX3g?oc=5"
+    },
+    {
+     "name": "TOKENPOST",
      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5BVVpoakc4c0UwR2ItbzY2VjVYVFFOc2pORHdfSjlWZDk0cTFRWWJMVGhBRTl6OEpoZkVISDlIZEhaTmt4RGlIZms0Y29ndEp2ZlhEcmFZN2Q?oc=5"
     },
     {
@@ -77,30 +43,26 @@
     {
      "name": "CoinGabbar",
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORmllQlo2MFVJNHlialoyVV9kWFNKUHpYemZDaWluUFUwUlYzYUdoMERtamQ2MTNwUFZtb2kwN3ZwQnMyalU0OURZcUFrMlo0Xy1UTVJJVjNoczNWVnZLek8wYU9XaU1tQWtkQXUzOUtNeHZtSk01bF9QMmZic0RNUWlKM0tXY2FlSi04Tl9ybw?oc=5"
-    },
-    {
-     "name": "bloomingbit",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE91LV92Qk13ZTBpTkFjdUpuSU1HVVE5Q1RBVEtEMGc1STI3LUtONEpjc21RS1ZQeWpBb2JfT0VhZGt3aGVhYnJ3VEZ4NnFfUTNCWTZTeg?oc=5"
     }
    ],
-   "missing": "Initial circulating supply and listing price details."
+   "missing": "None"
   },
   {
-   "t": "Upbit Lists IoTeX (IOTX) for Spot Trading",
-   "type": "listing",
+   "t": "Coinbase to delist ten tokens in January 2027",
+   "type": "delisting",
    "status": "confirmed_upcoming",
-   "event_date": "2026-12-09",
+   "event_date": "2027-01-01",
    "coins": [
-    "IOTX"
+    "CFG"
    ],
    "rel": "direct",
-   "b": "Upbit scheduled the listing of IoTeX (IOTX) for spot trading by December 9, 2026, driving buying pressure and a price surge.",
+   "b": "Coinbase plans to delist ten crypto tokens in the first week of January 2027, with Centrifuge (CFG) confirmed to be halted on December 18.",
    "per": {
-    "IOTX": "Listed on Upbit for spot trading by December 9, 2026."
+    "CFG": "Trading to be halted on Coinbase on December 18."
    },
-   "direction": "positive",
+   "direction": "negative",
    "quality": 85,
-   "label": "STRONG CATALYST",
+   "label": "NEGATIVE CATALYST",
    "parts": {
     "credibility": 10,
     "relevance": 25,
@@ -113,106 +75,42 @@
    "c": "high",
    "sources": [
     {
-     "name": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQc0wzZ01tSjNnM05oem93My15YWM0TS0yZTVrXy1YRlViR3B3UVIxaHVMbWRyZm5RcEd4ZFJhYWFTMFhsUEJrVE43cEJUTnl0Z1A2YVBxa3pLaGcwR0hKLUhpYXhfc3A5MmJFZzF3empqdUszbk1mM01TUlJhUW5ya2xIS1RIYmg5TWJYUXQyTEVrdWFhaG5mc0ZmMnpXTmh1QldzRTBIcERrZ3VEYVgyenNybU5vZldCM3c?oc=5"
+     "name": "Cryptonews.net",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBOeTg0ck1xZmg1YnNPbWZUR205S2paYUF1ZXVUYnNmbmpFWmpWaXp5QlpVQ0t0YmRhQ1YtRi1CS0dOTTVUU0FsaldOaVVyMlRhQU9UTVluMA?oc=5"
     },
     {
-     "name": "Coin Edition",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNkRlT3o4QTNoaUJrcnVwM3N1QldGSlRQUWRHaDdSLTJHS0FjMXJ0VjZ1XzBfS2xMcTJ5V2J1a09wNEdQejE5RklQZUw2aWRaNktQOFZBRlg3X2MydXJ1OFo0MWh4a3A2eUlWRi1IbUlmdWFZdnJRN0JESlNFLVBBZnNhUlVZUmFVVUJGN1M3UFZ6aE5TMjY1SHc4Z05nN1N0QWhxYg?oc=5"
-    }
-   ],
-   "missing": "Exact trading hour."
-  },
-  {
-   "t": "Coinbase Halts Centrifuge (CFG) Trading",
-   "type": "delisting",
-   "status": "confirmed_upcoming",
-   "event_date": "2026-12-18",
-   "coins": [
-    "CFG"
-   ],
-   "rel": "direct",
-   "b": "Coinbase announced it will halt trading for Centrifuge (CFG) on December 18, 2026.",
-   "per": {
-    "CFG": "Trading halted on Coinbase on December 18."
-   },
-   "direction": "negative",
-   "quality": 75,
-   "label": "NEGATIVE CATALYST",
-   "parts": {
-    "credibility": 8,
-    "relevance": 25,
-    "impact": 12,
-    "novelty": 15,
-    "timing": 15
-   },
-   "impact": 8,
-   "s": "building",
-   "c": "high",
-   "sources": [
+     "name": "CryptoTicker.io",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB6MnVEdFpGdEVURnFiTVpOeEpmVDF4RExnSy1LaHctRWNaRHYtbXpGcVJaSGJzS05Jby0tdllYbHByUi1wQ3M4YTEtaTRuNV92QmJEZGRVUlhCLXJrbDA5cG5JcVBVbzkwWFktU285YXh0VW8?oc=5"
+    },
     {
      "name": "CryptoTicker.io",
      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE83bjM5Ym1FNlNHeFVvaXZ5NFZvclk1czZXdUlZMlJTQ2ktN0lTUFZBcU42bzFGSl9MaENtNlQ2RmZNUF9TTUZOSVZYb0RDZTVwMGN0Q2NOQUdIc2F0UXVxbVFIanBvbWcxUlZvb0dVVnk2YmRQTWZ3?oc=5"
     }
    ],
-   "missing": "Reason for the trading halt."
+   "missing": "The identities of the other nine tokens to be delisted in January 2027."
   },
   {
-   "t": "Binance.US Lists XYO and XL1",
+   "t": "Binance.US resumes listing for XYO and XL1",
    "type": "listing",
-   "status": "confirmed_upcoming",
-   "event_date": null,
+   "status": "completed",
+   "event_date": "2026-12-10",
    "coins": [
     "XYO",
     "XL1"
    ],
    "rel": "direct",
-   "b": "Binance.US scheduled the listing of XYO and XL1, with trading starting Thursday at 10 pm ET.",
+   "b": "Binance.US resumed token listings after a three-month pause by adding XYO and XL1.",
    "per": {
-    "XYO": "Listing on Binance.US with trading starting Thursday at 10 pm ET.",
-    "XL1": "Listing on Binance.US with trading starting Thursday at 10 pm ET."
+    "XYO": "Listed on Binance.US following a three-month listing freeze.",
+    "XL1": "Listed on Binance.US following a three-month listing freeze."
    },
    "direction": "positive",
-   "quality": 75,
-   "label": "STRONG CATALYST",
+   "quality": 70,
+   "label": "COMPLETED CATALYST",
    "parts": {
-    "credibility": 8,
+    "credibility": 12,
     "relevance": 25,
     "impact": 12,
-    "novelty": 15,
-    "timing": 15
-   },
-   "impact": 8,
-   "s": "building",
-   "c": "high",
-   "sources": [
-    {
-     "name": "Wisevoter",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5DVEFyRU9aSjBMc2x2WFBkdWRGQzAwUU1TT2lXdHVPTXJ4T0czRzd6TTZna29WSFpBT2VZVzNLajBIdGU4OTJQZ29hTWQySXBFOEtwc2xiSkV6ekRDbXAtc1cwNDFRdWVSUy1lQUUydFRJVU14UWNsQUFxQXM?oc=5"
-    }
-   ],
-   "missing": "Exact calendar date for the upcoming Thursday."
-  },
-  {
-   "t": "GameStop Liquidates Entire Bitcoin Treasury",
-   "type": "treasury",
-   "status": "completed",
-   "event_date": null,
-   "coins": [
-    "BTC"
-   ],
-   "rel": "direct",
-   "b": "GameStop sold its entire Bitcoin holdings, dumping $328.7 million in Bitcoin to bring its treasury balance to zero less than 18 months after its initial purchase.",
-   "per": {
-    "BTC": "Facing sell pressure as corporate holder GameStop liquidates its entire $328.7M position."
-   },
-   "direction": "negative",
-   "quality": 74,
-   "label": "NEGATIVE CATALYST",
-   "parts": {
-    "credibility": 21,
-    "relevance": 12,
-    "impact": 20,
     "novelty": 15,
     "timing": 6
    },
@@ -221,19 +119,23 @@
    "c": "medium",
    "sources": [
     {
-     "name": "Altcoin Buzz",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdDZVMm5OWjFTYWwtNnU2VnNqU09NRmNXTFBXOHBXRDVRZlFFOGhMZmJmVDdMVGJQRTVoMHhfSVlIS2pTSGNxSndiZTRzUVhxaUJDYUNhVzB0V1Zva2d3RFgybmUzMjN1Y2liaW9aN3A0d2daVUZCcWRWTnQ3Rm1sckpFTVVrLTlQcHc?oc=5"
+     "name": "www.tokenpost.com",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5KcU9mUjVrVFV1VjlhUGRZZ3JNeDdYUEVZRDEzMVNhRDlGUnRUOHRfR3VwVVlzQkthQ1luM1dsYnctNVd6ZzJmNUJBOFlYbzJzT01rOUJqaTk?oc=5"
     },
     {
-     "name": "cointelegraph.com",
-     "url": "https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+     "name": "Cryptopolitan",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8walVMLXNHRmhlNHJ0X1hUcTdxMnVUcUdvLVBKRHppWVFRdU1ab2NtWERYaElVbU1GRjQxX2t3VG0wS0lPZnF3bUgzdmV0cVBZVmw2VXdPaWY2SUtwLVdFb2k2QWk3d2I4LXhOQll5SDB1NHVjQ29F?oc=5"
     },
     {
-     "name": "decrypt.co",
-     "url": "https://decrypt.co/384856/gamestop-sells-329m-in-bitcoin-exiting-the-treasury-it-built-for-500m"
+     "name": "CryptoDaily",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNHNVcWRMZ1U2WTc3UWdrenpsTGJnOUN1ZzVoeGZJcUZEUFBuRS1OY1NwOWJQRzgzVDJ5WnBMdUxsTExPUjJhY3JBOVljZWk4Tm9xNUcyajVfc3VWWktFaFNKUGFkczBueVdPTzNYUWwzcGFra21iVDh2Z25lUURCbmJPZXgzWGZfSXREZnF6SnlaMkhzNWR6WkJwY0Y4QQ?oc=5"
+    },
+    {
+     "name": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5DVEFyRU9aSjBMc2x2WFBkdWRGQzAwUU1TT2lXdHVPTXJ4T0czRzd6TTZna29WSFpBT2VZVzNLajBIdGU4OTJQZ29hTWQySXBFOEtwc2xiSkV6ekRDbXAtc1cwNDFRdWVSUy1lQUUydFRJVU14UWNsQUFxQXM?oc=5"
     }
    ],
-   "missing": "The exact date of the final liquidation sale."
+   "missing": "None"
   }
  ]
 }
