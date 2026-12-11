@@ -1,72 +1,152 @@
 {
- "updated": "2026-12-11T02:34:20.852251+00:00",
+ "updated": "2026-12-11T18:41:09.627048+00:00",
  "cards": [
   {
-   "t": "Binance schedules Predict (PREDICT) TGE and trading",
+   "t": "Binance Adds Predict (PREDICT) to Earn and Trading",
    "type": "listing",
-   "status": "confirmed_upcoming",
-   "event_date": "2026-12-11",
+   "status": "officially_announced",
+   "event_date": null,
    "coins": [
     "PREDICT"
    ],
    "rel": "direct",
-   "b": "Binance has scheduled the Token Generation Event (TGE) for PREDICT on December 11 at 4 a.m. ET, with spot trading opening at 10:00 UTC.",
+   "b": "Binance has scheduled a listing and integration of Predict (PREDICT) across various Earn and trading services. The listing process has undergone rescheduling while maintaining its status as a new token addition.",
    "per": {
-    "PREDICT": "TGE and trading launch scheduled for December 11."
+    "PREDICT": "Binance listing and Earn integration"
    },
    "direction": "positive",
-   "quality": 100,
+   "quality": 92,
    "label": "STRONG CATALYST",
    "parts": {
     "credibility": 25,
     "relevance": 25,
-    "impact": 20,
+    "impact": 12,
     "novelty": 15,
     "timing": 15
    },
-   "impact": 10,
+   "impact": 9,
    "s": "building",
    "c": "high",
    "sources": [
     {
      "name": "Binance",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbnEwbUJVN1FvZWlsZEQ1SlJLNkZfTDczcHBvNlFGVFNYLWx6NkpXTm52Q0Z5RzhRNnV3dG5aV0JyUjhXaWlTM09ncktUMFRtalZqQ1FDbnZ6NFc1WW5ZZU43TXlaM29vemEyM3piQ1VEVGhWYzRuXzYxTnBhdHBxM0d6Rm8xZFBhWXFhMklXX3g?oc=5"
-    },
-    {
-     "name": "TOKENPOST",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5BVVpoakc4c0UwR2ItbzY2VjVYVFFOc2pORHdfSjlWZDk0cTFRWWJMVGhBRTl6OEpoZkVISDlIZEhaTmt4RGlIZms0Y29ndEp2ZlhEcmFZN2Q?oc=5"
-    },
-    {
-     "name": "Wisevoter",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9qMEFnTUVUcGs5WDdGS1BIem8yanVEMDFFZ296N2RoWUVlZkZHWGhEVVU0NHcxWkc4UDNnNndDSXFOdE8zdVNsb1J1R0htckxOUndmSW03VkRXR3g4UldhZVk1a1BLSEhJZ0V0bnZSRGtfdnhLMmVmcUtoTWliMzQ?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQjVaYUx4T0NPcnpNYzZGVkt2VDNNSkc1UlNTOTBtdk9kcXNZQ1ZBX3doLU1RQnlPZGhRWXc3T3hoMTRMVjBxb3UtWWtCTGVsWlEwVFZZVllzQVVydWF3dWpDWWVJTVJ4aVFDY2x4SmhFckR6TjIzZkhpX09kS3RtLXZDNWRWTUNPR2NUT3NtWnU?oc=5"
     },
     {
      "name": "CoinGabbar",
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORmllQlo2MFVJNHlialoyVV9kWFNKUHpYemZDaWluUFUwUlYzYUdoMERtamQ2MTNwUFZtb2kwN3ZwQnMyalU0OURZcUFrMlo0Xy1UTVJJVjNoczNWVnZLek8wYU9XaU1tQWtkQXUzOUtNeHZtSk01bF9QMmZic0RNUWlKM0tXY2FlSi04Tl9ybw?oc=5"
+    },
+    {
+     "name": "Hokanews",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdTRoVjRKbFZXWHRoUFp3SFpsMkpZQ0EwOFJFNzNsTnQxT0lsUTh3RVdPZExMZTN4ck1faXlkWWszYUVZeG8yWlJwcFhDdTd3M3NObVBNeEE0YTJBdUpBR2JOYzV0NU5qM2lqcEFlUjVncVlVU0lIeHhXYzNnclVER3lB?oc=5"
+    }
+   ],
+   "missing": "Exact listing time"
+  },
+  {
+   "t": "Coinbase Quantum Security Upgrade Deadline",
+   "type": "other",
+   "status": "confirmed_upcoming",
+   "event_date": "2027-01-19",
+   "coins": [
+    "BTC"
+   ],
+   "rel": "direct",
+   "b": "Coinbase has set a deadline of January 19, 2027, to ensure all Bitcoin stored on the platform is quantum-ready by migrating to single-use wallets.",
+   "per": {
+    "BTC": "Exchange security infrastructure upgrade"
+   },
+   "direction": "positive",
+   "quality": 88,
+   "label": "STRONG CATALYST",
+   "parts": {
+    "credibility": 21,
+    "relevance": 25,
+    "impact": 12,
+    "novelty": 15,
+    "timing": 15
+   },
+   "impact": 9,
+   "s": "building",
+   "c": "high",
+   "sources": [
+    {
+     "name": "CryptoRank",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRVFHaTlpNVBXdmJHU2hMQTltUGZLSGw0em51OFlZZkIzc3kzOFktQ0dhaWUxR2FneFY5aHlDRVlNeklwTXRFcEhXX2U2QjFubWFmWFR0V1Q4dEQ5T21fUjkwS05YcFBVLWZZbkc5N2hpeFRxY3drWi04cDdnRU5tUmhWNHBoTU00a1dkeER2d083eE9zbUU1c0lsVGFrTHExdDNhZEUyS0dxQQ?oc=5"
+    },
+    {
+     "name": "cointelegraph.com",
+     "url": "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+     "name": "decrypt.co",
+     "url": "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january"
     }
    ],
    "missing": "None"
   },
   {
-   "t": "Coinbase to delist ten tokens in January 2027",
+   "t": "Coinbase Delisting of 10 Tokens",
    "type": "delisting",
    "status": "confirmed_upcoming",
-   "event_date": "2027-01-01",
+   "event_date": "2027-01-04",
    "coins": [
-    "CFG"
+    "MOG"
    ],
    "rel": "direct",
-   "b": "Coinbase plans to delist ten crypto tokens in the first week of January 2027, with Centrifuge (CFG) confirmed to be halted on December 18.",
+   "b": "Coinbase has announced the delisting of 10 tokens, including MOG, with trading halts scheduled across January 4 and January 7, 2027.",
    "per": {
-    "CFG": "Trading to be halted on Coinbase on December 18."
+    "MOG": "Delisted from Coinbase"
    },
    "direction": "negative",
-   "quality": 85,
+   "quality": 87,
    "label": "NEGATIVE CATALYST",
    "parts": {
-    "credibility": 10,
+    "credibility": 12,
     "relevance": 25,
     "impact": 20,
+    "novelty": 15,
+    "timing": 15
+   },
+   "impact": 9,
+   "s": "building",
+   "c": "high",
+   "sources": [
+    {
+     "name": "Kriptofoni",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1OMVJYb1RDamNTS09IamRYdzBJRnlYRXo5XzA2V3pVY1pCbjNjN1UwUlpIeHpjUjBOR3gzbmswbXRmN0Q2YnhEa3FSQ2NTdjR4STl1U1EwY2VNZTdMM3lPOUpBZThqVzdRYVE?oc=5"
+    },
+    {
+     "name": "www.tokenpost.com",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB2QjlBbmVWcHdJVHllMzZlUFoxMWJyQnVCTmcyaDRaT0FLemxnUHlMLW5SYzZIMTFmOXVDT1Y5UU5WRDhkcUJ3NVdlMUJFUVJ3aktWWWFMRm0?oc=5"
+    },
+    {
+     "name": "CryptoTicker.io",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB6MnVEdFpGdEVURnFiTVpOeEpmVDF4RExnSy1LaHctRWNaRHYtbXpGcVJaSGJzS05Jby0tdllYbHByUi1wQ3M4YTEtaTRuNV92QmJEZGRVUlhCLXJrbDA5cG5JcVBVbzkwWFktU285YXh0VW8?oc=5"
+    }
+   ],
+   "missing": "Full list of 10 tokens"
+  },
+  {
+   "t": "Upbit Plans Delisting of WAVES",
+   "type": "delisting",
+   "status": "confirmed_upcoming",
+   "event_date": null,
+   "coins": [
+    "WAVES"
+   ],
+   "rel": "direct",
+   "b": "Upbit has announced plans to end trading support for WAVES as part of a listing change.",
+   "per": {
+    "WAVES": "Delisting from Upbit"
+   },
+   "direction": "negative",
+   "quality": 75,
+   "label": "NEGATIVE CATALYST",
+   "parts": {
+    "credibility": 8,
+    "relevance": 25,
+    "impact": 12,
     "novelty": 15,
     "timing": 15
    },
@@ -75,64 +155,88 @@
    "c": "high",
    "sources": [
     {
-     "name": "Cryptonews.net",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBOeTg0ck1xZmg1YnNPbWZUR205S2paYUF1ZXVUYnNmbmpFWmpWaXp5QlpVQ0t0YmRhQ1YtRi1CS0dOTTVUU0FsaldOaVVyMlRhQU9UTVluMA?oc=5"
-    },
-    {
-     "name": "CryptoTicker.io",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB6MnVEdFpGdEVURnFiTVpOeEpmVDF4RExnSy1LaHctRWNaRHYtbXpGcVJaSGJzS05Jby0tdllYbHByUi1wQ3M4YTEtaTRuNV92QmJEZGRVUlhCLXJrbDA5cG5JcVBVbzkwWFktU285YXh0VW8?oc=5"
-    },
-    {
-     "name": "CryptoTicker.io",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE83bjM5Ym1FNlNHeFVvaXZ5NFZvclk1czZXdUlZMlJTQ2ktN0lTUFZBcU42bzFGSl9MaENtNlQ2RmZNUF9TTUZOSVZYb0RDZTVwMGN0Q2NOQUdIc2F0UXVxbVFIanBvbWcxUlZvb0dVVnk2YmRQTWZ3?oc=5"
+     "name": "www.tokenpost.com",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5kdTBCVVBENGR4QzVVSjlpbDlKb0U5SkUwSThZb0IwRHJVR0RyU3UzdXJ0NFA3UmRsYU5ZWThFdnVBT1ByNDk3Skp3Vmc1aUJRaDlBM1lncHc?oc=5"
     }
    ],
-   "missing": "The identities of the other nine tokens to be delisted in January 2027."
+   "missing": "Specific delisting date"
   },
   {
-   "t": "Binance.US resumes listing for XYO and XL1",
+   "t": "HTX Launches GNOT Spot Trading",
    "type": "listing",
-   "status": "completed",
-   "event_date": "2026-12-10",
+   "status": "confirmed_upcoming",
+   "event_date": "2026-12-11",
    "coins": [
-    "XYO",
-    "XL1"
+    "GNOT"
    ],
    "rel": "direct",
-   "b": "Binance.US resumed token listings after a three-month pause by adding XYO and XL1.",
+   "b": "HTX is set to open spot and grid trading for GNOT on December 11, 2026.",
    "per": {
-    "XYO": "Listed on Binance.US following a three-month listing freeze.",
-    "XL1": "Listed on Binance.US following a three-month listing freeze."
+    "GNOT": "New listing on HTX"
    },
    "direction": "positive",
-   "quality": 70,
-   "label": "COMPLETED CATALYST",
+   "quality": 68,
+   "label": "MODERATE CATALYST",
    "parts": {
-    "credibility": 12,
+    "credibility": 8,
     "relevance": 25,
-    "impact": 12,
+    "impact": 5,
     "novelty": 15,
-    "timing": 6
+    "timing": 15
    },
    "impact": 7,
+   "s": "building",
+   "c": "medium",
+   "sources": [
+    {
+     "name": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5uT3RnOGNLa1hMR0FMNU1xNUNNa0pmM0ZaWEVhTkRiV2FXSGlHYmQtRWlZWmozSjhMMUhBNU5tN3hmWnlDU3dSNlZxaWlCOTZ6QjQ4T21zVG53ai0xRi1GVWptVVo4aGFmUnRrb2ZDb3dOZndNLUFQRVoyT3d5Zw?oc=5"
+    }
+   ],
+   "missing": "None"
+  },
+  {
+   "t": "Goldman Sachs Withdraws Bitcoin Premium Income ETF",
+   "type": "etf",
+   "status": "cancelled",
+   "event_date": "2026-12-10",
+   "coins": [
+    "BTC"
+   ],
+   "rel": "indirect",
+   "b": "Goldman Sachs officially withdrew its filing for the Bitcoin Premium Income ETF following its acquisition of NEOS.",
+   "per": {
+    "BTC": "ETF launch cancelled"
+   },
+   "direction": "negative",
+   "quality": 60,
+   "label": "NEGATIVE CATALYST",
+   "parts": {
+    "credibility": 21,
+    "relevance": 12,
+    "impact": 12,
+    "novelty": 15,
+    "timing": 0
+   },
+   "impact": 6,
    "s": "fading",
    "c": "medium",
    "sources": [
     {
-     "name": "www.tokenpost.com",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5KcU9mUjVrVFV1VjlhUGRZZ3JNeDdYUEVZRDEzMVNhRDlGUnRUOHRfR3VwVVlzQkthQ1luM1dsYnctNVd6ZzJmNUJBOFlYbzJzT01rOUJqaTk?oc=5"
+     "name": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaUdZLUNUQ1FYS2JUWFdEcE9EdW8wUGxQQjJZdWc5NUxEeEo2MDdNTHpjaHB6Z3RocGQzZ0h4RFJOYXlQbG0wbkllTnNJQWJTRkEtblFMT05QY2IxYXdKUERobXR2a1NkR3V5UjdHZ3oycEtmVFg0SHU5cDhuQWk0QVFhNTEtUQ?oc=5"
     },
     {
-     "name": "Cryptopolitan",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8walVMLXNHRmhlNHJ0X1hUcTdxMnVUcUdvLVBKRHppWVFRdU1ab2NtWERYaElVbU1GRjQxX2t3VG0wS0lPZnF3bUgzdmV0cVBZVmw2VXdPaWY2SUtwLVdFb2k2QWk3d2I4LXhOQll5SDB1NHVjQ29F?oc=5"
+     "name": "Coinpedia",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUC1DcDFoUUdsaFo5UmJZcXUtaXNXaDFBMnM3enNuMW92NFZpVE5teThUbEludEhvM1RPX2ZqMlRQX0pXR0tnYll0c3dWRTZXOVU2M2xYekN6aU16M3M0TXFZNlVEcG9idDlGVUdHVExOVDVRT1J2SkNWOUFmSlF6R0J4aTVYWTDSAYwBQVVfeXFMTnVWQ3dsbFBGdHF2Y2FDTHFWOFBqcUIxcHk3UlZ3dEl0RWNSb1h5RnFyRV9WUFRjVnhxQUx5UFNSQTE2TXlkMnlSTWh4V2dReWZXRmkzUzFfZHdUWWNxWk4xYzFSS19TNThoVjQxZnd2WmF1cEpYNjBrS1hZMnZ0R0FDc1ZnbnpBcjdKMEo?oc=5"
     },
     {
-     "name": "CryptoDaily",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNHNVcWRMZ1U2WTc3UWdrenpsTGJnOUN1ZzVoeGZJcUZEUFBuRS1OY1NwOWJQRzgzVDJ5WnBMdUxsTExPUjJhY3JBOVljZWk4Tm9xNUcyajVfc3VWWktFaFNKUGFkczBueVdPTzNYUWwzcGFra21iVDh2Z25lUURCbmJPZXgzWGZfSXREZnF6SnlaMkhzNWR6WkJwY0Y4QQ?oc=5"
+     "name": "Bitcoin Magazine",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRnI4TUx5ZlVwTXFsbE5xOWxCX2ZoWGwxMi1KUzJYVVJFdV9sUnFjUV9RVUFqWHBFeU0tS21SZ2NTS1VVT0d0U045UW9IakN1WXprM3BaRlpqSDEtMGlBMklmblZSNDA3ZFozSk40YVR2TlBmUkdTUHF4eHhILXllVw?oc=5"
     },
     {
-     "name": "Wisevoter",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5DVEFyRU9aSjBMc2x2WFBkdWRGQzAwUU1TT2lXdHVPTXJ4T0czRzd6TTZna29WSFpBT2VZVzNLajBIdGU4OTJQZ29hTWQySXBFOEtwc2xiSkV6ekRDbXAtc1cwNDFRdWVSUy1lQUUydFRJVU14UWNsQUFxQXM?oc=5"
+     "name": "Crypto Briefing",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9rMXUtNGw1Z3NmdkNfcG1NamhqYm41WURrRFJCS3NSRUJma3ZFVkxzR3dLTmFYTkxvaVpkMHkxY2JXdTdHZ0pOOEZ1dW5XTmNZQ0lqeXZZVWltUU5PVEhLVkk2OVo2R0U4NHlkR2d5eklnWmRWU0NVVVhn?oc=5"
     }
    ],
    "missing": "None"
