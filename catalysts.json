@@ -1,102 +1,18 @@
 {
- "updated": "2026-12-11T18:41:09.627048+00:00",
+ "updated": "2026-12-12T09:55:46.312082+00:00",
  "cards": [
   {
-   "t": "Binance Adds Predict (PREDICT) to Earn and Trading",
-   "type": "listing",
-   "status": "officially_announced",
-   "event_date": null,
-   "coins": [
-    "PREDICT"
-   ],
-   "rel": "direct",
-   "b": "Binance has scheduled a listing and integration of Predict (PREDICT) across various Earn and trading services. The listing process has undergone rescheduling while maintaining its status as a new token addition.",
-   "per": {
-    "PREDICT": "Binance listing and Earn integration"
-   },
-   "direction": "positive",
-   "quality": 92,
-   "label": "STRONG CATALYST",
-   "parts": {
-    "credibility": 25,
-    "relevance": 25,
-    "impact": 12,
-    "novelty": 15,
-    "timing": 15
-   },
-   "impact": 9,
-   "s": "building",
-   "c": "high",
-   "sources": [
-    {
-     "name": "Binance",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQjVaYUx4T0NPcnpNYzZGVkt2VDNNSkc1UlNTOTBtdk9kcXNZQ1ZBX3doLU1RQnlPZGhRWXc3T3hoMTRMVjBxb3UtWWtCTGVsWlEwVFZZVllzQVVydWF3dWpDWWVJTVJ4aVFDY2x4SmhFckR6TjIzZkhpX09kS3RtLXZDNWRWTUNPR2NUT3NtWnU?oc=5"
-    },
-    {
-     "name": "CoinGabbar",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORmllQlo2MFVJNHlialoyVV9kWFNKUHpYemZDaWluUFUwUlYzYUdoMERtamQ2MTNwUFZtb2kwN3ZwQnMyalU0OURZcUFrMlo0Xy1UTVJJVjNoczNWVnZLek8wYU9XaU1tQWtkQXUzOUtNeHZtSk01bF9QMmZic0RNUWlKM0tXY2FlSi04Tl9ybw?oc=5"
-    },
-    {
-     "name": "Hokanews",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdTRoVjRKbFZXWHRoUFp3SFpsMkpZQ0EwOFJFNzNsTnQxT0lsUTh3RVdPZExMZTN4ck1faXlkWWszYUVZeG8yWlJwcFhDdTd3M3NObVBNeEE0YTJBdUpBR2JOYzV0NU5qM2lqcEFlUjVncVlVU0lIeHhXYzNnclVER3lB?oc=5"
-    }
-   ],
-   "missing": "Exact listing time"
-  },
-  {
-   "t": "Coinbase Quantum Security Upgrade Deadline",
-   "type": "other",
-   "status": "confirmed_upcoming",
-   "event_date": "2027-01-19",
-   "coins": [
-    "BTC"
-   ],
-   "rel": "direct",
-   "b": "Coinbase has set a deadline of January 19, 2027, to ensure all Bitcoin stored on the platform is quantum-ready by migrating to single-use wallets.",
-   "per": {
-    "BTC": "Exchange security infrastructure upgrade"
-   },
-   "direction": "positive",
-   "quality": 88,
-   "label": "STRONG CATALYST",
-   "parts": {
-    "credibility": 21,
-    "relevance": 25,
-    "impact": 12,
-    "novelty": 15,
-    "timing": 15
-   },
-   "impact": 9,
-   "s": "building",
-   "c": "high",
-   "sources": [
-    {
-     "name": "CryptoRank",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRVFHaTlpNVBXdmJHU2hMQTltUGZLSGw0em51OFlZZkIzc3kzOFktQ0dhaWUxR2FneFY5aHlDRVlNeklwTXRFcEhXX2U2QjFubWFmWFR0V1Q4dEQ5T21fUjkwS05YcFBVLWZZbkc5N2hpeFRxY3drWi04cDdnRU5tUmhWNHBoTU00a1dkeER2d083eE9zbUU1c0lsVGFrTHExdDNhZEUyS0dxQQ?oc=5"
-    },
-    {
-     "name": "cointelegraph.com",
-     "url": "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-     "name": "decrypt.co",
-     "url": "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january"
-    }
-   ],
-   "missing": "None"
-  },
-  {
-   "t": "Coinbase Delisting of 10 Tokens",
+   "t": "Coinbase Suspends Mog Coin Trading",
    "type": "delisting",
    "status": "confirmed_upcoming",
-   "event_date": "2027-01-04",
+   "event_date": "2027-01-11",
    "coins": [
     "MOG"
    ],
    "rel": "direct",
-   "b": "Coinbase has announced the delisting of 10 tokens, including MOG, with trading halts scheduled across January 4 and January 7, 2027.",
+   "b": "Coinbase has announced it will suspend MOG trading across platforms on January 11, 2027.",
    "per": {
-    "MOG": "Delisted from Coinbase"
+    "MOG": "Trading suspended by Coinbase on January 11, 2027."
    },
    "direction": "negative",
    "quality": 87,
@@ -113,32 +29,120 @@
    "c": "high",
    "sources": [
     {
+     "name": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeWtSTTBTbkNGc1lqLUFudlhRQms0RU42YUFRRVc4b0l4TTUzQm5fTm04ZXpoQWdLVHE3aE1ZcU1kSFpOY2ZuV1pTeHVpVUhZb1ZJWHRsV3NIQ1dSaDdUT0kxR1hGeXJNODlwdXFYV0dBNmc5T1IwMlZpWjNaWnVnZFdYM3NNNl9xTXJIdU5zUE9HakVSQXlRdHR2S1VmVVdieWYxZnRMRldYcE9DaEZZTTFVSkE?oc=5"
+    },
+    {
      "name": "Kriptofoni",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1OMVJYb1RDamNTS09IamRYdzBJRnlYRXo5XzA2V3pVY1pCbjNjN1UwUlpIeHpjUjBOR3gzbmswbXRmN0Q2YnhEa3FSQ2NTdjR4STl1U1EwY2VNZTdMM3lPOUpBZThqVzdRYVE?oc=5"
     },
     {
      "name": "www.tokenpost.com",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB2QjlBbmVWcHdJVHllMzZlUFoxMWJyQnVCTmcyaDRaT0FLemxnUHlMLW5SYzZIMTFmOXVDT1Y5UU5WRDhkcUJ3NVdlMUJFUVJ3aktWWWFMRm0?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8xZ0lNUEthVFdvNWR1OVdsU3lTOTlCanZfMC1pZm90MlRzNDdYVDI3MzNldHVBcW43c1YwaVJxSlNSbTBYXzhZOWpqTlQ0NVdraU0ycjE0Z1A?oc=5"
     },
     {
-     "name": "CryptoTicker.io",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB6MnVEdFpGdEVURnFiTVpOeEpmVDF4RExnSy1LaHctRWNaRHYtbXpGcVJaSGJzS05Jby0tdllYbHByUi1wQ3M4YTEtaTRuNV92QmJEZGRVUlhCLXJrbDA5cG5JcVBVbzkwWFktU285YXh0VW8?oc=5"
+     "name": "TOKENPOST",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMc3QyZldaZVZSWDd1ZXhzQ2dfcmxpOWRDMi0ydkNaTXZvaUVfVVpDMXlfNHZWNXpoMW5nNzVWaHdfckMzZm1GSElRaUZpLUM5clBvVWJzRTdkNzA?oc=5"
     }
    ],
-   "missing": "Full list of 10 tokens"
+   "missing": "Exact time of day for the suspension."
   },
   {
-   "t": "Upbit Plans Delisting of WAVES",
+   "t": "Ledger Urges Urgent Security Updates for Bitcoin Taproot Flaw",
+   "type": "hack",
+   "status": "ongoing",
+   "event_date": null,
+   "coins": [
+    "BTC",
+    "KAS",
+    "QTUM"
+   ],
+   "rel": "direct",
+   "b": "Ledger and security experts urged users to update older device apps to patch a vulnerability affecting Bitcoin Taproot keys that has led to stolen funds.",
+   "per": {
+    "BTC": "Vulnerability in older app versions exposes Taproot private keys.",
+    "KAS": "Included in Ledger's expanded security update scope.",
+    "QTUM": "Included in Ledger's expanded security update scope."
+   },
+   "direction": "negative",
+   "quality": 80,
+   "label": "NEGATIVE CATALYST",
+   "parts": {
+    "credibility": 21,
+    "relevance": 12,
+    "impact": 20,
+    "novelty": 15,
+    "timing": 12
+   },
+   "impact": 8,
+   "s": "building",
+   "c": "high",
+   "sources": [
+    {
+     "name": "cointelegraph.com",
+     "url": "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+     "name": "decrypt.co",
+     "url": "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw"
+    },
+    {
+     "name": "theblock.co",
+     "url": "https://www.theblock.co/news/web3/2026-12-10-bitcoin-developer-security-warning-ledger-devices-454668"
+    }
+   ],
+   "missing": "Total exact amount of funds stolen across all affected users."
+  },
+  {
+   "t": "Zcash Activates Quantum-Resistant Testnet Upgrade",
+   "type": "mainnet",
+   "status": "ongoing",
+   "event_date": null,
+   "coins": [
+    "ZEC"
+   ],
+   "rel": "direct",
+   "b": "Zcash has added quantum-resistant signatures to its testnet and frozen new deposits into its older Sapling privacy pool ahead of its NU8 upgrade.",
+   "per": {
+    "ZEC": "Testnet quantum-resistant signatures active; Sapling deposits frozen."
+   },
+   "direction": "positive",
+   "quality": 76,
+   "label": "STRONG CATALYST",
+   "parts": {
+    "credibility": 19,
+    "relevance": 25,
+    "impact": 5,
+    "novelty": 15,
+    "timing": 12
+   },
+   "impact": 8,
+   "s": "building",
+   "c": "high",
+   "sources": [
+    {
+     "name": "cointelegraph.com",
+     "url": "https://cointelegraph.com/news/zcash-post-quantum-addresses-testnet-freezes-sapling-deposits?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+     "name": "decrypt.co",
+     "url": "https://decrypt.co/385001/zcash-activates-quantum-resistant-signatures-on-testnet-as-mainnet-upgrade-nears"
+    }
+   ],
+   "missing": "Mainnet launch date for the NU8 upgrade."
+  },
+  {
+   "t": "Waves Delisted from Upbit",
    "type": "delisting",
    "status": "confirmed_upcoming",
-   "event_date": null,
+   "event_date": "2027-01-11",
    "coins": [
     "WAVES"
    ],
    "rel": "direct",
-   "b": "Upbit has announced plans to end trading support for WAVES as part of a listing change.",
+   "b": "Upbit announced that Waves will be delisted from the exchange on January 11.",
    "per": {
-    "WAVES": "Delisting from Upbit"
+    "WAVES": "Scheduled for delisting on Upbit on January 11."
    },
    "direction": "negative",
    "quality": 75,
@@ -155,91 +159,57 @@
    "c": "high",
    "sources": [
     {
-     "name": "www.tokenpost.com",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5kdTBCVVBENGR4QzVVSjlpbDlKb0U5SkUwSThZb0IwRHJVR0RyU3UzdXJ0NFA3UmRsYU5ZWThFdnVBT1ByNDk3Skp3Vmc1aUJRaDlBM1lncHc?oc=5"
+     "name": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcTZvaVBWclE4emczYmowWE9ITGFQNl9NeHJ1UXV1WUo2UnNkamxXNUJuZDNXMGFjVjl1V3ZENkhKWXVIUG5tNVVlTWVTUWxBeFVXclRDWXBXZFlNNFlJNDItd2JoTWtyMEk3dXZsaDdhNVRkVHRmdGtYc1Y2WnBLaEFVb0xueS01RjZ0aG9XNGRJeENveXFKMzg3ODZjWmo3ZlJQNnln?oc=5"
     }
    ],
-   "missing": "Specific delisting date"
-  },
-  {
-   "t": "HTX Launches GNOT Spot Trading",
-   "type": "listing",
-   "status": "confirmed_upcoming",
-   "event_date": "2026-12-11",
-   "coins": [
-    "GNOT"
-   ],
-   "rel": "direct",
-   "b": "HTX is set to open spot and grid trading for GNOT on December 11, 2026.",
-   "per": {
-    "GNOT": "New listing on HTX"
-   },
-   "direction": "positive",
-   "quality": 68,
-   "label": "MODERATE CATALYST",
-   "parts": {
-    "credibility": 8,
-    "relevance": 25,
-    "impact": 5,
-    "novelty": 15,
-    "timing": 15
-   },
-   "impact": 7,
-   "s": "building",
-   "c": "medium",
-   "sources": [
-    {
-     "name": "Wisevoter",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5uT3RnOGNLa1hMR0FMNU1xNUNNa0pmM0ZaWEVhTkRiV2FXSGlHYmQtRWlZWmozSjhMMUhBNU5tN3hmWnlDU3dSNlZxaWlCOTZ6QjQ4T21zVG53ai0xRi1GVWptVVo4aGFmUnRrb2ZDb3dOZndNLUFQRVoyT3d5Zw?oc=5"
-    }
-   ],
-   "missing": "None"
+   "missing": "Exact hour of delisting."
   },
   {
    "t": "Goldman Sachs Withdraws Bitcoin Premium Income ETF",
    "type": "etf",
-   "status": "cancelled",
+   "status": "completed",
    "event_date": "2026-12-10",
    "coins": [
     "BTC"
    ],
-   "rel": "indirect",
-   "b": "Goldman Sachs officially withdrew its filing for the Bitcoin Premium Income ETF following its acquisition of NEOS.",
+   "rel": "direct",
+   "b": "Goldman Sachs withdrew its planned Bitcoin Premium Income ETF filing with the SEC following its acquisition of NEOS Investments.",
    "per": {
-    "BTC": "ETF launch cancelled"
+    "BTC": "ETF launch plans cancelled by Goldman Sachs."
    },
    "direction": "negative",
-   "quality": 60,
+   "quality": 66,
    "label": "NEGATIVE CATALYST",
    "parts": {
     "credibility": 21,
     "relevance": 12,
     "impact": 12,
     "novelty": 15,
-    "timing": 0
+    "timing": 6
    },
-   "impact": 6,
+   "impact": 7,
    "s": "fading",
    "c": "medium",
    "sources": [
     {
-     "name": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaUdZLUNUQ1FYS2JUWFdEcE9EdW8wUGxQQjJZdWc5NUxEeEo2MDdNTHpjaHB6Z3RocGQzZ0h4RFJOYXlQbG0wbkllTnNJQWJTRkEtblFMT05QY2IxYXdKUERobXR2a1NkR3V5UjdHZ3oycEtmVFg0SHU5cDhuQWk0QVFhNTEtUQ?oc=5"
-    },
-    {
-     "name": "Coinpedia",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUC1DcDFoUUdsaFo5UmJZcXUtaXNXaDFBMnM3enNuMW92NFZpVE5teThUbEludEhvM1RPX2ZqMlRQX0pXR0tnYll0c3dWRTZXOVU2M2xYekN6aU16M3M0TXFZNlVEcG9idDlGVUdHVExOVDVRT1J2SkNWOUFmSlF6R0J4aTVYWTDSAYwBQVVfeXFMTnVWQ3dsbFBGdHF2Y2FDTHFWOFBqcUIxcHk3UlZ3dEl0RWNSb1h5RnFyRV9WUFRjVnhxQUx5UFNSQTE2TXlkMnlSTWh4V2dReWZXRmkzUzFfZHdUWWNxWk4xYzFSS19TNThoVjQxZnd2WmF1cEpYNjBrS1hZMnZ0R0FDc1ZnbnpBcjdKMEo?oc=5"
+     "name": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPUHQwQTUycnQ1MzVLX1haYmYyTzkyMlhVTnJ2YzFXMVdhOGZEYXFIYnJZaVBTSG44NDNsVzVtRXRxS2hPVmhmcFZvT3R5RFU0dDlGclUyM0hMZXlZVFJfb3hTS0plaVpwRDdKaWI3WllzOGtDOFQ0QkkyUlFRdUZqdVZtVkpKWlNnaXNvVDVKTENVUmZ6SDVXUE1Ra3R1U2J5SFRXVW5LaGZneTk4Ui1pOFZ6dTY3YVl6bEthdVc4d1puTWtRVEFfSkdPZXlWcGtoV2d1bkdjdGFaRWx4dW4yWnhjQzdTdzBXMEJFZHNIelZNckNZSWp6WGxLVXRoUDJteVRnd21RQ0RadkNmdnZTRFVSNVNfRzhm?oc=5"
     },
     {
      "name": "Bitcoin Magazine",
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRnI4TUx5ZlVwTXFsbE5xOWxCX2ZoWGwxMi1KUzJYVVJFdV9sUnFjUV9RVUFqWHBFeU0tS21SZ2NTS1VVT0d0U045UW9IakN1WXprM3BaRlpqSDEtMGlBMklmblZSNDA3ZFozSk40YVR2TlBmUkdTUHF4eHhILXllVw?oc=5"
     },
     {
-     "name": "Crypto Briefing",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9rMXUtNGw1Z3NmdkNfcG1NamhqYm41WURrRFJCS3NSRUJma3ZFVkxzR3dLTmFYTkxvaVpkMHkxY2JXdTdHZ0pOOEZ1dW5XTmNZQ0lqeXZZVWltUU5PVEhLVkk2OVo2R0U4NHlkR2d5eklnWmRWU0NVVVhn?oc=5"
+     "name": "The Block",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZXFOOFBkLTh0RG8tMUY5dWJ6UFdNcjd1R0gyazEzRk9FdU9tMURWSElGUk1oT3dhUGlYVENVWEs5VG1tR0ZpT2JON2NROXpMVkl1RkQyVTBVRjRPZ2txQkNqUGhCa01mTGRjRVM1VjZ5dk9PaG1ORTh2bmtYMTZQXzJVV205Z3dpNDl2UFpZaE9qNnhGV2RVa0QzRE1FMjR2VTNLWnNxcWNlN21pdDE4VlBsUjM5UzlsTkxKb0lydjlRZlE0T1BoZHNn?oc=5"
+    },
+    {
+     "name": "KuCoin",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOGQ1ck1IVnA3X0N4N2xKSHhCZnJSVXd2MFQtWHlTdVVNdzlNdzV4alZIMl9RVlM5anBlRDVDRGUzaENjekE0RlRyZmZTRGE0VXdZWEZXOGZYbE1YVnFBNHllVll5bDFfbWw5NU15N3RkOXB4TlE2RERXMFFmYUtaRl8teXVvTDlkSEl2RzQzUkJmY1JjeUdxOXJ1SGJTVjRxZVRqcWkya2lUM1EydERGXy1xSXpJNGNIazZCTjd2MVpZcVJi?oc=5"
     }
    ],
-   "missing": "None"
+   "missing": "Any future plans to refile or launch alternative products."
   }
  ]
 }
