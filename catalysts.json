@@ -1,177 +1,117 @@
 {
- "updated": "2026-12-13T15:22:29.013568+00:00",
+ "updated": "2026-12-14T05:48:21.346752+00:00",
  "cards": [
-  {
-   "t": "Bitcoin ETFs End Six-Week Outflow Streak with $571 Million Weekly Inflows",
-   "type": "etf",
-   "status": "completed",
-   "event_date": null,
-   "coins": [
-    "BTC"
-   ],
-   "rel": "direct",
-   "b": "U.S. spot Bitcoin ETFs drew $571.3 million in weekly net inflows, successfully ending a six-week outflow streak despite some Friday losses and outflows led by Fidelity's FBTC.",
-   "per": {
-    "BTC": "Inflows into spot ETFs helped reverse six weeks of consecutive outflows."
-   },
-   "direction": "positive",
-   "quality": 79,
-   "label": "COMPLETED CATALYST",
-   "parts": {
-    "credibility": 21,
-    "relevance": 25,
-    "impact": 12,
-    "novelty": 15,
-    "timing": 6
-   },
-   "impact": 8,
-   "s": "fading",
-   "c": "high",
-   "sources": [
-    {
-     "name": "Cointribune",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLTEzWUZyQnpGNkJEU0FhZnZORm9GRF8wckJZTm9GLVl2UXlMNmZiemtYN0RfSjhmYVNIR1VtSEFWakRuX0dOQmZrM0FJZTVTZVVKUExVZ3hTV21qWjVHT0szRDJxSnhuczBMTTNiVDdjZEpPXzkyaTlJX2RNZW5NdGdnclNoRTFBcjVKaGh5QUQ1NmJlckVTb3JJaW5lSVdm?oc=5"
-    },
-    {
-     "name": "Pluang",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQzJ1MXhJWHZrSWlXNVE2WGZlQUc4TTVWNFI0UjBld2FidDFDVHN6WUxlYWxicnRkTVNZWmhPalhiSEFxbTV3U0VfUDBUYTRndkEwcGRwYVFZd19SeE5aOS15ZHpXTDZ3RjdpUnpLMGtjbkdqeEIwa2xhTUZfb1FjNzJuQXpyenFCNEZrVUZ2TXloSzlfWkE?oc=5"
-    },
-    {
-     "name": "The Block",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRE1lUV95N3RfWkFtbllwRVJJS01KVERNSTFTR2hJdnNxRmJDOU5GcEUya0Jkdi1wZXQyVjlrMURBa1lfUEgtS0pmQ0RPSHR1SjVvOGJCOEUzY0lmUi1JcjZtVGNGNWVxSjMwR004VFdBbTJqTFd1cnFQcWk5MEhnMVJyMGg2Y2tQNFFLM3V4cnpIcHF2TjE4bV9BUTBoV3d2Y3JNbFZ3cnFCLXc4RWdXM1JrUm9aUDJpdjRQc3l5MEl0Rjk1bHR0a0I2TW9nQnpsZ19DTWFyd0czRVJlZmJFbjlLYw?oc=5"
-    },
-    {
-     "name": "Wisevoter",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZC1RdFJlY1hSeTFLOW4tNjFvcGJmSGY2SHltOWxyMjZjd3NYTGFTcktFSzFZY0xoeTBpTHgySjVfcjZBc09SSHBEZEE5a2lzYjJrRkJOT09VN09fSFBYY0RCQ3ZtNTd0MlU0bEhYS1NXY01YUXdRMEFDTXJBQkxEY3hHWkNpeUNHbHgwOGs4aHh3Vnk4TlE?oc=5"
-    }
-   ],
-   "missing": "Whether the inflow trend will sustain into the following week."
-  },
-  {
-   "t": "Hylo Protocol Exploited for $9.86 Million",
-   "type": "hack",
-   "status": "completed",
-   "event_date": null,
-   "coins": [
-    "SOL"
-   ],
-   "rel": "direct",
-   "b": "An attacker manipulated hyloSOL pricing and hit the earn pool, netting $5.2 to $9.86 million from the Solana protocol. Reflect Money subsequently halted its eHYUSD market following the exploit.",
-   "per": {
-    "SOL": "Protocol exploit on Solana impacted hyloSOL pricing and earn pool."
-   },
-   "direction": "negative",
-   "quality": 74,
-   "label": "NEGATIVE CATALYST",
-   "parts": {
-    "credibility": 21,
-    "relevance": 12,
-    "impact": 20,
-    "novelty": 15,
-    "timing": 6
-   },
-   "impact": 7,
-   "s": "fading",
-   "c": "medium",
-   "sources": [
-    {
-     "name": "cointelegraph.com",
-     "url": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-     "name": "theblock.co",
-     "url": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033"
-    },
-    {
-     "name": "CryptoTicker.io",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVU81YmRWM2hZN2pPeDFLV1lOY1JaWTRhWXBISE5RTWdJdVB5R1JsQ3NUVEFHTVhmVU1taTBSMnRaRkNhS1NnTWNfYnBfNld6R1ZpRFBHMW9HNUFrazBGZGp5djVBVXdxU3g1bHFoTnVXelRSZTZudUVkMzJVV0Ntd3F3?oc=5"
-    },
-    {
-     "name": "Coinfomania",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTndldC1GTmQtemhDNDVQTTFmcnNJWGRQeWU2cklIRElkbENpOGtteWZ1OGliOGVQaHhwVzdVUmJDaVZwQ3B2RkI5M2ZBTTM0ZFFnRlFiYkEyT1hOS1lkd2kwMmRnYzRnYjNCVVRhclhQR3hsWDhqSkt4c1RUZlZRRFF1U05ZbHQ1Mmc?oc=5"
-    }
-   ],
-   "missing": "The exact recovery status of the funds and identity of the hacker."
-  },
   {
    "t": "ZachXBT Accuses Bitway CEO of Controlling 99% of BTW Supply",
    "type": "other",
-   "status": "unverified",
+   "status": "officially_announced",
    "event_date": null,
    "coins": [
     "BTW"
    ],
    "rel": "direct",
-   "b": "On-chain investigator ZachXBT accused Bitway CEO Shane Qiu of controlling 99% of the BTW token supply following a rally to a $45B fully diluted valuation.",
+   "b": "Investigative crypto researcher ZachXBT accused Bitway CEO Shane Qiu of controlling 99% of the token supply for BTW after its rally to a $45 billion fully diluted valuation.",
    "per": {
-    "BTW": "Accusations of insider token supply concentration threaten market confidence."
+    "BTW": "Accusations of extreme supply concentration by an insider could heavily impact investor confidence and token stability."
    },
    "direction": "negative",
-   "quality": 73,
+   "quality": 85,
    "label": "NEGATIVE CATALYST",
    "parts": {
     "credibility": 10,
     "relevance": 25,
     "impact": 20,
     "novelty": 15,
-    "timing": 3
+    "timing": 15
    },
-   "impact": 7,
+   "impact": 8,
    "s": "building",
-   "c": "medium",
+   "c": "high",
    "sources": [
     {
      "name": "The Crypto Times",
      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaDRQTzIyaVQzUUhVdkYySG90TnNZenlUVjVnNjRFMDhaZlN3MUxXeG5tSVM1TWluN0NVMmc0OGZlQjFVM3JaNnNPNWJHNWRZaDAwazV1YUhpRExzZW9EQThGOEZWa0Roc25vdWd3enhzVmNBWmgxZWtwNHZIMGFrMjhkTTcxbW5sSTJ3WFJiSUdPeDNaWlREV19HRlBreEZNbHdfbVRaY1BkQ2U5OVlmOG5NU1V6WklFa1R0R1h4Mm1vYzNyWkN6TEN3?oc=5"
     },
     {
-     "name": "Coinfomania",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNR2RYQlVWYkJNbnZqMm9kekxYcVBVWng2UDBtQkpmOXpwa3VsT09RSFRTYzV2VFN1NHo4VGllT09kYkFfMFJCcVhoU3VaTEJRLXlkR1VnTlpFcHF1WFRWY0JaZ1pFLUI2NlVVWHM3NXA2RWREV3ZEbGVrZnRPNEZta0s4ekE3Y0U?oc=5"
+     "name": "The Market Periodical",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRUhZRzV5aWR1aWtPSFN4blpKblZaZDB5MTZJbEE0dWZyMWNyRlJPV29wSFpQdTVrUlhPdWdxbDI4YjQwRkJLUzN5VmUwaEVlM2RCc0x5VEJEbnc5YktVb0RQbm9NQ1ZTSUN1WDdETWE3R1dCdGxXb3E1YkVaZ1Y0bU53WFZRa2tQYmpXUS1jRDQ4YzhwMm9ybDdGZlVyRjk0QmRYNXU5c1RucHlMZzBDVTBzejNVdw?oc=5"
     }
    ],
-   "missing": "Response from Bitway CEO Shane Qiu regarding the allegations."
+   "missing": "Bitway's official response or actions regarding the supply concentration allegations."
   },
   {
-   "t": "Goldman Sachs Drops Bitcoin Income ETF Filing",
-   "type": "etf",
-   "status": "completed",
+   "t": "Hylo Protocol Offers 10% Bounty After $9.86M Solana Exploit",
+   "type": "hack",
+   "status": "ongoing",
    "event_date": null,
    "coins": [
-    "BTC"
+    "SOL"
    ],
    "rel": "direct",
-   "b": "Goldman Sachs has shelved and dropped its plans for a Bitcoin Income ETF filing, impacting related payout and asset metrics for funds like NEOS.",
+   "b": "Hylo offered a 10% bounty and demanded the return of 90% of stolen funds within 48 hours following a $9.86 million exploit involving price manipulation on its earn pool.",
    "per": {
-    "BTC": "Cancellation of the Goldman Sachs Bitcoin Income ETF filing removes a potential product launch."
+    "SOL": "Protocol exploit and pricing manipulation on the Solana network can negatively affect sentiment around DeFi security."
    },
    "direction": "negative",
-   "quality": 61,
+   "quality": 76,
    "label": "NEGATIVE CATALYST",
    "parts": {
-    "credibility": 10,
-    "relevance": 25,
-    "impact": 5,
+    "credibility": 17,
+    "relevance": 12,
+    "impact": 20,
     "novelty": 15,
-    "timing": 6
+    "timing": 12
    },
-   "impact": 6,
-   "s": "fading",
+   "impact": 8,
+   "s": "building",
+   "c": "high",
+   "sources": [
+    {
+     "name": "cointelegraph.com",
+     "url": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    }
+   ],
+   "missing": "Whether the hacker returns the funds or if further exploits are discovered."
+  },
+  {
+   "t": "U.S. Retirement Market Opens to Crypto Under New Rule",
+   "type": "regulation",
+   "status": "confirmed_upcoming",
+   "event_date": "2027-02-01",
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "rel": "indirect",
+   "b": "A new Department of Labor rule taking effect in February 2027 lowers guardrails and could open the U.S. $10.8 trillion retirement market to cryptocurrency investments.",
+   "per": {
+    "BTC": "Potential long-term institutional inflows from retirement accounts.",
+    "ETH": "Potential long-term institutional inflows from retirement accounts."
+   },
+   "direction": "positive",
+   "quality": 72,
+   "label": "MODERATE CATALYST",
+   "parts": {
+    "credibility": 10,
+    "relevance": 12,
+    "impact": 20,
+    "novelty": 15,
+    "timing": 15
+   },
+   "impact": 7,
+   "s": "building",
    "c": "medium",
    "sources": [
     {
-     "name": "Briefs Finance",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUC0zM3NMZUc4aW9nZnZUVkdha0xLMXBjV2F0OFZVZElkb3FCYXAtclFSeW5kSDROYkNoVzJCRnFNZ2gwOVlOMWE0R3plb2V3N2pJVWhuQ2U2bFVpNEFvcVVRY3haS0VaRTUyZDFpTXpHTFhlTWJXX1JwNDdxVDhMdU9vd0l2Z1dPZmp2YXZzbFdNUQ?oc=5"
+     "name": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQblVXcUdYN3k4RmVyck1WWlk5dl9VZVdSQ3EzN0xLOUNsR0liY1hLM003X1l5VEVnTmVxYS1sMlF0M0p6TG40UHlxSDgyZXNZd0c0dUlYQ19Ld3A0MWNWMGptUzFaaldESHVLVFV1ck1wX0FTS1JvcDRYeGZXYV9iTXdSd2lleTEzZEdwRlcyeFFWb3QzeVpGZmlHekFHZ01hbWtKMUppc1JrNlprWmNDNFRZaEpjcXdXZEU5WHJZby1RMWJ3OGVISkg3cHJ1RUx6RHZ1SFFrcU9MbzE3aXotWFk3aDZqT1VxUXdOcmVPT2Q?oc=5"
     },
     {
-     "name": "Briefs Finance",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQT2hxOU1hS0ZTcHpXNmhfV1RXd3liOS1zckdZbzlhYXJDYzVXZFVfWUFjTTA1ejFBbmlyOG5mVDNlLVhKZHFhaTFJZGpXNG90Y0dkU3N0SnhhcmtpWUc4aFl2aDhEeWM3R1VVVkVEcDk1aXlmMTg1TFh2bTR0UE9Dc2FXUDM5X0FHMUFZSGM1dks?oc=5"
-    },
-    {
-     "name": "Analytics Insight",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUGFmOUJrVHRMMzl2UmhKV2tZbDNFbGJrdnZyNHdVeXljUlpBajJaLVhnZTlfZWdNZENkTnIxN1lWcmMyV05UWkJXRnI2b2htbFVKaWVoWnN0amN1aEVrOTg1OE5PVGlRTUVEOHQxZEtma2V2U2pDZkpNVnNWcTZlTjZfUFdrN25YbjVHR1N0WldhcmUwN200WlNvX2lYNExOR0o2ddIBsgFBVV95cUxOZF80R0VDZHUwcmFZaGxhUzBXRzBIamdXcDdsbzZKVUJUdWtGbWlYQWYwS3NTTFlUYlVLZVprUlNlbzl4eXhpZ2NyVnh2UnRvRFlKYlhyVlR6d0NTT1dMUU82THgxZnNmNGtLX2RrYWNxTy1mS0tZOEJFRUxBcXh0VTN3Q05GTmNXd2VfZWZzRVlSWHQtUVFZbWFTV2hDa2Q1QU5vM0RGLWhVQ2FIOHQ3aFpn?oc=5"
+     "name": "TOKENPOST",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDWnYtLV9Od1hYZVZJb3V0Tmh0MDhJSGxGbmxHM21ZbTZfWVJPZ3E2MnRjT2xDZkJfaDUtb0VqR0N1ckNDcXc5WXV5N25TZ3hpektPcFFRdWhIa2s?oc=5"
     }
    ],
-   "missing": "Specific reasons why Goldman Sachs dropped the filing."
+   "missing": "Exact guidelines or limitations asset managers will face when allocating retirement funds to specific digital assets."
   }
  ]
 }
