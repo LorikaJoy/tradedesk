@@ -1,100 +1,117 @@
 {
- "updated": "2026-12-14T05:48:21.346752+00:00",
+ "updated": "2026-12-15T00:11:41.231829+00:00",
  "cards": [
   {
-   "t": "ZachXBT Accuses Bitway CEO of Controlling 99% of BTW Supply",
-   "type": "other",
-   "status": "officially_announced",
+   "t": "Strategy Buys 500 Bitcoin and Raises Preferred Stock Buyback Cap to $5 Billion",
+   "type": "buyback",
+   "status": "confirmed_upcoming",
    "event_date": null,
    "coins": [
-    "BTW"
+    "BTC"
    ],
    "rel": "direct",
-   "b": "Investigative crypto researcher ZachXBT accused Bitway CEO Shane Qiu of controlling 99% of the token supply for BTW after its rally to a $45 billion fully diluted valuation.",
+   "b": "Strategy acquired another 500 Bitcoin for $24 million, bringing its total holdings to 853,500 BTC, while its board raised the preferred stock buyback authorization cap to $5 billion.",
    "per": {
-    "BTW": "Accusations of extreme supply concentration by an insider could heavily impact investor confidence and token stability."
+    "BTC": "Benefiting from additional treasury accumulation by Strategy."
    },
-   "direction": "negative",
-   "quality": 85,
-   "label": "NEGATIVE CATALYST",
+   "direction": "positive",
+   "quality": 96,
+   "label": "STRONG CATALYST",
    "parts": {
-    "credibility": 10,
+    "credibility": 21,
     "relevance": 25,
     "impact": 20,
     "novelty": 15,
     "timing": 15
    },
-   "impact": 8,
+   "impact": 10,
    "s": "building",
    "c": "high",
    "sources": [
     {
-     "name": "The Crypto Times",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaDRQTzIyaVQzUUhVdkYySG90TnNZenlUVjVnNjRFMDhaZlN3MUxXeG5tSVM1TWluN0NVMmc0OGZlQjFVM3JaNnNPNWJHNWRZaDAwazV1YUhpRExzZW9EQThGOEZWa0Roc25vdWd3enhzVmNBWmgxZWtwNHZIMGFrMjhkTTcxbW5sSTJ3WFJiSUdPeDNaWlREV19HRlBreEZNbHdfbVRaY1BkQ2U5OVlmOG5NU1V6WklFa1R0R1h4Mm1vYzNyWkN6TEN3?oc=5"
+     "name": "The Block",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWGJfemVjMWNWS2dMSmxjQmdLemlvb1Q3S01QTUljaHdoU2w5dEdwbk1CSmg3bnlzYTlGaWFqLXFlcHBwZ3Frd1V6OVZRdjJVX0M1c0xPTHpoS3ZaN24zMFZqd3R6YmFHLXNZaFg0S0VJdUtpb19LVl91enBBbXppX1EyR3dMeDEwVGdSczMtVVZ0bWczaGpBZ1pLMkh5WEx1eHZGT0pvM3NkZG84Z3dQOG45Q3NJVG1salBhOW1CY3NJRVl5ajdBRENHOFQ?oc=5"
     },
     {
-     "name": "The Market Periodical",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRUhZRzV5aWR1aWtPSFN4blpKblZaZDB5MTZJbEE0dWZyMWNyRlJPV29wSFpQdTVrUlhPdWdxbDI4YjQwRkJLUzN5VmUwaEVlM2RCc0x5VEJEbnc5YktVb0RQbm9NQ1ZTSUN1WDdETWE3R1dCdGxXb3E1YkVaZ1Y0bU53WFZRa2tQYmpXUS1jRDQ4YzhwMm9ybDdGZlVyRjk0QmRYNXU5c1RucHlMZzBDVTBzejNVdw?oc=5"
+     "name": "NewsCord",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQclgtUGRTQ0E2NjZQOVM1MVhuRnRiUG5QSWh2RkxSUXZiaV9VQlFOb0xiZW4yUDZrSTZQQWVuZlRDNnRPZGVwSnNTak1FOHFUV3NLZ0Jrc0lTUVlyb1N2WDNTVmROQmtJU3pPbG8zRF9YMHB5a1d6U1B4QVE2QUpueGROM3I5a05pVS02bFREMDRqRXJobmVEM2hBbWt6azg2QU5ob3l3aE11aE80aXFveFBwZlM5MHM5ZTBCYW5rR1ExWjNmbzZzMThVVWx2el9XbE1lb2QzaGhPdW1ad3YzQw?oc=5"
+    },
+    {
+     "name": "cointelegraph.com",
+     "url": "https://cointelegraph.com/news/strategy-500-bitcoin-buy-buyback-program-5-billion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+     "name": "decrypt.co",
+     "url": "https://decrypt.co/385049/strategy-buys-23-8m-in-bitcoin-adds-another-500-btc-to-holdings"
     }
    ],
-   "missing": "Bitway's official response or actions regarding the supply concentration allegations."
+   "missing": "Specific timeline for the execution of the $5 billion buyback cap."
   },
   {
-   "t": "Hylo Protocol Offers 10% Bounty After $9.86M Solana Exploit",
-   "type": "hack",
-   "status": "ongoing",
-   "event_date": null,
+   "t": "Coinbase Announces January 11 Delisting for Mog Coin",
+   "type": "delisting",
+   "status": "confirmed_upcoming",
+   "event_date": "2026-01-11",
    "coins": [
-    "SOL"
+    "MOG"
    ],
    "rel": "direct",
-   "b": "Hylo offered a 10% bounty and demanded the return of 90% of stolen funds within 48 hours following a $9.86 million exploit involving price manipulation on its earn pool.",
+   "b": "Coinbase has announced the trading suspension and delisting of Mog Coin (MOG) effective January 11 following a listing standards review.",
    "per": {
-    "SOL": "Protocol exploit and pricing manipulation on the Solana network can negatively affect sentiment around DeFi security."
+    "MOG": "Facing a trading suspension and delisting on Coinbase on January 11."
    },
    "direction": "negative",
-   "quality": 76,
+   "quality": 87,
    "label": "NEGATIVE CATALYST",
    "parts": {
-    "credibility": 17,
-    "relevance": 12,
+    "credibility": 12,
+    "relevance": 25,
     "impact": 20,
     "novelty": 15,
-    "timing": 12
+    "timing": 15
    },
-   "impact": 8,
+   "impact": 9,
    "s": "building",
    "c": "high",
    "sources": [
     {
-     "name": "cointelegraph.com",
-     "url": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+     "name": "Crypto News",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ucE11ZFRzbUFGODhaZWNmYUNLU0JyYnAzZ29hcTUwQjVwaGYzWmtwM3VJNWJCeUdMajQ1aHE1YmFNTVBBUFJtYURDVlo4S0tLS1FGeWhBZ1lRMDNRZENJcjlscDFSVWo2ZTVLNTdPbUh2Sm1qM2c?oc=5"
+    },
+    {
+     "name": "www.tokenpost.com",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9UckswTjFXZXZxdllVWEJub0lJd3J0Z1J0VmJyOEstTUlpa2t5Q3pEZXZ3V0R2UFlYMFJheDQxNnVhT3VKWFBnMFBhT1lGUE9aMG1NNFdZdnBJUQ?oc=5"
+    },
+    {
+     "name": "Analytics Insight",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSGZSN1lLa24xMlZOd3dxZHNUNTB0dURNTEtyVXZiamxfZkpGZDdHV0ZUS2U2Z0pwUURiczRoMGNLdmdWaGliNTZnVUh4amw1LTJiMS00VjVUZ19YOHZ6YkpxcjdFQVNHeWpBamJHNXR2V204b21US3NZNHROVWdMZmpYVS1wVHlaQ2lvcFIzRm1INkx0NVlpeXd6QVR2QTB5LVFr0gGwAUFVX3lxTE13c3BfMWlYR1NGSi15bjhZMXhuVWJXaHluSjNtd0RJbzd2UWlOakZ1Rk9IMENpdFJEZGVENnZ1REZvVWQtanNybDJubG5uSDZjeXRyR2M0Z0h3M19MQWs4eDlWMDVUUDlURk56TENuY3o1TkpYbU1Qa0g5aDdPNjVNeXhBcDlYblVyNUNXN0hhekkwR3F6UWduVG9mUnBTRDJlMU51WFpNMEVoeDRWRWI2?oc=5"
     }
    ],
-   "missing": "Whether the hacker returns the funds or if further exploits are discovered."
+   "missing": "Exact time of day for the suspension."
   },
   {
-   "t": "U.S. Retirement Market Opens to Crypto Under New Rule",
-   "type": "regulation",
+   "t": "Bitwise Prepares 10 Crypto ETPs for Italian Retail Market on Borsa Italiana",
+   "type": "etf",
    "status": "confirmed_upcoming",
-   "event_date": "2027-02-01",
+   "event_date": null,
    "coins": [
     "BTC",
+    "XRP",
     "ETH"
    ],
-   "rel": "indirect",
-   "b": "A new Department of Labor rule taking effect in February 2027 lowers guardrails and could open the U.S. $10.8 trillion retirement market to cryptocurrency investments.",
+   "rel": "direct",
+   "b": "Bitwise is lining up 10 crypto ETPs, including products for Bitcoin and XRP, for launch on Borsa Italiana targeting Italian retail investors.",
    "per": {
-    "BTC": "Potential long-term institutional inflows from retirement accounts.",
-    "ETH": "Potential long-term institutional inflows from retirement accounts."
+    "BTC": "Expanded retail access via Bitwise ETPs on Borsa Italiana.",
+    "XRP": "Included in Bitwise's upcoming retail crypto ETP lineup for Italy."
    },
    "direction": "positive",
-   "quality": 72,
+   "quality": 66,
    "label": "MODERATE CATALYST",
    "parts": {
-    "credibility": 10,
+    "credibility": 12,
     "relevance": 12,
-    "impact": 20,
+    "impact": 12,
     "novelty": 15,
     "timing": 15
    },
@@ -103,15 +120,23 @@
    "c": "medium",
    "sources": [
     {
-     "name": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQblVXcUdYN3k4RmVyck1WWlk5dl9VZVdSQ3EzN0xLOUNsR0liY1hLM003X1l5VEVnTmVxYS1sMlF0M0p6TG40UHlxSDgyZXNZd0c0dUlYQ19Ld3A0MWNWMGptUzFaaldESHVLVFV1ck1wX0FTS1JvcDRYeGZXYV9iTXdSd2lleTEzZEdwRlcyeFFWb3QzeVpGZmlHekFHZ01hbWtKMUppc1JrNlprWmNDNFRZaEpjcXdXZEU5WHJZby1RMWJ3OGVISkg3cHJ1RUx6RHZ1SFFrcU9MbzE3aXotWFk3aDZqT1VxUXdOcmVPT2Q?oc=5"
+     "name": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQampnSFcwd3hIaXhwcm9sOGdsYW1ESG9hNHduVEJ2NnI3QW1EUWZKeG16OG9CWlJzc1hzNWpPTWlhMnBYeWJBNUJGVXBWRWVPUFNxQm0tTTJXa2k1TVI2bzQ3NFozeWNmc0UwRDJRR01YVDN5ZjgwcWs2aFhjMDZPZWVuMDAzYm9rdENVOEo5Z05Vb1lzVXc?oc=5"
     },
     {
-     "name": "TOKENPOST",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDWnYtLV9Od1hYZVZJb3V0Tmh0MDhJSGxGbmxHM21ZbTZfWVJPZ3E2MnRjT2xDZkJfaDUtb0VqR0N1ckNDcXc5WXV5N25TZ3hpektPcFFRdWhIa2s?oc=5"
+     "name": "FF News",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTXZiSmp6a1g3SUpmV0x5SmJsUWJrM3laYXNLcVdhVmxPWnIyMW04RXJ6Wkp6T0ttLUNJTnhraHoxVE9NUUNhRXBGQVZjQnl3OTc3RWg0VmQzUFM1VnNqRzEybi1jUHoyN2NHd09mb05DTGZhMVhYaTBRbU0zZGpQNnUtSWtyOUtwWkdTcG5lQzdmUmJPUGwwWXdFQlB1S3dzMkttVw?oc=5"
+    },
+    {
+     "name": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWWlwcXVxVXFVN0NnbGFtZWQyX0hYbmZ2ekt2NEswWGVXUVVzbGloVk9uOHhxVXozSXM1dzdmWEp6UFJtdDIzSmk1d3IzVzQ4VjlYb2JJUDBjdUJkVEhRWnhVbzd4X01ydjlSdEhBQjVYTGdDT2JNdThrYzgtQklfQVRkLVlMcDg2aFBzTXhwYnE1MHp4bmFiM0poMzlIZ0FPTS1HZXNrbXNYaG5VMi1nazJzYW9ZTlZCTElCNUp3?oc=5"
+    },
+    {
+     "name": "BigGo Finance",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5TbE1GaFFZZEZYemF4NGxtRHpSSmppZzd0TzlvbHZyRzJFYTJKUUtseXI1MGxnRkg3VEdmRW9LeXE0eHlHTTh0RmhJTFBEdmI3Z0hpeUg3SDBGUk15UUdmMlFiaE1sYTlfNDhCX0U2bV9KTEhzV3c?oc=5"
     }
    ],
-   "missing": "Exact guidelines or limitations asset managers will face when allocating retirement funds to specific digital assets."
+   "missing": "Exact launch date in January."
   }
  ]
 }
