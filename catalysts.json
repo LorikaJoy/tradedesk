@@ -1,72 +1,26 @@
 {
- "updated": "2026-12-17T06:58:14.512060+00:00",
+ "updated": "2026-12-17T14:00:39.712666+00:00",
  "cards": [
   {
-   "t": "Coinbase Launches 11 Tokenized BlackRock iShares ETFs on Base",
-   "type": "listing",
-   "status": "confirmed_upcoming",
-   "event_date": null,
-   "coins": [
-    "BASE"
-   ],
-   "rel": "direct",
-   "b": "Coinbase has launched 11 tokens tracking BlackRock's IBIT and other iShares ETFs to allow 24/7 trading on Base.",
-   "per": {
-    "BASE": "Tokenized stock and ETF products go live on the Base network for round-the-clock trading."
-   },
-   "direction": "positive",
-   "quality": 100,
-   "label": "STRONG CATALYST",
-   "parts": {
-    "credibility": 25,
-    "relevance": 25,
-    "impact": 20,
-    "novelty": 15,
-    "timing": 15
-   },
-   "impact": 10,
-   "s": "building",
-   "c": "high",
-   "sources": [
-    {
-     "name": "Coinbase",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNU1pCcE52dHJBQld3SWxjeG1WSmFOb2lwVmw5b0EtdEVsU1d3c0lBbDE4VHF6TU1aMVRZZVFyanlGZXRtZnBqMXh2Nm9TLWtmbENrSFJDajZkMUw2VXpNdDU0UC1QaEVHNmpUeUM5WHRvbDhHSzBWbU9LcWVjZ0FqcnI2T1RlZ0czcnlZRTJaUFhUejNpY05R?oc=5"
-    },
-    {
-     "name": "Bitcoin Magazine",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE54Qm5ZV25PcG1WN29Nd0Q1SlBudTlmdGJFVUY3QzczRDBkRkx5bHpDM3pKYVB1Sy1kc0RVak9yU3NfMHV5ZEI1ZmdfS2dacFBJSTNKRC1TeVAwTUg5WEJBTjU2bnhwZmhmRnZhX0pHQ1pxUURqbUdNdQ?oc=5"
-    },
-    {
-     "name": "BigGo Finance",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1kSDB4djJheEFOZzFId0w3RUdPdDhvU2FMMkdKUkplbVo2U24zWVV3Z25EY1I4aFBmU29rMVozTHdCRVNHcVd3WkxlVlBqVmJ2TFdxVHRJb0xuS0VfMEQtVTlYYm1sVnhtQ01mS1pzWk1ETFo1Mmc?oc=5"
-    },
-    {
-     "name": "The Block",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSWpEUXp3a0RrM1VNTGNGeHJoQWpFRGp2MXNlam9ZODJ3Zl90VXpPVnBVbHFmX2Mydl9adE9TOFF1X1puYnRiSkU3TlhzZGszUFNTQXByUm1XQ1BaaEE1cS1CbUZOWXFvZWM4V1hpLWhSUGw5VEsxSkFja2JMYldKZUNheGlPSUdhc0hkYVJoNF9ZbzRzMEcxSmg2SjhnUXl3RFhJ?oc=5"
-    }
-   ],
-   "missing": "Exact launch timestamps and regulatory sign-offs in specific secondary jurisdictions."
-  },
-  {
-   "t": "Zcash Foundation Releases Zebra 8.0.0 for NU8 Quantum-Resistant Upgrade",
+   "t": "Zcash network upgrade (NU8) for quantum resistance",
    "type": "mainnet",
    "status": "confirmed_upcoming",
-   "event_date": null,
+   "event_date": "2026-12-10",
    "coins": [
     "ZEC"
    ],
    "rel": "direct",
-   "b": "The Zcash Foundation released Zebra 8.0.0, preparing for the network upgrade that introduces quantum-resistant signatures and halts new Sapling deposits.",
+   "b": "Zcash is activating quantum-resistant payments in its latest NU8 upgrade. Node operators are urged to update to Zebra 8.0.0 before the deployment.",
    "per": {
-    "ZEC": "Node operators are urged to install Zebra 8.0.0 before the upcoming network upgrade."
+    "ZEC": "Network undergoing significant security upgrade."
    },
    "direction": "positive",
-   "quality": 94,
+   "quality": 86,
    "label": "STRONG CATALYST",
    "parts": {
     "credibility": 19,
     "relevance": 25,
-    "impact": 20,
+    "impact": 12,
     "novelty": 15,
     "timing": 15
    },
@@ -76,33 +30,71 @@
    "sources": [
     {
      "name": "cointelegraph.com",
+     "url": "https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+     "name": "cointelegraph.com",
      "url": "https://cointelegraph.com/news/zcash-zebra-hurdle-quantum-resistant-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-     "name": "decrypt.co",
-     "url": "https://decrypt.co/385211/zcash-quantum-resistant-upgrade-mainnet"
+     "name": "theblock.co",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-17-zcash-launches-quantum-resistant-transparent-addresses-ahead-of-planned-upgrade-for-shielded-transactions-455903"
     }
    ],
-   "missing": "Exact block height or time for activation."
+   "missing": "Exact hour of activation."
   },
   {
-   "t": "Binance to Delist PNUT from Spot Trading",
-   "type": "delisting",
-   "status": "officially_announced",
+   "t": "Initia suffers $3.5M exploit",
+   "type": "hack",
+   "status": "completed",
    "event_date": null,
    "coins": [
-    "PNUT"
+    "INIT"
    ],
    "rel": "direct",
-   "b": "Binance announced plans to remove PNUT from spot trading, sending the meme coin down over 30% following the delisting notice.",
+   "b": "The Initia protocol experienced a $3.5 million exploit, marking the third security incident in less than two months.",
    "per": {
-    "PNUT": "Spot trading support is being pulled by Binance, heavily impacting market liquidity and price."
+    "INIT": "Negative impact from ongoing security vulnerabilities."
    },
    "direction": "negative",
-   "quality": 85,
+   "quality": 83,
    "label": "NEGATIVE CATALYST",
    "parts": {
-    "credibility": 10,
+    "credibility": 17,
+    "relevance": 25,
+    "impact": 20,
+    "novelty": 15,
+    "timing": 6
+   },
+   "impact": 8,
+   "s": "fading",
+   "c": "high",
+   "sources": [
+    {
+     "name": "theblock.co",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-16-initia-hit-with-3-5-million-exploit-third-attack-in-less-two-months-455821"
+    }
+   ],
+   "missing": "Recovery plan details."
+  },
+  {
+   "t": "Upbit to delist REI on Jan 18, 2027",
+   "type": "delisting",
+   "status": "confirmed_upcoming",
+   "event_date": "2027-01-18",
+   "coins": [
+    "REI"
+   ],
+   "rel": "direct",
+   "b": "Upbit and Bithumb have announced that they will end trading support for REI on January 18, 2027.",
+   "per": {
+    "REI": "Facing major liquidity hit due to impending delisting."
+   },
+   "direction": "negative",
+   "quality": 83,
+   "label": "NEGATIVE CATALYST",
+   "parts": {
+    "credibility": 8,
     "relevance": 25,
     "impact": 20,
     "novelty": 15,
@@ -113,101 +105,99 @@
    "c": "high",
    "sources": [
     {
-     "name": "BigGo Finance",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5zUHY5NVpmWElzMG1mbWdId0JZSHh4LWJ3SzZRWENTTnQ1MkxORDBqTHFvN3lnSjF4aE55VXBEck9HcGlXc3M1WmtjVjZyMXA2a0tpSnQ5Umd0a1V2UXpfRVpHRG1wU2kzUFU5WklxXzVlQW1EOHc?oc=5"
-    },
-    {
      "name": "www.tokenpost.com",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5QY2pTNFYycjFlRzhBelB3UFFHdGUxNnZtamRWQ2dpbFFqTlpfaWV6Tzhsd0w4elk2YmYybkZXSFBrcDhRaVZsdjhkNjNSRkpKS01FWVpseEZEUQ?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1UZm5oeDNrT29TTjBGa0p5ZG1Qdzl2TFFFMjNpWFQ2R0lUVHRvWWJ3MUwzS1FCZGNFY2R3a0pUVWZvWDhsbDlWdEEtMlYtT29UZVVyMDJfQW0?oc=5"
     }
    ],
-   "missing": "The exact date and time the spot trading pair will be completely removed."
+   "missing": "Reasons for the delisting."
   },
   {
-   "t": "Aave Adds Seven Coinbase Stock Tokens as Collateral on Base",
-   "type": "other",
-   "status": "confirmed_upcoming",
+   "t": "Upbit lists Notcoin (NOT)",
+   "type": "listing",
+   "status": "completed",
    "event_date": null,
    "coins": [
-    "BASE"
+    "NOT"
    ],
    "rel": "direct",
-   "b": "Aave added seven Coinbase stock tokens as USDC collateral on the Base network.",
+   "b": "Upbit officially announced trading pairs for Notcoin, leading to a significant surge in trading price.",
    "per": {
-    "BASE": "Tokenized stock integration expands utility on Aave markets on Base."
+    "NOT": "Price surged over 100% following the announcement."
    },
    "direction": "positive",
-   "quality": 77,
-   "label": "STRONG CATALYST",
+   "quality": 78,
+   "label": "COMPLETED CATALYST",
    "parts": {
-    "credibility": 10,
+    "credibility": 12,
     "relevance": 25,
-    "impact": 12,
+    "impact": 20,
     "novelty": 15,
-    "timing": 15
+    "timing": 6
    },
    "impact": 8,
-   "s": "building",
+   "s": "fading",
    "c": "high",
    "sources": [
     {
-     "name": "The Defiant",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZXVXX0xvTkJaQW1XOElBcGNpcnZGVHNYZGVabzgwUG1iMDQ1LTBsbVNRUVVycVBidnJHczA0bW1ZSmFfZjlFQmM1b2FGdkdNSHUzbnpnbHowZF9ueV9hMjlsVFNzTENmVzNOM2Z4SEZ6RXd2czRhUTBZRjY2ZnlYOTVoWjZUcWdfN2l0RzZkaldYVVNDSnc?oc=5"
+     "name": "BeInCrypto",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE93bDh6QWZWWFVCWHNhdmItWFlBc1U0UlAyaVNSa0poQ2J4NUpaVHd4eFM3YVl0Rk5OTEVMU0pXRThWdGx4TEVkRnZfUW9QMVZpRGlmdVpvWFphSzhlQW9iQmJ2aXk1ZkNPelVQY2F3WWYwa21Eak5tVV80UHg?oc=5"
     },
     {
-     "name": "Cryptopolitan",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZUJUbkhqX1RveldFYmdQZ2dQY2pWTEJ2ZmRPN2wtVGxoXzRTZWlVazljNUQ2emI4aERpbkF4RFhsM1VEOFRvVVVUdkI1b1IxZjJ4VEN4eFZlVHY4VHFhbEdBY2pEQjdGT2pYREU2MDVYc2t6OG1vSTI1ZTRuZDNTWHNUMmRCWmstTmNJdDBocGxld2RDRXBQa29wcXU?oc=5"
-    }
-   ],
-   "missing": "Borrowing limits and activation parameters."
-  },
-  {
-   "t": "Nasdaq Clears Listing Path for GraniteShares 3x Bitcoin and Ether ETPs",
-   "type": "listing",
-   "status": "confirmed_upcoming",
-   "event_date": null,
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "rel": "indirect",
-   "b": "The SEC waived waiting periods and cleared the Nasdaq listing path for GraniteShares 3x leveraged Bitcoin and Ether ETPs.",
-   "per": {
-    "BTC": "Leveraged ETP listing path cleared by regulators on Nasdaq.",
-    "ETH": "Leveraged ETP listing path cleared by regulators on Nasdaq."
-   },
-   "direction": "positive",
-   "quality": 66,
-   "label": "MODERATE CATALYST",
-   "parts": {
-    "credibility": 12,
-    "relevance": 12,
-    "impact": 12,
-    "novelty": 15,
-    "timing": 15
-   },
-   "impact": 7,
-   "s": "building",
-   "c": "medium",
-   "sources": [
-    {
-     "name": "Cryptonews.net",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE13V2JzNmFUZlNudVk4OUxaUXkzNHhfdmVNeTViVkhGQndlckZmaU5mczVGNGJBcGprMWRmb183N2FXekJTVlFjZUdlWHhLSkJxNHdnUU5CSmg?oc=5"
+     "name": "Coinpedia",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWWF6OW5MZTB6WFg5NnlIM1UteVpHM2VxTklFeW5sQWQzR0pnUHdIRm83dnU5Rzd2Nm1yeFZJQ2podEQxSDhlcFlPS0liNm9GdGgyM3l2cFVvNGJQN2lDZm5FR1lBdmRlNTkwcm0wbHhxbW5QQTVJLWxPakk3WTBWUUZYOVlyVkJmeW82YkVEaUpaREJYSFFzU1p4cnrSAZwBQVVfeXFMT1lhejluTGUwelhYOTZ5SDNVLXlaRzNlcU5JRXlubEFkM0dKZ1B3SEZvN3Z1OUc3djZtcnhWSUNqaHREMUg4ZXBZT0tJYjZvRnRoMjN5dnBVbzRiUDdpQ2ZuRUdZQXZkZTU5MHJtMGx4cW1uUEE1SS1sT2pJN1kwVlFGWDlZclZCZnlvNmJFRGlKWkRCWEhRc1NaeHJ6?oc=5"
     },
     {
-     "name": "BigGo Finance",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83TGUxOVNDMWdwdFZkSkdHVDVxUnViTE1vY1hrZU9sY2w1R0V0eGlDSGJmaV80bEFrWjV1bEgxbFFlUkF3MXY4VjJ0ZElTR01yVjlEUFY2ZmdUWER5ejdXVG5DUnpmUlpBM3d2VE45YjRhTjU2c3c?oc=5"
-    },
-    {
-     "name": "Crypto News",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE56NTdEUWtYT1ZCMkhxS3RWQUxmRXpLX0E0SHJBZFJkM2hQT2ZXZXNLYnFBTVZqcEE5bzZfRlVQdXR2ZDFfbVFSeVgxZWgyZmRjdHBzWkVvbTBqeVhnR1RlTzMtWXhxVU9lOWROZXVjOWtodnNq?oc=5"
+     "name": "Bitcoin Foundation",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMmhwanBGTDh6MzdOdzJvMlpodnM3dzZFUGdoR2xWLTJUTFdxa0k1YVR4ckxOSy11SmhUYXA3U0l5cThSNjE1Q1B5WnFZRG80dUFlY2hlYm5WLVZRaWpSY0lEaWpfc3hNOXJmRmFVMlJNZVZFVEN6NDU3bk04MWJoYy03eGgxYU5KTDc2bDNVVnY5UWl0MEl2bWpKQQ?oc=5"
     },
     {
      "name": "The Crypto Times",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPa096d0NKT2RKX0E5S2pJRjBZY2lmcUR2dUkweU4wSlR0blNvZHJUSkdYYmg2d0xLU3ZtLUx4WVp3UzJJWHRwMWQweVpqTVh5T1ZPTG9EaU1Lek9jU0xPNGJWWUJsU0dWS0FRMDN4MTR6WVcyMW5LdWFEeWU1SHFQLW9Qd1d6b1FsUVg3VndVXzFVNzRXUkVsWXRwQWgtb2JRX1Vib2ROZ1U?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWmRscWI0LUJ0UXNBazNIWC1YRjd0aTE1WkFmU3JYV1BKUFpUaFY1NjdZcmhhQ3RmZXVlbkxXM1FqTUJQRzh2V09hRGVHMENSbjMwQ29Sc3h6TXBFWGpuOTBYWHRMVWw3WmI5MzdLM3c4MDVlcjJRbkdjbkVndVoydEJBRkdGb1o5TXJ1Uk1LQUV5ZGxmRDNTZUVSb2ZoXzBVNEx6bHBOQQ?oc=5"
     }
    ],
-   "missing": "Exact live trading start date on Nasdaq."
+   "missing": "The exact date of the initial listing announcement."
+  },
+  {
+   "t": "ARK Invest buys Coinbase and Circle shares",
+   "type": "other",
+   "status": "completed",
+   "event_date": null,
+   "coins": [
+    "COIN"
+   ],
+   "rel": "direct",
+   "b": "Cathie Wood's ARK Invest purchased approximately $16.2 million worth of Coinbase and Circle shares as both hit 52-week lows.",
+   "per": {
+    "COIN": "Institutional accumulation reported at yearly lows."
+   },
+   "direction": "positive",
+   "quality": 71,
+   "label": "COMPLETED CATALYST",
+   "parts": {
+    "credibility": 21,
+    "relevance": 25,
+    "impact": 12,
+    "novelty": 7,
+    "timing": 6
+   },
+   "impact": 7,
+   "s": "fading",
+   "c": "medium",
+   "sources": [
+    {
+     "name": "CryptoRank",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdGpEVnRINXhnQl9SXy1idGJ1MkE3UEFNQTNIZGZObG5zelFYbnBpWmJiTE1kT1dpY2I2c1NWOW5ETGNkaklpT3RWWVA2bmlQLTc1MTBsVlhDZHZxQUdyejF6akVESEZzdk11bTlyYm1DTXdleXk2Mmo5elg5U3E1bVlmVWo0WWF0MHJLWS0tLVZ4UGpWdk1HX0xwSC1fbksyMmJHMUhfdWMwSDZHV2Z3?oc=5"
+    },
+    {
+     "name": "decrypt.co",
+     "url": "https://decrypt.co/385253/cathie-wood-buys-dip-again-ark-16m-coinbase-circle"
+    },
+    {
+     "name": "theblock.co",
+     "url": "https://www.theblock.co/news/business/2026-12-16-ark-buys-coinbase-circle-fresh-52-week-lows-455746"
+    }
+   ],
+   "missing": "Future buying plans."
   }
  ]
 }
