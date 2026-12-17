@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-17T14:00:39.712666+00:00",
+ "updated": "2026-12-17T18:59:26.408264+00:00",
  "cards": [
   {
-   "t": "Zcash network upgrade (NU8) for quantum resistance",
-   "type": "mainnet",
+   "t": "Eigen Labs Halts Token Inflation and Plans Token Burn",
+   "type": "burn",
    "status": "confirmed_upcoming",
-   "event_date": "2026-12-10",
+   "event_date": "2027-02-01",
    "coins": [
-    "ZEC"
+    "EIGEN"
    ],
    "rel": "direct",
-   "b": "Zcash is activating quantum-resistant payments in its latest NU8 upgrade. Node operators are urged to update to Zebra 8.0.0 before the deployment.",
+   "b": "Eigen Labs announced plans to end EIGEN token inflation and burn nearly 60 million tokens effective February 1.",
    "per": {
-    "ZEC": "Network undergoing significant security upgrade."
+    "EIGEN": "Set to undergo a supply reduction via token burns and cessation of inflation."
    },
    "direction": "positive",
-   "quality": 86,
+   "quality": 92,
    "label": "STRONG CATALYST",
    "parts": {
-    "credibility": 19,
+    "credibility": 17,
     "relevance": 25,
-    "impact": 12,
+    "impact": 20,
     "novelty": 15,
     "timing": 15
    },
@@ -29,56 +29,60 @@
    "c": "high",
    "sources": [
     {
-     "name": "cointelegraph.com",
-     "url": "https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-     "name": "cointelegraph.com",
-     "url": "https://cointelegraph.com/news/zcash-zebra-hurdle-quantum-resistant-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
      "name": "theblock.co",
-     "url": "https://www.theblock.co/news/ecosystems/2026-12-17-zcash-launches-quantum-resistant-transparent-addresses-ahead-of-planned-upgrade-for-shielded-transactions-455903"
+     "url": "https://www.theblock.co/news/markets/2026-12-17-eigen-labs-proposes-ending-token-inflation-scaling-back-crypto-operations-focus-on-ai-455974"
     }
    ],
-   "missing": "Exact hour of activation."
+   "missing": "Exact execution hour on February 1"
   },
   {
-   "t": "Initia suffers $3.5M exploit",
-   "type": "hack",
-   "status": "completed",
+   "t": "Notcoin Surges on Upbit Listing",
+   "type": "listing",
+   "status": "confirmed_upcoming",
    "event_date": null,
    "coins": [
-    "INIT"
+    "NOT"
    ],
    "rel": "direct",
-   "b": "The Initia protocol experienced a $3.5 million exploit, marking the third security incident in less than two months.",
+   "b": "Notcoin surged significantly following Upbit's announcement of NOT trading pairs and listings.",
    "per": {
-    "INIT": "Negative impact from ongoing security vulnerabilities."
+    "NOT": "Experienced a major price surge of up to 140% following the Upbit listing news."
    },
-   "direction": "negative",
-   "quality": 83,
-   "label": "NEGATIVE CATALYST",
+   "direction": "positive",
+   "quality": 87,
+   "label": "STRONG CATALYST",
    "parts": {
-    "credibility": 17,
+    "credibility": 12,
     "relevance": 25,
     "impact": 20,
     "novelty": 15,
-    "timing": 6
+    "timing": 15
    },
-   "impact": 8,
-   "s": "fading",
+   "impact": 9,
+   "s": "building",
    "c": "high",
    "sources": [
     {
-     "name": "theblock.co",
-     "url": "https://www.theblock.co/news/ecosystems/2026-12-16-initia-hit-with-3-5-million-exploit-third-attack-in-less-two-months-455821"
+     "name": "BeInCrypto",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE93bDh6QWZWWFVCWHNhdmItWFlBc1U0UlAyaVNSa0poQ2J4NUpaVHd4eFM3YVl0Rk5OTEVMU0pXRThWdGx4TEVkRnZfUW9QMVZpRGlmdVpvWFphSzhlQW9iQmJ2aXk1ZkNPelVQY2F3WWYwa21Eak5tVV80UHg?oc=5"
+    },
+    {
+     "name": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdndiQ3loYTV3N0lmX0JJSThZTU10N0hrbmJ4UmNkYmRueUNENkwwMXBkVjRMYXZ6VjBtWmFxcFlmUWxUeDZSVW1GanpBVE00ZThkenFiWjc3d3RNRDNWeTdIYU1CaDhmYVNmR2lLTU1VZ2VJdlRPazRYZzVLSWQtcVYxVHB2TGU3V0RVU0xBQmhfODc4U0VPU0N2cTFXcXJIa25GUGxVdTEwdzBCejRFTHlxVE1KbDlFUFplTFFGaktHZw?oc=5"
+    },
+    {
+     "name": "Bitcoin Foundation",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMmhwanBGTDh6MzdOdzJvMlpodnM3dzZFUGdoR2xWLTJUTFdxa0k1YVR4ckxOSy11SmhUYXA3U0l5cThSNjE1Q1B5WnFZRG80dUFlY2hlYm5WLVZRaWpSY0lEaWpfc3hNOXJmRmFVMlJNZVZFVEN6NDU3bk04MWJoYy03eGgxYU5KTDc2bDNVVnY5UWl0MEl2bWpKQQ?oc=5"
+    },
+    {
+     "name": "The Defiant",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTE56NXRWTXVpR1FOMGxiRTlIRmI5b3VIaVFPX1Q1NUUtZFlabDhWQnltaGhJSzlGYmVoU3o5THJmQ1JyUkNqTG9aaHFYbUdZUndKTE5ZT28wX04tNVBEcjgzSzFha0VETnh0cEh3WFM2ODlTU2daaEVFZHEtaDlqOVRWT3RWamVkLTNMVFA1cHk?oc=5"
     }
    ],
-   "missing": "Recovery plan details."
+   "missing": "Exact listing timestamp"
   },
   {
-   "t": "Upbit to delist REI on Jan 18, 2027",
+   "t": "Upbit and Bithumb to Delist REI",
    "type": "delisting",
    "status": "confirmed_upcoming",
    "event_date": "2027-01-18",
@@ -86,9 +90,9 @@
     "REI"
    ],
    "rel": "direct",
-   "b": "Upbit and Bithumb have announced that they will end trading support for REI on January 18, 2027.",
+   "b": "Upbit and Bithumb announced they will end trading support for REI on January 18, 2027.",
    "per": {
-    "REI": "Facing major liquidity hit due to impending delisting."
+    "REI": "Facing removal from major Korean exchanges, creating strong downward pressure."
    },
    "direction": "negative",
    "quality": 83,
@@ -105,32 +109,32 @@
    "c": "high",
    "sources": [
     {
-     "name": "www.tokenpost.com",
+     "name": "TOKENPOST",
      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1UZm5oeDNrT29TTjBGa0p5ZG1Qdzl2TFFFMjNpWFQ2R0lUVHRvWWJ3MUwzS1FCZGNFY2R3a0pUVWZvWDhsbDlWdEEtMlYtT29UZVVyMDJfQW0?oc=5"
     }
    ],
-   "missing": "Reasons for the delisting."
+   "missing": "Exact time of delisting"
   },
   {
-   "t": "Upbit lists Notcoin (NOT)",
-   "type": "listing",
+   "t": "Zcash Activates Quantum-Resistant Transparent Addresses in NU8 Upgrade",
+   "type": "mainnet",
    "status": "completed",
    "event_date": null,
    "coins": [
-    "NOT"
+    "ZEC"
    ],
    "rel": "direct",
-   "b": "Upbit officially announced trading pairs for Notcoin, leading to a significant surge in trading price.",
+   "b": "Zcash launched quantum-resistant transparent addresses and updated Zebra for its NU8 upgrade, halting new deposits into Sapling.",
    "per": {
-    "NOT": "Price surged over 100% following the announcement."
+    "ZEC": "Enhanced with quantum-resistant signature options for transparent transactions."
    },
    "direction": "positive",
-   "quality": 78,
+   "quality": 77,
    "label": "COMPLETED CATALYST",
    "parts": {
-    "credibility": 12,
+    "credibility": 19,
     "relevance": 25,
-    "impact": 20,
+    "impact": 12,
     "novelty": 15,
     "timing": 6
    },
@@ -139,45 +143,125 @@
    "c": "high",
    "sources": [
     {
-     "name": "BeInCrypto",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE93bDh6QWZWWFVCWHNhdmItWFlBc1U0UlAyaVNSa0poQ2J4NUpaVHd4eFM3YVl0Rk5OTEVMU0pXRThWdGx4TEVkRnZfUW9QMVZpRGlmdVpvWFphSzhlQW9iQmJ2aXk1ZkNPelVQY2F3WWYwa21Eak5tVV80UHg?oc=5"
+     "name": "cointelegraph.com",
+     "url": "https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-     "name": "Coinpedia",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWWF6OW5MZTB6WFg5NnlIM1UteVpHM2VxTklFeW5sQWQzR0pnUHdIRm83dnU5Rzd2Nm1yeFZJQ2podEQxSDhlcFlPS0liNm9GdGgyM3l2cFVvNGJQN2lDZm5FR1lBdmRlNTkwcm0wbHhxbW5QQTVJLWxPakk3WTBWUUZYOVlyVkJmeW82YkVEaUpaREJYSFFzU1p4cnrSAZwBQVVfeXFMT1lhejluTGUwelhYOTZ5SDNVLXlaRzNlcU5JRXlubEFkM0dKZ1B3SEZvN3Z1OUc3djZtcnhWSUNqaHREMUg4ZXBZT0tJYjZvRnRoMjN5dnBVbzRiUDdpQ2ZuRUdZQXZkZTU5MHJtMGx4cW1uUEE1SS1sT2pJN1kwVlFGWDlZclZCZnlvNmJFRGlKWkRCWEhRc1NaeHJ6?oc=5"
+     "name": "cointelegraph.com",
+     "url": "https://cointelegraph.com/news/zcash-zebra-hurdle-quantum-resistant-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-     "name": "Bitcoin Foundation",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMmhwanBGTDh6MzdOdzJvMlpodnM3dzZFUGdoR2xWLTJUTFdxa0k1YVR4ckxOSy11SmhUYXA3U0l5cThSNjE1Q1B5WnFZRG80dUFlY2hlYm5WLVZRaWpSY0lEaWpfc3hNOXJmRmFVMlJNZVZFVEN6NDU3bk04MWJoYy03eGgxYU5KTDc2bDNVVnY5UWl0MEl2bWpKQQ?oc=5"
-    },
-    {
-     "name": "The Crypto Times",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWmRscWI0LUJ0UXNBazNIWC1YRjd0aTE1WkFmU3JYV1BKUFpUaFY1NjdZcmhhQ3RmZXVlbkxXM1FqTUJQRzh2V09hRGVHMENSbjMwQ29Sc3h6TXBFWGpuOTBYWHRMVWw3WmI5MzdLM3c4MDVlcjJRbkdjbkVndVoydEJBRkdGb1o5TXJ1Uk1LQUV5ZGxmRDNTZUVSb2ZoXzBVNEx6bHBOQQ?oc=5"
+     "name": "theblock.co",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-17-zcash-launches-quantum-resistant-transparent-addresses-ahead-of-planned-upgrade-for-shielded-transactions-455903"
     }
    ],
-   "missing": "The exact date of the initial listing announcement."
+   "missing": "Exact activation timestamp"
   },
   {
-   "t": "ARK Invest buys Coinbase and Circle shares",
+   "t": "Coinbase Launches 11 iShares ETF Tokens on Base",
    "type": "other",
+   "status": "officially_announced",
+   "event_date": null,
+   "coins": [
+    "USDC"
+   ],
+   "rel": "indirect",
+   "b": "Coinbase has rolled out tokens tracking 11 BlackRock iShares funds, including U.S. equities, gold, and Treasuries, for trading on the Base network.",
+   "per": {
+    "USDC": "Used as collateral or within DeFi integrations related to the new stock and ETF tokens on Base."
+   },
+   "direction": "positive",
+   "quality": 75,
+   "label": "STRONG CATALYST",
+   "parts": {
+    "credibility": 21,
+    "relevance": 12,
+    "impact": 12,
+    "novelty": 15,
+    "timing": 15
+   },
+   "impact": 8,
+   "s": "building",
+   "c": "high",
+   "sources": [
+    {
+     "name": "Observatorio Blockchain",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd2xpMXRwcGhuaF9zc3p3U3VfaW1Lc0tkek85OHBiSXlfbEU5RUg5SlY1NzdUdUlZdlY3V2FTTWhxNkFhWGs5QmNUUktNaTdzZ0JhTm16NGVmZnJJX2dnakNYek4tcmNhSWlzQjU3eDZucWlRVVRnVHNmY3prWTNBTzhVVDBSTlB2Z1JZc09yMkhJaEtnRGxNZWF3?oc=5"
+    },
+    {
+     "name": "The Defiant",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZ2ZETUdkajhpUXV4anV5QXpvUjVCU3B3bWZYbXlFbnI0S0tJVXhBSEdITjg0bk96a2N2VFNhNlljUmZSTE5nYWp1YVZhandRbTJBZUpCR3lsMXdxQVRLUWhXODk3R2h0ek9XazI3V0FNM2M3V0lwOVJjM1puUjM3ME9zMlhhV1ZrMG5VSnpoM2ZXbkZ3cnh4Vm9XSHJxODhzUU5r?oc=5"
+    },
+    {
+     "name": "BigGo Finance",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1kSDB4djJheEFOZzFId0w3RUdPdDhvU2FMMkdKUkplbVo2U24zWVV3Z25EY1I4aFBmU29rMVozTHdCRVNHcVd3WkxlVlBqVmJ2TFdxVHRJb0xuS0VfMEQtVTlYYm1sVnhtQ01mS1pzWk1ETFo1Mmc?oc=5"
+    },
+    {
+     "name": "CoinGabbar",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8zSlRWS3NCQmRGSlNzWnkwM0IwdkN2R3YwMHJWNm45U3YyNnhnR0dvZlQ0aGotS1BjR3MyQUZVX1I5MUlRMTQ0NzBjcFI2MW9fTTF5bUF3eHg3UGM1dnctbWZUNlJrUlZhdjE5SVVTLWtmZw?oc=5"
+    }
+   ],
+   "missing": "Specific trading start hour"
+  },
+  {
+   "t": "Upbit Lists AEON and COOKIE",
+   "type": "listing",
+   "status": "confirmed_upcoming",
+   "event_date": null,
+   "coins": [
+    "COOKIE"
+   ],
+   "rel": "direct",
+   "b": "Upbit announced BTC and USDT trading markets for AEON and COOKIE, leading to positive price movement for COOKIE.",
+   "per": {
+    "COOKIE": "Gained over 10% following the Upbit listing announcement."
+   },
+   "direction": "positive",
+   "quality": 68,
+   "label": "MODERATE CATALYST",
+   "parts": {
+    "credibility": 8,
+    "relevance": 25,
+    "impact": 5,
+    "novelty": 15,
+    "timing": 15
+   },
+   "impact": 7,
+   "s": "building",
+   "c": "medium",
+   "sources": [
+    {
+     "name": "CoinGabbar",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9uckEyRk1Ga2l5ZHBKUk1ZbDhpdmxaSEc0cnY4WTFOSERqdHF1T1hsSHhhbDFGbnA5UDMtSU4zbWNzNFNMTE5acHhxZ2MxRklPeXRZQzZYRDFmaVl2Mm12cjZOdkU5UnBUOW1F?oc=5"
+    },
+    {
+     "name": "CoinGabbar",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9rNloxc3o3c1ZDOEF3eWwwSy12ano2MmFLZVh3Rld4OVlsWS0xRjZMOWk2cFJ0bzdWVkFoWTdJUXFoUVcwaVJ2eDBXYThjb3E0TW5SNGxaT3NWWkV6YXFOMldZQnJrX2xH?oc=5"
+    }
+   ],
+   "missing": "Exact launch time"
+  },
+  {
+   "t": "CleanSpark Sells Bitcoin and Secures Texas Power",
+   "type": "treasury",
    "status": "completed",
    "event_date": null,
    "coins": [
-    "COIN"
+    "BTC"
    ],
    "rel": "direct",
-   "b": "Cathie Wood's ARK Invest purchased approximately $16.2 million worth of Coinbase and Circle shares as both hit 52-week lows.",
+   "b": "CleanSpark sold 7,442 Bitcoin for approximately $372 million to fund expansion after securing final ERCOT power classifications for 585 MW in Texas.",
    "per": {
-    "COIN": "Institutional accumulation reported at yearly lows."
+    "BTC": "Subject to large treasury sell-off by the miner."
    },
-   "direction": "positive",
-   "quality": 71,
+   "direction": "mixed",
+   "quality": 66,
    "label": "COMPLETED CATALYST",
    "parts": {
     "credibility": 21,
-    "relevance": 25,
+    "relevance": 12,
     "impact": 12,
-    "novelty": 7,
+    "novelty": 15,
     "timing": 6
    },
    "impact": 7,
@@ -185,19 +269,19 @@
    "c": "medium",
    "sources": [
     {
-     "name": "CryptoRank",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdGpEVnRINXhnQl9SXy1idGJ1MkE3UEFNQTNIZGZObG5zelFYbnBpWmJiTE1kT1dpY2I2c1NWOW5ETGNkaklpT3RWWVA2bmlQLTc1MTBsVlhDZHZxQUdyejF6akVESEZzdk11bTlyYm1DTXdleXk2Mmo5elg5U3E1bVlmVWo0WWF0MHJLWS0tLVZ4UGpWdk1HX0xwSC1fbksyMmJHMUhfdWMwSDZHV2Z3?oc=5"
+     "name": "bloomingbit",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5FMWdtaWN4Z1JQWlNIR2dhdUgxbVYtcWVMR1FmTVE0VU9oSFJoZVl3RjIxcVdwdkx6UHd2VmI0ZU1YeXJXZUFPTTVZaUlDYTJiMGZCNQ?oc=5"
     },
     {
-     "name": "decrypt.co",
-     "url": "https://decrypt.co/385253/cathie-wood-buys-dip-again-ark-16m-coinbase-circle"
+     "name": "GuruFocus",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUHR0dWw5OXJNUGtvbnZnWHFOYWhSUFBpaUtPdXBzODhEdWhXV0tSZDZsaTZ4UHc5bkV5ZWRBeFdCLXJSMkVuRDBtMEY3b1U2Z2kzUDNQQTAwWXM1RThIUFVKUHZVc2hQVVdnNmNzNzFSa01EZE8xdEZfeElzbkx5QlNrZTBGWmZCN0hndmJ6UTFMZU5jV1RDTDlZcWpMV1dJZWFsYVBlZHg1N215TC03Wjh2bkw3MWEzT3JOU1Bmaw?oc=5"
     },
     {
      "name": "theblock.co",
-     "url": "https://www.theblock.co/news/business/2026-12-16-ark-buys-coinbase-circle-fresh-52-week-lows-455746"
+     "url": "https://www.theblock.co/news/business/2026-12-17-cleanspark-ercot-585-mw-sells-7442-btc-455953"
     }
    ],
-   "missing": "Future buying plans."
+   "missing": "Exact sale execution dates"
   }
  ]
 }
