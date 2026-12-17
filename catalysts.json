@@ -1,112 +1,20 @@
 {
- "updated": "2026-12-16T19:22:38.762108+00:00",
+ "updated": "2026-12-17T00:59:08.942693+00:00",
  "cards": [
   {
-   "t": "Coinbase Launches 11 BlackRock iShares ETF-Backed Tokens on Base",
-   "type": "listing",
-   "status": "officially_announced",
-   "event_date": null,
-   "coins": [
-    "IBIT"
-   ],
-   "rel": "direct",
-   "b": "Coinbase has launched 11 tokenized stock and ETF products on Base referencing BlackRock iShares ETFs like IBIT, enabling permissionless 24/7 trading for eligible non-U.S. investors.",
-   "per": {
-    "IBIT": "Now available as part of Coinbase's tokenized stock offerings on Base for round-the-clock trading."
-   },
-   "direction": "positive",
-   "quality": 100,
-   "label": "STRONG CATALYST",
-   "parts": {
-    "credibility": 25,
-    "relevance": 25,
-    "impact": 20,
-    "novelty": 15,
-    "timing": 15
-   },
-   "impact": 10,
-   "s": "building",
-   "c": "high",
-   "sources": [
-    {
-     "name": "Coinbase",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNU1pCcE52dHJBQld3SWxjeG1WSmFOb2lwVmw5b0EtdEVsU1d3c0lBbDE4VHF6TU1aMVRZZVFyanlGZXRtZnBqMXh2Nm9TLWtmbENrSFJDajZkMUw2VXpNdDU0UC1QaEVHNmpUeUM5WHRvbDhHSzBWbU9LcWVjZ0FqcnI2T1RlZ0czcnlZRTJaUFhUejNpY05R?oc=5"
-    },
-    {
-     "name": "BeInCrypto",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwTWVtQjlYNUszX1VPazhIR2xTdU5ZQWZ0Q1NmYkpmbDNyVHI2cEltMGFxZlZJRlE2M2xid213M2lEaV9oeFFCa0d5YTRXRnlMczR3TGl4bnRoUHFSNjFMTTYwNTUxVGdiMWc?oc=5"
-    },
-    {
-     "name": "Benzinga",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOS1UxdDVOUFE2THU5a2lKaWJEZkp4Sl9lR0NBdjlwZ1JjRGtMdGZMbmUyTW5YMGdCc29zT1BNOFUtWFVHRTFFLXN3SmZkalBUUklOMll0MkFfMzRpNDZmZFRidG5zOGlmQzE4aEN1X1lFVjZzSUVtZE9DWkNBR3V1YndoMXk1WG1iRzk2SF9yQmZmRkI2SFREVDhlQldzWXNfRUxOdFZiT2ZtWURFQmNYV2NQb3VNMzZvSEFKWlZNRmhXdFloTFJUVFNvb1ljQQ?oc=5"
-    },
-    {
-     "name": "Bitcoin Magazine",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE54Qm5ZV25PcG1WN29Nd0Q1SlBudTlmdGJFVUY3QzczRDBkRkx5bHpDM3pKYVB1Sy1kc0RVak9yU3NfMHV5ZEI1ZmdfS2dacFBJSTNKRC1TeVAwTUg5WEJBTjU2bnhwZmhmRnZhX0pHQ1pxUURqbUdNdQ?oc=5"
-    }
-   ],
-   "missing": "Exact trading volumes and full list of participating non-IBIT tickers."
-  },
-  {
-   "t": "Binance Delists Peanut the Squirrel (PNUT) Token",
-   "type": "delisting",
-   "status": "officially_announced",
-   "event_date": null,
-   "coins": [
-    "PNUT"
-   ],
-   "rel": "direct",
-   "b": "Binance announced plans to pull PNUT from spot trading, triggering a 35% to 50% price decline in the meme coin following the delisting notice.",
-   "per": {
-    "PNUT": "Facing severe downward pressure and a 35%-50% drop following Binance's spot delisting announcement."
-   },
-   "direction": "negative",
-   "quality": 87,
-   "label": "NEGATIVE CATALYST",
-   "parts": {
-    "credibility": 12,
-    "relevance": 25,
-    "impact": 20,
-    "novelty": 15,
-    "timing": 15
-   },
-   "impact": 9,
-   "s": "building",
-   "c": "high",
-   "sources": [
-    {
-     "name": "BigGo Finance",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5zUHY5NVpmWElzMG1mbWdId0JZSHh4LWJ3SzZRWENTTnQ1MkxORDBqTHFvN3lnSjF4aE55VXBEck9HcGlXc3M1WmtjVjZyMXA2a0tpSnQ5Umd0a1V2UXpfRVpHRG1wU2kzUFU5WklxXzVlQW1EOHc?oc=5"
-    },
-    {
-     "name": "Cryptonews.net",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBwbVVhSVprb2NHaEJpQXQzM0ZneGZyMXFtQ0dIM09OUzBUOXRkeWhwbFl2bjZIdzU3R0NKSFd5QU5OeGtFUmp1cnFFNDZlRG04TWh3TmxvTQ?oc=5"
-    },
-    {
-     "name": "TOKENPOST",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BeF81NXlVdEpVcmhBRGctWElWR1JfQjdTb1R4TF9EMFNVUTJRME1XbnRNaVBHREtSME5qS2tiNllKWnlMMXNIWkhyNUJlM1hkbF9weVp6V0htQQ?oc=5"
-    },
-    {
-     "name": "www.tokenpost.com",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5QY2pTNFYycjFlRzhBelB3UFFHdGUxNnZtamRWQ2dpbFFqTlpfaWV6Tzhsd0w4elk2YmYybkZXSFBrcDhRaVZsdjhkNjNSRkpKS01FWVpseEZEUQ?oc=5"
-    }
-   ],
-   "missing": "Exact timestamp when spot trading will formally cease."
-  },
-  {
-   "t": "Zcash Foundation Releases Zebra 8.0.0 Ahead of NU8 Upgrade",
+   "t": "Zcash network upgrade (NU8) and Zebra 8.0.0",
    "type": "mainnet",
    "status": "confirmed_upcoming",
-   "event_date": null,
+   "event_date": "2026-12-17",
    "coins": [
     "ZEC"
    ],
    "rel": "direct",
-   "b": "The Zcash Foundation urged node operators to install Zebra 8.0.0 before Thursday's NU8 network upgrade, which introduces quantum-resistant signatures for transparent payments and halts new deposits into Sapling.",
+   "b": "Zcash is scheduled to undergo the NU8 upgrade, which introduces quantum-resistant signatures and halts new deposits into the Sapling pool.",
    "per": {
-    "ZEC": "Preparing for network upgrade NU8 and quantum-resistant signature implementation."
+    "ZEC": "Upgrade introduces quantum resistance; node operators urged to update before Thursday."
    },
-   "direction": "positive",
+   "direction": "neutral",
    "quality": 86,
    "label": "STRONG CATALYST",
    "parts": {
@@ -129,55 +37,175 @@
      "url": "https://decrypt.co/385211/zcash-quantum-resistant-upgrade-mainnet"
     }
    ],
-   "missing": "Exact activation time and block height for the NU8 upgrade."
+   "missing": "Confirmation of successful block height trigger."
   },
   {
-   "t": "Nasdaq Secures SEC Clearance to List GraniteShares 3x Bitcoin and Ether ETPs",
-   "type": "etf",
-   "status": "officially_announced",
+   "t": "Coinbase launches 11 tokenized BlackRock iShares ETFs on Base",
+   "type": "listing",
+   "status": "completed",
    "event_date": null,
    "coins": [
-    "BTC",
-    "ETH"
+    "IBIT"
    ],
    "rel": "direct",
-   "b": "The SEC waived waiting periods and cleared the Nasdaq listing path for GraniteShares 3x leveraged Bitcoin and Ether ETPs.",
+   "b": "Coinbase has launched 11 tokenized versions of BlackRock's iShares ETFs, including IBIT, on the Base network for 24/7 trading.",
    "per": {
-    "BTC": "Set to gain exposure via new 3x leveraged GraniteShares ETPs on Nasdaq.",
-    "ETH": "Set to gain exposure via new 3x leveraged GraniteShares ETPs on Nasdaq."
+    "IBIT": "Tokenized version now available for 24/7 trading on Base."
    },
    "direction": "positive",
-   "quality": 79,
-   "label": "STRONG CATALYST",
+   "quality": 83,
+   "label": "COMPLETED CATALYST",
    "parts": {
-    "credibility": 12,
+    "credibility": 25,
     "relevance": 25,
     "impact": 12,
     "novelty": 15,
-    "timing": 15
+    "timing": 6
    },
    "impact": 8,
-   "s": "building",
+   "s": "fading",
    "c": "high",
    "sources": [
     {
-     "name": "Cryptonews.net",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE13V2JzNmFUZlNudVk4OUxaUXkzNHhfdmVNeTViVkhGQndlckZmaU5mczVGNGJBcGprMWRmb183N2FXekJTVlFjZUdlWHhLSkJxNHdnUU5CSmg?oc=5"
+     "name": "Coinbase",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNU1pCcE52dHJBQld3SWxjeG1WSmFOb2lwVmw5b0EtdEVsU1d3c0lBbDE4VHF6TU1aMVRZZVFyanlGZXRtZnBqMXh2Nm9TLWtmbENrSFJDajZkMUw2VXpNdDU0UC1QaEVHNmpUeUM5WHRvbDhHSzBWbU9LcWVjZ0FqcnI2T1RlZ0czcnlZRTJaUFhUejNpY05R?oc=5"
     },
     {
-     "name": "Crypto News",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE56NTdEUWtYT1ZCMkhxS3RWQUxmRXpLX0E0SHJBZFJkM2hQT2ZXZXNLYnFBTVZqcEE5bzZfRlVQdXR2ZDFfbVFSeVgxZWgyZmRjdHBzWkVvbTBqeVhnR1RlTzMtWXhxVU9lOWROZXVjOWtodnNq?oc=5"
+     "name": "Bitcoin Magazine",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE54Qm5ZV25PcG1WN29Nd0Q1SlBudTlmdGJFVUY3QzczRDBkRkx5bHpDM3pKYVB1Sy1kc0RVak9yU3NfMHV5ZEI1ZmdfS2dacFBJSTNKRC1TeVAwTUg5WEJBTjU2bnhwZmhmRnZhX0pHQ1pxUURqbUdNdQ?oc=5"
     },
     {
-     "name": "BigGo Finance",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83TGUxOVNDMWdwdFZkSkdHVDVxUnViTE1vY1hrZU9sY2w1R0V0eGlDSGJmaV80bEFrWjV1bEgxbFFlUkF3MXY4VjJ0ZElTR01yVjlEUFY2ZmdUWER5ejdXVG5DUnpmUlpBM3d2VE45YjRhTjU2c3c?oc=5"
+     "name": "The Defiant",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZ2ZETUdkajhpUXV4anV5QXpvUjVCU3B3bWZYbXlFbnI0S0tJVXhBSEdITjg0bk96a2N2VFNhNlljUmZSTE5nYWp1YVZhandRbTJBZUpCR3lsMXdxQVRLUWhXODk3R2h0ek9XazI3V0FNM2M3V0lwOVJjM1puUjM3ME9zMlhhV1ZrMG5VSnpoM2ZXbkZ3cnh4Vm9XSHJxODhzUU5r?oc=5"
     },
     {
-     "name": "The Crypto Times",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPa096d0NKT2RKX0E5S2pJRjBZY2lmcUR2dUkweU4wSlR0blNvZHJUSkdYYmg2d0xLU3ZtLUx4WVp3UzJJWHRwMWQweVpqTVh5T1ZPTG9EaU1Lek9jU0xPNGJWWUJsU0dWS0FRMDN4MTR6WVcyMW5LdWFEeWU1SHFQLW9Qd1d6b1FsUVg3VndVXzFVNzRXUkVsWXRwQWgtb2JRX1Vib2ROZ1U?oc=5"
+     "name": "The Block",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSWpEUXp3a0RrM1VNTGNGeHJoQWpFRGp2MXNlam9ZODJ3Zl90VXpPVnBVbHFmX2Mydl9adE9TOFF1X1puYnRiSkU3TlhzZGszUFNTQXByUm1XQ1BaaEE1cS1CbUZOWXFvZWM4V1hpLWhSUGw5VEsxSkFja2JMYldKZUNheGlPSUdhc0hkYVJoNF9ZbzRzMEcxSmg2SjhnUXl3RFhJ?oc=5"
     }
    ],
-   "missing": "Exact trading commencement date on Nasdaq."
+   "missing": "Specific trading volume data."
+  },
+  {
+   "t": "Binance delisting of PNUT",
+   "type": "delisting",
+   "status": "completed",
+   "event_date": null,
+   "coins": [
+    "PNUT"
+   ],
+   "rel": "direct",
+   "b": "Binance announced the removal of PNUT spot trading pairs, causing a significant drop in the meme coin's price.",
+   "per": {
+    "PNUT": "Price fell 35-50% following the announced delisting."
+   },
+   "direction": "negative",
+   "quality": 78,
+   "label": "NEGATIVE CATALYST",
+   "parts": {
+    "credibility": 12,
+    "relevance": 25,
+    "impact": 20,
+    "novelty": 15,
+    "timing": 6
+   },
+   "impact": 8,
+   "s": "fading",
+   "c": "high",
+   "sources": [
+    {
+     "name": "BigGo Finance",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5zUHY5NVpmWElzMG1mbWdId0JZSHh4LWJ3SzZRWENTTnQ1MkxORDBqTHFvN3lnSjF4aE55VXBEck9HcGlXc3M1WmtjVjZyMXA2a0tpSnQ5Umd0a1V2UXpfRVpHRG1wU2kzUFU5WklxXzVlQW1EOHc?oc=5"
+    },
+    {
+     "name": "www.tokenpost.com",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5QY2pTNFYycjFlRzhBelB3UFFHdGUxNnZtamRWQ2dpbFFqTlpfaWV6Tzhsd0w4elk2YmYybkZXSFBrcDhRaVZsdjhkNjNSRkpKS01FWVpseEZEUQ?oc=5"
+    },
+    {
+     "name": "U.Today",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSWNMODl0ZlZQMFZsNENDajlBSDFoaEQyOHFtMGo1cmJPcEdod2dseXkwMGloZGlKZjJidURKUHpHdm9wSGFQRzB0WGs0cHBpNFlPUjFlZWhCYTFNeVFHc1RiM3pzS3ZwTkdsZTNaUk1kdlJ4TkpCWmUwVlBWQWNfUG1WT2NXRVFQYjBHMFU4ckfSAZYBQVVfeXFMTzhYOWJ4Y2g5cGdUMURMcFY5NVZiclgtRk9VbHI3b2JBOEJUUFJhNWdRZDB0MklHRWNkdlBiZ0RoT1JPdHhveGJ2QWRZTGNabGMxd3VUQmJ1MEttTUQ4WFJSTzJvQTZ4dVNtdmpjeFNYWlFGeThXN01ubVJHcVpHZEdpNUd5RFJNOG9FWDRnZ0RCSU9MQzJn?oc=5"
+    }
+   ],
+   "missing": "Specific date of total pair removal."
+  },
+  {
+   "t": "Securitize tokenized funds added as collateral on Injective",
+   "type": "other",
+   "status": "completed",
+   "event_date": null,
+   "coins": [
+    "INJ"
+   ],
+   "rel": "direct",
+   "b": "Securitize has integrated its tokenized funds (HINC and SCOPE) onto the Injective network to be used as DeFi collateral.",
+   "per": {
+    "INJ": "Expansion of collateral assets on the network."
+   },
+   "direction": "positive",
+   "quality": 68,
+   "label": "COMPLETED CATALYST",
+   "parts": {
+    "credibility": 17,
+    "relevance": 25,
+    "impact": 5,
+    "novelty": 15,
+    "timing": 6
+   },
+   "impact": 7,
+   "s": "fading",
+   "c": "medium",
+   "sources": [
+    {
+     "name": "theblock.co",
+     "url": "https://www.theblock.co/news/business/2026-12-16-securitize-injective-tokenized-funds-hinc-stac-scope-455710"
+    }
+   ],
+   "missing": "Total value of assets migrated."
+  },
+  {
+   "t": "SEC grants WisdomTree relief for tokenized ETF shares",
+   "type": "regulation",
+   "status": "completed",
+   "event_date": null,
+   "coins": [
+    "BTC"
+   ],
+   "rel": "indirect",
+   "b": "The SEC issued a no-action letter allowing WisdomTree to issue tokenized ETF shares that are convertible one-for-one with conventional shares.",
+   "per": {
+    "BTC": "Potentially enables broader institutional on-chain ETF trading."
+   },
+   "direction": "positive",
+   "quality": 66,
+   "label": "COMPLETED CATALYST",
+   "parts": {
+    "credibility": 21,
+    "relevance": 12,
+    "impact": 12,
+    "novelty": 15,
+    "timing": 6
+   },
+   "impact": 7,
+   "s": "fading",
+   "c": "medium",
+   "sources": [
+    {
+     "name": "Cryptonews",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9qQVVNd0FNVXdmVGdQS2FpR3NjaTF0T0U5dUFaU25DcnI4c1lfOW4xdjl4YTJaX205cjRYVWJ2VjNOMHZwbG9DcVdTOUJOMFdMLWJuYWpOaWxyTW4wMHljOEdtdVhjU056Z3c0ZnMyeEJFckpmbnhMSnJ4anFzWE0?oc=5"
+    },
+    {
+     "name": "CCN.com",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Ca2RLZE01RlEtUDFENXdIM2xWRDhFLXJ1ekFuMlB2WF92ZjFhZTFXd3A4RTVyTjhTVW5wb0JacGtrdUF0dzd1WDQ1SmV1cHphQkhUWi1aTnlYMGRURjdvU0xWeEVGSkQxRmtMVnFlZU1aa0tfYjBV?oc=5"
+    },
+    {
+     "name": "Bitcoin News",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdkNrdEFfUmJJd1RfWkE3MThMMzNFVnpzeDNzVlBodll0OHBYRzhzX24tc2Nickp2Y041LTMxeENhb2lvS0g4WHZvV2VWUFJKZldJN0xfNmthdkhRR1hSSF9iMTZxZkhkTTVGT0U4UzlIV1FYbEVRekJVUVgycGlZRThLdkEzY1EtU05yZ3JIOFFKb0NqTVVqSVl2MlVFV09hZUc4VE9SNm81eUxZVG9yeEZTUTZrZw?oc=5"
+    },
+    {
+     "name": "Iolite\uff08\u30a2\u30a4\u30aa\u30e9\u30a4\u30c8\uff09",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBSV2NGWFBkcDJUSmxpYTZoM0U0OVF5bDJrMWI1UnZfNU8zQlJyVE5ydV9jR1VBNldmUzczb0Z0dDFoQWRkMjU5NVBUUVJBM1daVS0yag?oc=5"
+    }
+   ],
+   "missing": "Launch timeline for the specific tokenized products."
   }
  ]
 }
