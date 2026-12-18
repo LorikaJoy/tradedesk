@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-18T14:24:36.738969+00:00",
+ "updated": "2026-12-18T19:08:14.653158+00:00",
  "cards": [
   {
-   "t": "Eigen Labs Proposes Ending Token Inflation and Burning Tokens",
+   "t": "Eigen Labs plans to end EIGEN token inflation and burn tokens",
    "type": "burn",
    "status": "confirmed_upcoming",
    "event_date": "2027-02-01",
@@ -10,9 +10,9 @@
     "EIGEN"
    ],
    "rel": "direct",
-   "b": "Eigen Labs is targeting February 1 to end EIGEN token inflation and plans to burn nearly 60 million tokens.",
+   "b": "Eigen Labs plans to end EIGEN token inflation and burn nearly 60 million tokens on February 1.",
    "per": {
-    "EIGEN": "Ending inflation and burning ~60M tokens on Feb 1."
+    "EIGEN": "Inflation ending and 60M token burn scheduled."
    },
    "direction": "positive",
    "quality": 92,
@@ -33,43 +33,143 @@
      "url": "https://www.theblock.co/news/markets/2026-12-17-eigen-labs-proposes-ending-token-inflation-scaling-back-crypto-operations-focus-on-ai-455974"
     }
    ],
-   "missing": "Exact number of tokens to be burned beyond 'nearly 60 million' and final governance vote status."
+   "missing": "None"
   },
   {
-   "t": "Upbit to Close 5 Trading Pairs for CVC and AHT",
-   "type": "delisting",
-   "status": "confirmed_upcoming",
-   "event_date": "2027-01-18",
+   "t": "Zcash activates quantum-resistant payments",
+   "type": "mainnet",
+   "status": "completed",
+   "event_date": null,
    "coins": [
-    "CVC",
-    "AHT"
+    "ZEC"
    ],
    "rel": "direct",
-   "b": "Upbit announced it will close five trading pairs for CVC and AHT on January 18th.",
+   "b": "Zcash has activated quantum-resistant payments, allowing users to move funds to hash-based signature addresses.",
    "per": {
-    "CVC": "Facing trading pair closures on Upbit on Jan 18.",
-    "AHT": "Facing trading pair closures on Upbit on Jan 18."
+    "ZEC": "Network upgrade adds quantum-resistant payment addresses."
+   },
+   "direction": "positive",
+   "quality": 75,
+   "label": "COMPLETED CATALYST",
+   "parts": {
+    "credibility": 17,
+    "relevance": 25,
+    "impact": 12,
+    "novelty": 15,
+    "timing": 6
+   },
+   "impact": 8,
+   "s": "fading",
+   "c": "high",
+   "sources": [
+    {
+     "name": "cointelegraph.com",
+     "url": "https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    }
+   ],
+   "missing": "None"
+  },
+  {
+   "t": "Coinbase suspends CFG trading",
+   "type": "delisting",
+   "status": "completed",
+   "event_date": null,
+   "coins": [
+    "CFG"
+   ],
+   "rel": "direct",
+   "b": "Coinbase has suspended trading for Centrifuge (CFG) and provided conversion options to holders.",
+   "per": {
+    "CFG": "Trading suspended on Coinbase."
    },
    "direction": "negative",
-   "quality": 75,
+   "quality": 74,
    "label": "NEGATIVE CATALYST",
+   "parts": {
+    "credibility": 8,
+    "relevance": 25,
+    "impact": 20,
+    "novelty": 15,
+    "timing": 6
+   },
+   "impact": 7,
+   "s": "fading",
+   "c": "medium",
+   "sources": [
+    {
+     "name": "Altcoin Buzz",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsRDRXTzFtX3BmWXREMW02Q0NwR3Q1X0NLRUwxLUl3QjZtR3JuWDNCN0NzUUV5ZUVveXFyR1l4eEJpS1hnQUlqZm95NVZZYWNSTmhXTUtEYm9EaVA0RkQtNmJMcGxtSDlvTl9QRDctWVlRSkpQTVE?oc=5"
+    }
+   ],
+   "missing": "None"
+  },
+  {
+   "t": "Tenrai launches its mainnet",
+   "type": "mainnet",
+   "status": "completed",
+   "event_date": null,
+   "coins": [
+    "TRAI"
+   ],
+   "rel": "direct",
+   "b": "Quantum resistance-focused altcoin Tenrai (TRAI) has officially launched its mainnet.",
+   "per": {
+    "TRAI": "Mainnet launch completed."
+   },
+   "direction": "positive",
+   "quality": 66,
+   "label": "COMPLETED CATALYST",
    "parts": {
     "credibility": 8,
     "relevance": 25,
     "impact": 12,
     "novelty": 15,
-    "timing": 15
+    "timing": 6
    },
-   "impact": 8,
-   "s": "building",
-   "c": "high",
+   "impact": 7,
+   "s": "fading",
+   "c": "medium",
    "sources": [
     {
-     "name": "Bitcoin Sistemi",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWXZQX0ZzZTMxMWFSa2pKeFE4dmxTamZUc0pSWVRJUUtpUWthT3E3S1FtVkV4S0JWd01zSGZaWHEtb1hHNnlZczFMUHRhZTB6aDlWTzB4M2Vvc2hyVi1BUkJQbDczWEM4SXo2eUNJYmpKUzM5UmdLNk9mdzRtcG5tYVJiR0ZtdGdWX0dIY1c0REpIUGphVzFMTg?oc=5"
+     "name": "Kriptofoni",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQ1RWbHJKdWFwVDJRR3AwZEpjZ1VJOWZXT1FvQTNqMkJ3T1VNY1dYcUdCNk9VZnBTX0V4SnY2a204TlpXZHZwbGVnS2s4bUpFWGYzMDM4SnlaRWFTendMTHNqT2VjTi1Lb0xNVEYwLU1zSU83VnVrbzBsMUlXTU90NA?oc=5"
     }
    ],
-   "missing": "Exact trading pairs being closed."
+   "missing": "None"
+  },
+  {
+   "t": "MultiversX (EGLD) removed from Upbit warning list",
+   "type": "other",
+   "status": "completed",
+   "event_date": null,
+   "coins": [
+    "EGLD"
+   ],
+   "rel": "direct",
+   "b": "MultiversX has been removed from the Upbit investment warning list.",
+   "per": {
+    "EGLD": "Removed from Upbit investment warning list."
+   },
+   "direction": "positive",
+   "quality": 66,
+   "label": "COMPLETED CATALYST",
+   "parts": {
+    "credibility": 8,
+    "relevance": 25,
+    "impact": 12,
+    "novelty": 15,
+    "timing": 6
+   },
+   "impact": 7,
+   "s": "fading",
+   "c": "medium",
+   "sources": [
+    {
+     "name": "TOKENPOST",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KSnhkYzNIdDdRVjJkLWJISnpvTmpLWFdVUDVNMGNZdXR2RGJYcHgwT1YxLXF5eVJqbl80bjZaUFVjaGJWSnVrR01NeXJTVEJSYkNlS193UC1QZw?oc=5"
+    }
+   ],
+   "missing": "None"
   }
  ]
 }
