@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T07:38:51.457998+00:00",
+ "updated": "2026-12-18T14:24:36.738969+00:00",
  "cards": [
   {
    "t": "Eigen Labs Proposes Ending Token Inflation and Burning Tokens",
@@ -10,9 +10,9 @@
     "EIGEN"
    ],
    "rel": "direct",
-   "b": "Eigen Labs plans to end EIGEN token inflation and burn nearly 60 million tokens by February 1.",
+   "b": "Eigen Labs is targeting February 1 to end EIGEN token inflation and plans to burn nearly 60 million tokens.",
    "per": {
-    "EIGEN": "Inflation ending and a significant token burn scheduled for early next year."
+    "EIGEN": "Ending inflation and burning ~60M tokens on Feb 1."
    },
    "direction": "positive",
    "quality": 92,
@@ -33,181 +33,22 @@
      "url": "https://www.theblock.co/news/markets/2026-12-17-eigen-labs-proposes-ending-token-inflation-scaling-back-crypto-operations-focus-on-ai-455974"
     }
    ],
-   "missing": "Exact burn mechanism details"
+   "missing": "Exact number of tokens to be burned beyond 'nearly 60 million' and final governance vote status."
   },
   {
-   "t": "Notcoin Surges Following Upbit Won Trading and Listing",
-   "type": "listing",
-   "status": "officially_announced",
-   "event_date": null,
-   "coins": [
-    "NOT"
-   ],
-   "rel": "direct",
-   "b": "Notcoin more than doubled in price after Upbit announced Korean Won trading pairs and listed the token.",
-   "per": {
-    "NOT": "Surged over 100% following the Upbit Korean Won listing."
-   },
-   "direction": "positive",
-   "quality": 87,
-   "label": "STRONG CATALYST",
-   "parts": {
-    "credibility": 12,
-    "relevance": 25,
-    "impact": 20,
-    "novelty": 15,
-    "timing": 15
-   },
-   "impact": 9,
-   "s": "building",
-   "c": "high",
-   "sources": [
-    {
-     "name": "The Defiant",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTE56NXRWTXVpR1FOMGxiRTlIRmI5b3VIaVFPX1Q1NUUtZFlabDhWQnltaGhJSzlGYmVoU3o5THJmQ1JyUkNqTG9aaHFYbUdZUndKTE5ZT28wX04tNVBEcjgzSzFha0VETnh0cEh3WFM2ODlTU2daaEVFZHEtaDlqOVRWT3RWamVkLTNMVFA1cHk?oc=5"
-    },
-    {
-     "name": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdndiQ3loYTV3N0lmX0JJSThZTU10N0hrbmJ4UmNkYmRueUNENkwwMXBkVjRMYXZ6VjBtWmFxcFlmUWxUeDZSVW1GanpBVE00ZThkenFiWjc3d3RNRDNWeTdIYU1CaDhmYVNmR2lLTU1VZ2VJdlRPazRYZzVLSWQtcVYxVHB2TGU3V0RVU0xBQmhfODc4U0VPU0N2cTFXcXJIa25GUGxVdTEwdzBCejRFTHlxVE1KbDlFUFplTFFGaktHZw?oc=5"
-    },
-    {
-     "name": "WEEX",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYU5XY0pDOHk5dFNScTlsNzAtLUJiY3FoMG1aUHIzQ3huMkdOc1VuTTJieWlnNUtRb0lZUVBSOXNidjEyaG9QLWNCYk5zbGZXVEp0UTJTUmlTRHRPNDVaWGNBZUtTbGtfeUpkTGtLWTl1VHZ4TUtjNGItQU4yUWQ0UzBqSDMwdE42Yk1ya1lrbHQ0Ti1pbzdZUUltaXk0RkIwUVBVU3pPNlBFcnM4SVVJZ05zczB1Tkd1?oc=5"
-    },
-    {
-     "name": "Altcoin Buzz",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWThwa3ZfbFp5Nk1SNTNhamd2LUpQY1RTZUFmZFN1WnBFREVjNElQVV9jYkduUzNlM2dCdnpNUDhoNDM3S2dHanUtZndqRDJGVW1JRjVUMERhU1hMWWRvRU5OX3Z1Wi1NU01OdjA2dVV0WVJFdVdCbEw2clRaMVFJRnkwNmFDMmc?oc=5"
-    }
-   ],
-   "missing": "Exact listing timestamp"
-  },
-  {
-   "t": "Upbit Adds BNB and Spark Criticism Over Regulations",
-   "type": "listing",
-   "status": "officially_announced",
-   "event_date": null,
-   "coins": [
-    "BNB"
-   ],
-   "rel": "direct",
-   "b": "Upbit has added BNB to its exchange, triggering criticism from other Korean exchanges regarding one-way crypto rules.",
-   "per": {
-    "BNB": "Listed on Upbit, expanding its presence in the Korean market."
-   },
-   "direction": "positive",
-   "quality": 77,
-   "label": "STRONG CATALYST",
-   "parts": {
-    "credibility": 10,
-    "relevance": 25,
-    "impact": 12,
-    "novelty": 15,
-    "timing": 15
-   },
-   "impact": 8,
-   "s": "building",
-   "c": "high",
-   "sources": [
-    {
-     "name": "BigGo Finance",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NZGVGV21RZWZWTHd4bXpUWWFWUTBkSnJOMmVpdlU5Ty1UajlOUEp0ZmJGa1pRbU5rUTdncV81UzJRam5CcEhrTkl0MmNTM2pYTEpqeGgyNjdEY183cDl0OWt5VGdyZjNpZnlWUXhXLTJDZEo3dEE?oc=5"
-    },
-    {
-     "name": "Chosunbiz",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT0kyZ3NGSjdQWWpLdFBMSGgxTlJRcUZkUmNzM29JVnZBRWtQZ3JiVThyVEpxbjBuVHRJTl9zdzJxTEtTS3lrN1FpODhGVndGUDNwemt5TTV6ZzFXSzZEQ252VFE1bEp6b0Q4UllrNHRIV3dHa2J6elNaVkhlRmI1RNIBlAFBVV95cUxOVmZ6eko1Ul9yX1dSS1pKd0s5NTdhdHcyQWp3X3lWS3BTai1QVDE5d0txWjRDeW9VbF9MVUlvOW9oRDJ1TWU1UllmaTVtQm9Ed0RacW9zd1Q0TnQzSGsydDVkWGN2d2JZY3VEb25GUldvZjMyeEQwU1VPcnlnNjhTU2xOWDQtakFxM2dnZC1XOUJadWZB?oc=5"
-    }
-   ],
-   "missing": "Exact trading start time"
-  },
-  {
-   "t": "Upbit and Bithumb to End REI Trading Support",
+   "t": "Upbit to Close 5 Trading Pairs for CVC and AHT",
    "type": "delisting",
    "status": "confirmed_upcoming",
    "event_date": "2027-01-18",
    "coins": [
-    "REI"
+    "CVC",
+    "AHT"
    ],
    "rel": "direct",
-   "b": "Upbit and Bithumb will terminate trading support for REI on January 18, 2027.",
+   "b": "Upbit announced it will close five trading pairs for CVC and AHT on January 18th.",
    "per": {
-    "REI": "Facing removal from major South Korean exchanges."
-   },
-   "direction": "negative",
-   "quality": 77,
-   "label": "NEGATIVE CATALYST",
-   "parts": {
-    "credibility": 10,
-    "relevance": 25,
-    "impact": 12,
-    "novelty": 15,
-    "timing": 15
-   },
-   "impact": 8,
-   "s": "building",
-   "c": "high",
-   "sources": [
-    {
-     "name": "TOKENPOST",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1UZm5oeDNrT29TTjBGa0p5ZG1Qdzl2TFFFMjNpWFQ2R0lUVHRvWWJ3MUwzS1FCZGNFY2R3a0pUVWZvWDhsbDlWdEEtMlYtT29UZVVyMDJfQW0?oc=5"
-    },
-    {
-     "name": "Criptonizando",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTGNHaUpOUXh2ejYyLS1vVm1yWjJVQlZJVkZqT2tTZVQxSktkZ2lsdnBscDM1U1dFNll4WS1ZN2xia0ZFUHJENVAyRjh3dDNZUTNSVHJsMm1hY0lPVVpDdmtudHJyTmlBbVE0RFZCOUpLRGJWWWFHRGJCSUdVNGt3VWQzOWxGcmdW?oc=5"
-    }
-   ],
-   "missing": "Reason for delisting"
-  },
-  {
-   "t": "Upbit Lists AEON and COOKIE on BTC and USDT Markets",
-   "type": "listing",
-   "status": "officially_announced",
-   "event_date": null,
-   "coins": [
-    "COOKIE",
-    "AEON"
-   ],
-   "rel": "direct",
-   "b": "Upbit announced the addition of AEON and COOKIE to its Bitcoin and USDT trading markets, prompting a price increase for COOKIE.",
-   "per": {
-    "COOKIE": "Gained over 10% following its Upbit listing announcement."
-   },
-   "direction": "positive",
-   "quality": 75,
-   "label": "STRONG CATALYST",
-   "parts": {
-    "credibility": 8,
-    "relevance": 25,
-    "impact": 12,
-    "novelty": 15,
-    "timing": 15
-   },
-   "impact": 8,
-   "s": "building",
-   "c": "high",
-   "sources": [
-    {
-     "name": "CoinGabbar",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9uckEyRk1Ga2l5ZHBKUk1ZbDhpdmxaSEc0cnY4WTFOSERqdHF1T1hsSHhhbDFGbnA5UDMtSU4zbWNzNFNMTE5acHhxZ2MxRklPeXRZQzZYRDFmaVl2Mm12cjZOdkU5UnBUOW1F?oc=5"
-    },
-    {
-     "name": "CoinGabbar",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9rNloxc3o3c1ZDOEF3eWwwSy12ano2MmFLZVh3Rld4OVlsWS0xRjZMOWk2cFJ0bzdWVkFoWTdJUXFoUVcwaVJ2eDBXYThjb3E0TW5SNGxaT3NWWkV6YXFOMldZQnJrX2xH?oc=5"
-    }
-   ],
-   "missing": "Exact trading commencement time"
-  },
-  {
-   "t": "Coinbase Suspends CFG Trading",
-   "type": "delisting",
-   "status": "officially_announced",
-   "event_date": null,
-   "coins": [
-    "CFG"
-   ],
-   "rel": "direct",
-   "b": "Coinbase has suspended CFG trading and left conversion options to holders.",
-   "per": {
-    "CFG": "Trading suspended on Coinbase."
+    "CVC": "Facing trading pair closures on Upbit on Jan 18.",
+    "AHT": "Facing trading pair closures on Upbit on Jan 18."
    },
    "direction": "negative",
    "quality": 75,
@@ -224,45 +65,11 @@
    "c": "high",
    "sources": [
     {
-     "name": "Altcoin Buzz",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsRDRXTzFtX3BmWXREMW02Q0NwR3Q1X0NLRUwxLUl3QjZtR3JuWDNCN0NzUUV5ZUVveXFyR1l4eEJpS1hnQUlqZm95NVZZYWNSTmhXTUtEYm9EaVA0RkQtNmJMcGxtSDlvTl9QRDctWVlRSkpQTVE?oc=5"
+     "name": "Bitcoin Sistemi",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWXZQX0ZzZTMxMWFSa2pKeFE4dmxTamZUc0pSWVRJUUtpUWthT3E3S1FtVkV4S0JWd01zSGZaWHEtb1hHNnlZczFMUHRhZTB6aDlWTzB4M2Vvc2hyVi1BUkJQbDczWEM4SXo2eUNJYmpKUzM5UmdLNk9mdzRtcG5tYVJiR0ZtdGdWX0dIY1c0REpIUGphVzFMTg?oc=5"
     }
    ],
-   "missing": "Conversion terms details"
-  },
-  {
-   "t": "Zcash Activates Quantum-Resistant Payments",
-   "type": "mainnet",
-   "status": "completed",
-   "event_date": null,
-   "coins": [
-    "ZEC"
-   ],
-   "rel": "direct",
-   "b": "Zcash has activated quantum-resistant payments in its latest network upgrade, allowing holders to move funds to hash-secured addresses.",
-   "per": {
-    "ZEC": "Network upgraded with quantum-resistant payment addresses."
-   },
-   "direction": "positive",
-   "quality": 75,
-   "label": "COMPLETED CATALYST",
-   "parts": {
-    "credibility": 17,
-    "relevance": 25,
-    "impact": 12,
-    "novelty": 15,
-    "timing": 6
-   },
-   "impact": 8,
-   "s": "fading",
-   "c": "high",
-   "sources": [
-    {
-     "name": "cointelegraph.com",
-     "url": "https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    }
-   ],
-   "missing": "Adoption rates by users"
+   "missing": "Exact trading pairs being closed."
   }
  ]
 }
