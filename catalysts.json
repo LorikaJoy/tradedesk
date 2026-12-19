@@ -1,18 +1,60 @@
 {
- "updated": "2026-12-19T13:00:22.194803+00:00",
+ "updated": "2026-12-19T17:30:40.164747+00:00",
  "cards": [
   {
-   "t": "Dropee to Shut Down and Burn Supply",
+   "t": "Binance Launches USDC-Settled Perpetual Futures",
+   "type": "listing",
+   "status": "confirmed_upcoming",
+   "event_date": "2025-12-21",
+   "coins": [
+    "USDC"
+   ],
+   "rel": "direct",
+   "b": "Binance is set to launch four new USDC-settled perpetual futures contracts tied to gold, silver, and chip stocks on December 21.",
+   "per": {
+    "USDC": "Binance is launching new USDC-settled perpetual futures contracts for gold, silver, and stock assets on December 21."
+   },
+   "direction": "positive",
+   "quality": 88,
+   "label": "STRONG CATALYST",
+   "parts": {
+    "credibility": 21,
+    "relevance": 25,
+    "impact": 12,
+    "novelty": 15,
+    "timing": 15
+   },
+   "impact": 9,
+   "s": "building",
+   "c": "high",
+   "sources": [
+    {
+     "name": "Cryptonews.net",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE02ZlM4a1BqN2NPeWdNT2lBMVItYXlhN2t4VkFJeUZ2bGwxZTBRRnNvN3BGR2lYMmh2N2c2Ynd6bXFjVXp1bGJ6SjFxSUFEMjk0LVlpQnBvZw?oc=5"
+    },
+    {
+     "name": "www.tokenpost.com",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1fZ1E2VFgtaDJFN1NQX2EzOTZSRnpxQkIyRm9HeDJCOGkyYmRPV2JvT2hmUDF2VHRJX3NCamJ3YzRtQmw3SHBPUmZPdl84UGlfTTM5TUgxWkc?oc=5"
+    },
+    {
+     "name": "The Block",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNb2pmbENhem1SQ24wTnh6NFJSTUxfWFVJNlV0WURqOGd4QlpQbkVZMjdfZldQbkM2MU1xdnRoaGNPQjIwUUNETVA0bVM2MWVLTEtIZG1SdTBSSzdqLWpzeXVnbnlPNGxwV3p3dk1UZ19mV1NncjNBWk5DRHVOVC1MdTNna2pnS2VtMXlxZF9jSnhiYTRhM0VBcF9vc2pHUy0yTC1JeTVHeDhLWHhNVTFFY0pfQzBvb3hRN2hkNG1B?oc=5"
+    }
+   ],
+   "missing": "The specific tickers of the listed commodities and stocks are not fully detailed in all sources."
+  },
+  {
+   "t": "Dropee Plans Token Burn and Shutdown",
    "type": "burn",
    "status": "confirmed_upcoming",
-   "event_date": "2026-12-31",
+   "event_date": "2025-12-31",
    "coins": [
     "DROPEE"
    ],
    "rel": "direct",
-   "b": "Dropee announced it will shut down on December 31 and plans to burn 45% to 50% of the DROPEE supply.",
+   "b": "Dropee plans to shut down on December 31 and burn 45% to 50% of its total DROPEE supply.",
    "per": {
-    "DROPEE": "Scheduled shutdown and massive token burn on Dec 31."
+    "DROPEE": "The project will shut down and burn 45%-50% of its supply by December 31."
    },
    "direction": "positive",
    "quality": 83,
@@ -33,41 +75,7 @@
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbWdEdml2RWU0ZTNxUEozVTFnT1FGMmZNWS1FcDVid0gwb00zRmlHaC04NlZjMFRuUjNCVkRrcUxWd3V5V1Fwbldwak5SYW9XN1RJRVloNDNlWkVnNHY1UDlCMG9ienhORGVZQ3FUakp4TzFOSGZLNEdHNTdiTUJOWnc1b29JSUtfX1FBQzJVeXRjdlY4YWVBaFZueWd4MU5jcnkzWkE3UzFxQ01tMU9kWkVIdWltZjFORklqY2J0QkRNdU84?oc=5"
     }
    ],
-   "missing": "Exact percentage of the final token burn and post-shutdown token utility, if any."
-  },
-  {
-   "t": "Aave Weighs Treasury Contribution to Clear Kelp Debt",
-   "type": "treasury",
-   "status": "ongoing",
-   "event_date": null,
-   "coins": [
-    "AAVE"
-   ],
-   "rel": "direct",
-   "b": "Aave is considering a $53 million treasury contribution to clear Kelp debt on Ethereum following recent liquidation revenue use.",
-   "per": {
-    "AAVE": "Evaluating a substantial treasury allocation to resolve bad debt."
-   },
-   "direction": "mixed",
-   "quality": 81,
-   "label": "STRONG CATALYST",
-   "parts": {
-    "credibility": 17,
-    "relevance": 25,
-    "impact": 12,
-    "novelty": 15,
-    "timing": 12
-   },
-   "impact": 8,
-   "s": "building",
-   "c": "high",
-   "sources": [
-    {
-     "name": "cointelegraph.com",
-     "url": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    }
-   ],
-   "missing": "Final governance vote outcome and timeline for the Arbitrum shortfall."
+   "missing": "Exact final percentage of the burn and the exact mechanism of shutdown beyond the date."
   },
   {
    "t": "Bittensor Upgrades to Quantum-Resistant Signatures",
@@ -78,9 +86,9 @@
     "TAO"
    ],
    "rel": "direct",
-   "b": "Bittensor upgraded its core infrastructure to post-quantum signatures with an emergency kill switch, without requiring TAO holders to migrate wallets.",
+   "b": "Bittensor has upgraded its validators to post-quantum signatures and incorporated an emergency kill switch that can restrict legacy transfers in under five minutes.",
    "per": {
-    "TAO": "Network upgraded with quantum-resistant signatures."
+    "TAO": "Validators have moved to post-quantum signatures with an emergency switch capability."
    },
    "direction": "positive",
    "quality": 77,
@@ -105,49 +113,7 @@
      "url": "https://www.theblock.co/news/ecosystems/2026-12-18-bittensor-moves-validators-to-post-quantum-signatures-can-activate-emergency-switch-in-under-five-minutes-456121"
     }
    ],
-   "missing": "Long-term performance impact or additional ecosystem adoption details."
-  },
-  {
-   "t": "Binance Launches USDC-Settled TradFi Perpetuals",
-   "type": "listing",
-   "status": "confirmed_upcoming",
-   "event_date": "2026-12-21",
-   "coins": [
-    "USDC"
-   ],
-   "rel": "direct",
-   "b": "Binance is set to launch USDC-settled perpetual futures contracts for gold, silver, and stock assets on December 21.",
-   "per": {
-    "USDC": "Chosen as the settlement asset for new TradFi perpetual futures."
-   },
-   "direction": "positive",
-   "quality": 75,
-   "label": "STRONG CATALYST",
-   "parts": {
-    "credibility": 21,
-    "relevance": 12,
-    "impact": 12,
-    "novelty": 15,
-    "timing": 15
-   },
-   "impact": 8,
-   "s": "building",
-   "c": "high",
-   "sources": [
-    {
-     "name": "Cryptonews.net",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE02ZlM4a1BqN2NPeWdNT2lBMVItYXlhN2t4VkFJeUZ2bGwxZTBRRnNvN3BGR2lYMmh2N2c2Ynd6bXFjVXp1bGJ6SjFxSUFEMjk0LVlpQnBvZw?oc=5"
-    },
-    {
-     "name": "www.tokenpost.com",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1fZ1E2VFgtaDJFN1NQX2EzOTZSRnpxQkIyRm9HeDJCOGkyYmRPV2JvT2hmUDF2VHRJX3NCamJ3YzRtQmw3SHBPUmZPdl84UGlfTTM5TUgxWkc?oc=5"
-    },
-    {
-     "name": "The Block",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNb2pmbENhem1SQ24wTnh6NFJSTUxfWFVJNlV0WURqOGd4QlpQbkVZMjdfZldQbkM2MU1xdnRoaGNPQjIwUUNETVA0bVM2MWVLTEtIZG1SdTBSSzdqLWpzeXVnbnlPNGxwV3p3dk1UZ19mV1NncjNBWk5DRHVOVC1MdTNna2pnS2VtMXlxZF9jSnhiYTRhM0VBcF9vc2pHUy0yTC1JeTVHeDhLWHhNVTFFY0pfQzBvb3hRN2hkNG1B?oc=5"
-    }
-   ],
-   "missing": "Specific list of all stock tickers included beyond broad category mentions."
+   "missing": "Long-term network performance impact."
   }
  ]
 }
