@@ -1,4 +1,123 @@
 {
- "updated": "2026-12-19T20:30:49.635861+00:00",
- "cards": []
+ "updated": "2026-12-19T23:31:36.743724+00:00",
+ "cards": [
+  {
+   "t": "Binance Launches USDC-Settled Perpetuals for Gold, Silver, and Chip Stocks",
+   "type": "listing",
+   "status": "confirmed_upcoming",
+   "event_date": "2025-12-21",
+   "coins": [
+    "USDC"
+   ],
+   "rel": "direct",
+   "b": "Binance is expanding its Circle partnership to launch four new USDC-settled perpetual futures covering gold, silver, and chip stocks on December 21.",
+   "per": {
+    "USDC": "Serves as the settlement asset for the new perpetual contracts launching on Binance."
+   },
+   "direction": "positive",
+   "quality": 88,
+   "label": "STRONG CATALYST",
+   "parts": {
+    "credibility": 21,
+    "relevance": 25,
+    "impact": 12,
+    "novelty": 15,
+    "timing": 15
+   },
+   "impact": 9,
+   "s": "building",
+   "c": "high",
+   "sources": [
+    {
+     "name": "Cryptonews.net",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE02ZlM4a1BqN2NPeWdNT2lBMVItYXlhN2t4VkFJeUZ2bGwxZTBRRnNvN3BGR2lYMmh2N2c2Ynd6bXFjVXp1bGJ6SjFxSUFEMjk0LVlpQnBvZw?oc=5"
+    },
+    {
+     "name": "www.tokenpost.com",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1fZ1E2VFgtaDJFN1NQX2EzOTZSRnpxQkIyRm9HeDJCOGkyYmRPV2JvT2hmUDF2VHRJX3NCamJ3YzRtQmw3SHBPUmZPdl84UGlfTTM5TUgxWkc?oc=5"
+    },
+    {
+     "name": "Altcoin Buzz",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1QMkJ5TFVISWwteUxybUJ2YklDbmVCd00wSUV3SFZ0NmFXUVFRZll5N1hnTmJFM19xRHJtdE5XQTRpem9rT1F6aGR6TktzYlk0NUJJTWVWY1N6N3Nxb1hySGpocVZ4ZWQ1cW1wd1FQMHlld183ak96Qg?oc=5"
+    },
+    {
+     "name": "theblock.co",
+     "url": "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186"
+    }
+   ],
+   "missing": "Specific names of the chip stocks included in the launch."
+  },
+  {
+   "t": "Dropee to Shut Down and Burn Supply",
+   "type": "burn",
+   "status": "confirmed_upcoming",
+   "event_date": "2025-12-31",
+   "coins": [
+    "DROPEE"
+   ],
+   "rel": "direct",
+   "b": "Dropee announced plans to shut down on December 31 and burn 45% to 50% of its total token supply.",
+   "per": {
+    "DROPEE": "Scheduled for a massive supply burn ahead of its project shutdown on Dec 31."
+   },
+   "direction": "mixed",
+   "quality": 83,
+   "label": "STRONG CATALYST",
+   "parts": {
+    "credibility": 8,
+    "relevance": 25,
+    "impact": 20,
+    "novelty": 15,
+    "timing": 15
+   },
+   "impact": 8,
+   "s": "building",
+   "c": "high",
+   "sources": [
+    {
+     "name": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbWdEdml2RWU0ZTNxUEozVTFnT1FGMmZNWS1FcDVid0gwb00zRmlHaC04NlZjMFRuUjNCVkRrcUxWd3V5V1Fwbldwak5SYW9XN1RJRVloNDNlWkVnNHY1UDlCMG9ienhORGVZQ3FUakp4TzFOSGZLNEdHNTdiTUJOWnc1b29JSUtfX1FBQzJVeXRjdlY4YWVBaFZueWd4MU5jcnkzWkE3UzFxQ01tMU9kWkVIdWltZjFORklqY2J0QkRNdU84?oc=5"
+    }
+   ],
+   "missing": "Exact percentage of the burn within the 45%-50% range and details on user migration."
+  },
+  {
+   "t": "Bittensor Upgrades to Post-Quantum Signatures",
+   "type": "mainnet",
+   "status": "completed",
+   "event_date": null,
+   "coins": [
+    "TAO"
+   ],
+   "rel": "direct",
+   "b": "Bittensor has upgraded its network and moved validators to quantum-resistant signatures, implementing an emergency kill switch that can restrict legacy signature transfers within minutes.",
+   "per": {
+    "TAO": "Core network infrastructure secured against quantum threats without requiring holders to migrate wallets."
+   },
+   "direction": "positive",
+   "quality": 77,
+   "label": "COMPLETED CATALYST",
+   "parts": {
+    "credibility": 19,
+    "relevance": 25,
+    "impact": 12,
+    "novelty": 15,
+    "timing": 6
+   },
+   "impact": 8,
+   "s": "fading",
+   "c": "high",
+   "sources": [
+    {
+     "name": "cointelegraph.com",
+     "url": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+     "name": "theblock.co",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-18-bittensor-moves-validators-to-post-quantum-signatures-can-activate-emergency-switch-in-under-five-minutes-456121"
+    }
+   ],
+   "missing": "Long-term governance impacts of the fast-acting emergency switch."
+  }
+ ]
 }
