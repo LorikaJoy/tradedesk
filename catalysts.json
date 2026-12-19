@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-19T01:43:12.430986+00:00",
+ "updated": "2026-12-19T06:59:11.184192+00:00",
  "cards": [
   {
-   "t": "Eigen Labs Proposes Ending Token Inflation and Burning 60 Million Tokens",
-   "type": "burn",
+   "t": "Binance to Launch USDC-Settled TradFi Perpetual Futures",
+   "type": "listing",
    "status": "confirmed_upcoming",
-   "event_date": "2027-02-01",
+   "event_date": "2026-12-21",
    "coins": [
-    "EIGEN"
+    "USDC"
    ],
    "rel": "direct",
-   "b": "Eigen Labs is targeting February 1 to end EIGEN token inflation and plans to burn nearly 60 million tokens as part of a shift in focus toward AI operations.",
+   "b": "Binance is launching USDC-settled perpetual futures for gold, silver, and select stocks on December 21.",
    "per": {
-    "EIGEN": "Ending token inflation and burning ~60M tokens on Feb 1."
+    "USDC": "Used as the settlement currency for new perpetual futures contracts."
    },
    "direction": "positive",
-   "quality": 92,
+   "quality": 88,
    "label": "STRONG CATALYST",
    "parts": {
-    "credibility": 17,
+    "credibility": 21,
     "relevance": 25,
-    "impact": 20,
+    "impact": 12,
     "novelty": 15,
     "timing": 15
    },
@@ -29,37 +29,45 @@
    "c": "high",
    "sources": [
     {
-     "name": "theblock.co",
-     "url": "https://www.theblock.co/news/markets/2026-12-17-eigen-labs-proposes-ending-token-inflation-scaling-back-crypto-operations-focus-on-ai-455974"
+     "name": "Cryptonews.net",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE02ZlM4a1BqN2NPeWdNT2lBMVItYXlhN2t4VkFJeUZ2bGwxZTBRRnNvN3BGR2lYMmh2N2c2Ynd6bXFjVXp1bGJ6SjFxSUFEMjk0LVlpQnBvZw?oc=5"
+    },
+    {
+     "name": "www.tokenpost.com",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1fZ1E2VFgtaDJFN1NQX2EzOTZSRnpxQkIyRm9HeDJCOGkyYmRPV2JvT2hmUDF2VHRJX3NCamJ3YzRtQmw3SHBPUmZPdl84UGlfTTM5TUgxWkc?oc=5"
+    },
+    {
+     "name": "The Block",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNb2pmbENhem1SQ24wTnh6NFJSTUxfWFVJNlV0WURqOGd4QlpQbkVZMjdfZldQbkM2MU1xdnRoaGNPQjIwUUNETVA0bVM2MWVLTEtIZG1SdTBSSzdqLWpzeXVnbnlPNGxwV3p3dk1UZ19mV1NncjNBWk5DRHVOVC1MdTNna2pnS2VtMXlxZF9jSnhiYTRhM0VBcF9vc2pHUy0yTC1JeTVHeDhLWHhNVTFFY0pfQzBvb3hRN2hkNG1B?oc=5"
     }
    ],
-   "missing": "Exact number of tokens to be burned beyond 'nearly 60 million'."
+   "missing": "Exact stock tickers included in the launch."
   },
   {
-   "t": "Bittensor Upgrades to Quantum-Resistant Signatures with Emergency Kill Switch",
+   "t": "Bittensor Upgrades to Quantum-Resistant Signatures",
    "type": "mainnet",
-   "status": "ongoing",
+   "status": "completed",
    "event_date": null,
    "coins": [
     "TAO"
    ],
    "rel": "direct",
-   "b": "Bittensor has upgraded its validators to post-quantum signatures with an emergency kill switch allowing legacy transfers to be restricted within minutes.",
+   "b": "Bittensor has moved its validators to post-quantum signatures and implemented an emergency kill switch mechanism.",
    "per": {
-    "TAO": "Core network infrastructure secured with quantum-resistant signatures."
+    "TAO": "Network upgraded infrastructure to post-quantum signatures without forcing wallet migrations."
    },
    "direction": "positive",
-   "quality": 83,
-   "label": "STRONG CATALYST",
+   "quality": 77,
+   "label": "COMPLETED CATALYST",
    "parts": {
     "credibility": 19,
     "relevance": 25,
     "impact": 12,
     "novelty": 15,
-    "timing": 12
+    "timing": 6
    },
    "impact": 8,
-   "s": "building",
+   "s": "fading",
    "c": "high",
    "sources": [
     {
@@ -71,7 +79,45 @@
      "url": "https://www.theblock.co/news/ecosystems/2026-12-18-bittensor-moves-validators-to-post-quantum-signatures-can-activate-emergency-switch-in-under-five-minutes-456121"
     }
    ],
-   "missing": "Full rollout completion date."
+   "missing": "Exact activation block or deployment timestamp."
+  },
+  {
+   "t": "Brazil's Mercado Bitcoin Reopens Crypto Withdrawals",
+   "type": "other",
+   "status": "completed",
+   "event_date": null,
+   "coins": [
+    "BTC",
+    "ETH",
+    "USDT"
+   ],
+   "rel": "direct",
+   "b": "Mercado Bitcoin has reopened crypto withdrawals six weeks after a security breach, allowing transfers for Bitcoin, Ethereum, and USDT.",
+   "per": {
+    "BTC": "Withdrawals re-enabled on Mercado Bitcoin.",
+    "ETH": "Withdrawals re-enabled on Mercado Bitcoin.",
+    "USDT": "Withdrawals re-enabled on Mercado Bitcoin."
+   },
+   "direction": "positive",
+   "quality": 75,
+   "label": "COMPLETED CATALYST",
+   "parts": {
+    "credibility": 17,
+    "relevance": 25,
+    "impact": 12,
+    "novelty": 15,
+    "timing": 6
+   },
+   "impact": 8,
+   "s": "fading",
+   "c": "high",
+   "sources": [
+    {
+     "name": "decrypt.co",
+     "url": "https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack"
+    }
+   ],
+   "missing": "The exact date the breach occurred."
   }
  ]
 }
