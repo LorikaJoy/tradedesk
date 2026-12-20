@@ -1,43 +1,141 @@
 {
- "updated": "2026-12-20T14:49:53.851556+00:00",
+ "updated": "2026-12-20T18:59:08.949768+00:00",
  "cards": [
   {
-   "t": "Gala Games Suffers Exploit and Unauthorized Mint",
-   "type": "hack",
-   "status": "completed",
-   "event_date": null,
+   "t": "Bybit EU discontinues USDT and trading support",
+   "type": "delisting",
+   "status": "confirmed_upcoming",
+   "event_date": "2027-01-08",
    "coins": [
-    "GALA"
+    "USDT"
    ],
    "rel": "direct",
-   "b": "Gala Games faced an exploit where an owner key minted 3.5 billion GALA tokens, resulting in a $4.5 million drain after an attacker bypassed bridge pause attempts.",
+   "b": "Bybit EU is ending support for USDT trading and facilitating a free swap into USDC.",
    "per": {
-    "GALA": "Hit by an unauthorized mint of 3.5 billion tokens and a $4.5 million exploit."
+    "USDT": "Trading ends January 8, 2027."
    },
    "direction": "negative",
-   "quality": 85,
+   "quality": 75,
    "label": "NEGATIVE CATALYST",
    "parts": {
-    "credibility": 19,
+    "credibility": 8,
     "relevance": 25,
-    "impact": 20,
+    "impact": 12,
     "novelty": 15,
-    "timing": 6
+    "timing": 15
    },
    "impact": 8,
-   "s": "fading",
+   "s": "building",
    "c": "high",
    "sources": [
     {
-     "name": "theblock.co",
-     "url": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215"
-    },
-    {
      "name": "CryptoTicker.io",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOYVNQWEJORVBNSURvb1NiTl9MZEk0dHlUU0FMUkJGMDJ0VFFvYWw0dXNhX1BMWTdkNWFiTnJOcUxUYXJOMGY4ZUdvbnhNQVhuR0kybkREdXRzS2plUWFDYW10TXdzN2tTYVdKYw?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fRjJoa2ZONm85Nkk1NW5hRnVmWlcxdnZFNm1hcTQ0aE5ab0pKTmNMWnJIWmFNcTBzOW41YWlJaDdLT3VsT0dYTGxLaWMtbnhEQ3c4ZlZQMlNDWlR1TFA4RXlEOGdOR0RQNmV6QWhyQXBNT2VWbzhROGNSQQ?oc=5"
     }
    ],
-   "missing": "Full recovery status of the drained funds."
+   "missing": "None"
+  },
+  {
+   "t": "Starknet validator delegation program update",
+   "type": "mainnet",
+   "status": "ongoing",
+   "event_date": null,
+   "coins": [
+    "STRK"
+   ],
+   "rel": "direct",
+   "b": "Starknet has seen recent price gains attributed to updates in its validator delegation program.",
+   "per": {
+    "STRK": "Gained nearly 12% following delegation program news."
+   },
+   "direction": "positive",
+   "quality": 72,
+   "label": "MODERATE CATALYST",
+   "parts": {
+    "credibility": 8,
+    "relevance": 25,
+    "impact": 12,
+    "novelty": 15,
+    "timing": 12
+   },
+   "impact": 7,
+   "s": "building",
+   "c": "medium",
+   "sources": [
+    {
+     "name": "Traders Union",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSnFwVi05RnpZaDVjV2xsX1lMWUtKeHo0eVIxZEhlRVh5bmlJZ0pVUlRLRzFMbV9SSHZIWF8zSGs4cFQ2NVRfVDRzckpXOGNaajBrckhON29xWTVfSm14N0d3RnNxSzdHNTNHRVN5dHk0UHV6M2d4SkttUnZlQ29lY01wMHAxc1pQcHpjZ2ctVC1xS29zTWh5dlMwelRIUVpzZjg3RGFxeHg?oc=5"
+    }
+   ],
+   "missing": "None"
+  },
+  {
+   "t": "Bitwise Italy listing",
+   "type": "listing",
+   "status": "confirmed_upcoming",
+   "event_date": "2027-01-01",
+   "coins": [
+    "BTC"
+   ],
+   "rel": "direct",
+   "b": "Bitwise is scheduled to launch a listing in Italy in January 2027.",
+   "per": {
+    "BTC": "Bitwise Italy listing scheduled for January 2027."
+   },
+   "direction": "positive",
+   "quality": 68,
+   "label": "MODERATE CATALYST",
+   "parts": {
+    "credibility": 8,
+    "relevance": 25,
+    "impact": 5,
+    "novelty": 15,
+    "timing": 15
+   },
+   "impact": 7,
+   "s": "building",
+   "c": "medium",
+   "sources": [
+    {
+     "name": "AD HOC NEWS",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQMEhmcll1Q3pUZXpGcFVseThKTm0wWXkzakh4eVUzR3FkeE9neFpjSGJyMzNRRDdZU0hicmVZS3lrVEQ2VW9fd0Y0X2VtNGwzd1lQQ0Y4TEZaQWtKcGdJaXFUZGNHZlNqX2d4OUlod0ZsbjRWQ3NJNUZOekNXZEw1b0tyQTJPSFlpZi1FRE9nQkhfSUQ5QlRDUTRHSURvLWRLemp1WFJ6aWl0MDRIZzRhTnRYRFJqVDBHY2Z5TUNGOXZPZEZMajZSUGRoZnkxTXdsak1rZnlGdHVxQUNLU0IxbEN4ZnQxZzJNMjFxX0lyNHRIdw?oc=5"
+    }
+   ],
+   "missing": "None"
+  },
+  {
+   "t": "KuCoin EU withdrawal deadline",
+   "type": "other",
+   "status": "confirmed_upcoming",
+   "event_date": "2027-01-07",
+   "coins": [
+    "KCS"
+   ],
+   "rel": "indirect",
+   "b": "KuCoin users in the EU must withdraw their funds by January 7, 2027, following a platform ban.",
+   "per": {
+    "KCS": "Withdrawals must be completed by January 7."
+   },
+   "direction": "negative",
+   "quality": 62,
+   "label": "NEGATIVE CATALYST",
+   "parts": {
+    "credibility": 8,
+    "relevance": 12,
+    "impact": 12,
+    "novelty": 15,
+    "timing": 15
+   },
+   "impact": 6,
+   "s": "building",
+   "c": "medium",
+   "sources": [
+    {
+     "name": "CryptoTicker.io",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1BZ0ZDZHk4cnl1c3Z2b1RiQjdDNzdVYmhuOHRYWTNYUi04R09pVXZINEJsWnBUOVdlNjExTnc3QXJud3JtbXFoR1RYX09nWGY3VWNXNE5rUktMUDlXMWd3VWxKd0dCcnM?oc=5"
+    }
+   ],
+   "missing": "None"
   }
  ]
 }
