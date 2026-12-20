@@ -1,66 +1,72 @@
 {
- "updated": "2026-12-20T02:22:53.402113+00:00",
+ "updated": "2026-12-20T08:32:05.233726+00:00",
  "cards": [
   {
-   "t": "Gala Games Exploited for $4.5 Million",
-   "type": "hack",
-   "status": "ongoing",
+   "t": "Binance Halts KuCoin Transactions Under EU Sanctions",
+   "type": "regulation",
+   "status": "officially_announced",
    "event_date": null,
    "coins": [
-    "GALA",
-    "ETH"
+    "KCS"
    ],
    "rel": "direct",
-   "b": "Gala Games suffered a bridge exploit resulting in the theft of $4.5 million, with stolen funds partially converted and moved through Tornado Cash as ETH.",
+   "b": "Binance has halted KuCoin transactions and restricted transactions with several crypto providers following new EU sanctions on Russia, warning users to withdraw funds by January 7, 2027.",
    "per": {
-    "GALA": "Hit by a bridge exploit resulting in $4.5 million in losses.",
-    "ETH": "Stolen funds from the exploit were converted to ETH and routed to Tornado Cash."
+    "KCS": "KuCoin faces user fund withdrawals and transaction halts in the EU due to sanctions compliance."
    },
    "direction": "negative",
-   "quality": 91,
+   "quality": 96,
+   "label": "NEGATIVE CATALYST",
+   "parts": {
+    "credibility": 21,
+    "relevance": 25,
+    "impact": 20,
+    "novelty": 15,
+    "timing": 15
+   },
+   "impact": 10,
+   "s": "building",
+   "c": "high",
+   "sources": [
+    {
+     "name": "CryptoRank",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZE9QQU9ISVVndk9nWG1iNHpmTy1sdVVjYVNFamRqMGNPNXM2TG9KbUNRR0oyUWdCQnlWUlprWUdOSnFaTFA5MU1xNFcyMThUbzdSUXhDR2dVSV9iSmRvTUFyenoybWxCSktsdXduQkNfY19WeWpXNlNMeUN1WFZCa3pKcU9YWk1SdjhiZWdHLUNPRnhYOG95QVlfejdFNlVsTUR5Z2xodw?oc=5"
+    },
+    {
+     "name": "cointelegraph.com",
+     "url": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+     "name": "Howl.link",
+     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE52NWlmYUhaMGJqNHdoMnlBcHU0V1FhemFlaW9wMXlRVmhXZ0FldjVUbl8yUDlmMlc1YThN?oc=5"
+    },
+    {
+     "name": "CryptoTicker.io",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1BZ0ZDZHk4cnl1c3Z2b1RiQjdDNzdVYmhuOHRYWTNYUi04R09pVXZINEJsWnBUOVdlNjExTnc3QXJud3JtbXFoR1RYX09nWGY3VWNXNE5rUktMUDlXMWd3VWxKd0dCcnM?oc=5"
+    }
+   ],
+   "missing": "The exact total volume of locked assets or full list of affected retail users."
+  },
+  {
+   "t": "Gala Games Bridge Exploit Mints 3.5 Billion GALA",
+   "type": "hack",
+   "status": "confirmed_upcoming",
+   "event_date": null,
+   "coins": [
+    "GALA"
+   ],
+   "rel": "direct",
+   "b": "An attacker exploited the Gala Games bridge, netting $4.5 million and minting 3.5 billion GALA tokens after bypassing bridge pause attempts.",
+   "per": {
+    "GALA": "Tokens experienced massive unauthorized minting and sell pressure from the exploit."
+   },
+   "direction": "negative",
+   "quality": 94,
    "label": "NEGATIVE CATALYST",
    "parts": {
     "credibility": 19,
     "relevance": 25,
     "impact": 20,
-    "novelty": 15,
-    "timing": 12
-   },
-   "impact": 9,
-   "s": "building",
-   "c": "high",
-   "sources": [
-    {
-     "name": "Koin B\u00fclteni",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeUo0R2V0eTZPeTdYSWo5NjY3WmJqWlJFODAtWnRtVENWblRCekYwVVlnUF9BQThBY3FNVU9NNFZWRWhucjlKVFd6M3pYZTRmbWJMaWd0NjRvTTlLNW5UUXFyT1p3NWFRWXhDUjRJZUd6Y2daRTk4NWxWTjdTVGloLXh2TkdzeTRtb2VRRlpEcHpmVXRDQ3FVY1VLbUdzRmZabXlkNzc1VUtNdWwxYlpjZWd3?oc=5"
-    },
-    {
-     "name": "theblock.co",
-     "url": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215"
-    }
-   ],
-   "missing": "Full recovery status of the exploited funds and complete attacker address tracking."
-  },
-  {
-   "t": "Binance Sets Dec. 21 Launch for USDC-Settled Perpetual Futures",
-   "type": "listing",
-   "status": "confirmed_upcoming",
-   "event_date": "2026-12-21",
-   "coins": [
-    "USDC"
-   ],
-   "rel": "direct",
-   "b": "Binance has scheduled a December 21 launch for four new USDC-settled perpetual futures contracts covering traditional assets such as gold and chip stocks in an expansion of its Circle partnership.",
-   "per": {
-    "USDC": "Will be used to settle new perpetual futures contracts on Binance."
-   },
-   "direction": "positive",
-   "quality": 88,
-   "label": "STRONG CATALYST",
-   "parts": {
-    "credibility": 21,
-    "relevance": 25,
-    "impact": 12,
     "novelty": 15,
     "timing": 15
    },
@@ -69,22 +75,18 @@
    "c": "high",
    "sources": [
     {
-     "name": "Cryptonews.net",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE02ZlM4a1BqN2NPeWdNT2lBMVItYXlhN2t4VkFJeUZ2bGwxZTBRRnNvN3BGR2lYMmh2N2c2Ynd6bXFjVXp1bGJ6SjFxSUFEMjk0LVlpQnBvZw?oc=5"
-    },
-    {
-     "name": "www.tokenpost.com",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1fZ1E2VFgtaDJFN1NQX2EzOTZSRnpxQkIyRm9HeDJCOGkyYmRPV2JvT2hmUDF2VHRJX3NCamJ3YzRtQmw3SHBPUmZPdl84UGlfTTM5TUgxWkc?oc=5"
-    },
-    {
      "name": "theblock.co",
-     "url": "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186"
+     "url": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215"
+    },
+    {
+     "name": "CryptoTicker.io",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOYVNQWEJORVBNSURvb1NiTl9MZEk0dHlUU0FMUkJGMDJ0VFFvYWw0dXNhX1BMWTdkNWFiTnJOcUxUYXJOMGY4ZUdvbnhNQVhuR0kybkREdXRzS2plUWFDYW10TXdzN2tTYVdKYw?oc=5"
     }
    ],
-   "missing": "Exact names of all four underlying assets/contracts beyond general asset classes."
+   "missing": "Recovery status of the drained funds and total circulating impact."
   },
   {
-   "t": "Bittensor Upgrades to Quantum-Resistant Signatures",
+   "t": "Bittensor Upgrades to Quantum-Resistant Signatures with Kill Switch",
    "type": "mainnet",
    "status": "completed",
    "event_date": null,
@@ -92,9 +94,9 @@
     "TAO"
    ],
    "rel": "direct",
-   "b": "The decentralized AI network Bittensor has upgraded its core infrastructure with quantum-resistant signatures and an emergency kill switch, without requiring TAO holders to migrate their wallets.",
+   "b": "Bittensor upgraded its decentralized AI network infrastructure with quantum-resistant signatures and an emergency kill switch without requiring user wallet migrations.",
    "per": {
-    "TAO": "Core network infrastructure secured against quantum threats."
+    "TAO": "Core network infrastructure is now secured against quantum threats without requiring user action."
    },
    "direction": "positive",
    "quality": 75,
@@ -115,7 +117,45 @@
      "url": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
    ],
-   "missing": "The exact date of the upgrade activation."
+   "missing": "Technical details on how the kill switch is triggered."
+  },
+  {
+   "t": "Binance Adds USDC-Settled Perpetuals for TradFi Assets",
+   "type": "listing",
+   "status": "officially_announced",
+   "event_date": null,
+   "coins": [
+    "USDC"
+   ],
+   "rel": "direct",
+   "b": "Binance expanded its Circle partnership to launch four new USDC-settled traditional asset perpetuals covering gold, silver, and chip stocks.",
+   "per": {
+    "USDC": "Serves as the settlement asset for Binance's new traditional asset perpetual contracts."
+   },
+   "direction": "positive",
+   "quality": 66,
+   "label": "MODERATE CATALYST",
+   "parts": {
+    "credibility": 19,
+    "relevance": 12,
+    "impact": 5,
+    "novelty": 15,
+    "timing": 15
+   },
+   "impact": 7,
+   "s": "building",
+   "c": "medium",
+   "sources": [
+    {
+     "name": "Altcoin Buzz",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1QMkJ5TFVISWwteUxybUJ2YklDbmVCd00wSUV3SFZ0NmFXUVFRZll5N1hnTmJFM19xRHJtdE5XQTRpem9rT1F6aGR6TktzYlk0NUJJTWVWY1N6N3Nxb1hySGpocVZ4ZWQ1cW1wd1FQMHlld183ak96Qg?oc=5"
+    },
+    {
+     "name": "theblock.co",
+     "url": "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186"
+    }
+   ],
+   "missing": "Specific trading start times and exact ticker symbols for the perpetuals."
   }
  ]
 }
