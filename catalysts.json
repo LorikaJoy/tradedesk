@@ -1,77 +1,31 @@
 {
- "updated": "2026-12-20T08:32:05.233726+00:00",
+ "updated": "2026-12-20T14:49:53.851556+00:00",
  "cards": [
   {
-   "t": "Binance Halts KuCoin Transactions Under EU Sanctions",
-   "type": "regulation",
-   "status": "officially_announced",
-   "event_date": null,
-   "coins": [
-    "KCS"
-   ],
-   "rel": "direct",
-   "b": "Binance has halted KuCoin transactions and restricted transactions with several crypto providers following new EU sanctions on Russia, warning users to withdraw funds by January 7, 2027.",
-   "per": {
-    "KCS": "KuCoin faces user fund withdrawals and transaction halts in the EU due to sanctions compliance."
-   },
-   "direction": "negative",
-   "quality": 96,
-   "label": "NEGATIVE CATALYST",
-   "parts": {
-    "credibility": 21,
-    "relevance": 25,
-    "impact": 20,
-    "novelty": 15,
-    "timing": 15
-   },
-   "impact": 10,
-   "s": "building",
-   "c": "high",
-   "sources": [
-    {
-     "name": "CryptoRank",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZE9QQU9ISVVndk9nWG1iNHpmTy1sdVVjYVNFamRqMGNPNXM2TG9KbUNRR0oyUWdCQnlWUlprWUdOSnFaTFA5MU1xNFcyMThUbzdSUXhDR2dVSV9iSmRvTUFyenoybWxCSktsdXduQkNfY19WeWpXNlNMeUN1WFZCa3pKcU9YWk1SdjhiZWdHLUNPRnhYOG95QVlfejdFNlVsTUR5Z2xodw?oc=5"
-    },
-    {
-     "name": "cointelegraph.com",
-     "url": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-     "name": "Howl.link",
-     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE52NWlmYUhaMGJqNHdoMnlBcHU0V1FhemFlaW9wMXlRVmhXZ0FldjVUbl8yUDlmMlc1YThN?oc=5"
-    },
-    {
-     "name": "CryptoTicker.io",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1BZ0ZDZHk4cnl1c3Z2b1RiQjdDNzdVYmhuOHRYWTNYUi04R09pVXZINEJsWnBUOVdlNjExTnc3QXJud3JtbXFoR1RYX09nWGY3VWNXNE5rUktMUDlXMWd3VWxKd0dCcnM?oc=5"
-    }
-   ],
-   "missing": "The exact total volume of locked assets or full list of affected retail users."
-  },
-  {
-   "t": "Gala Games Bridge Exploit Mints 3.5 Billion GALA",
+   "t": "Gala Games Suffers Exploit and Unauthorized Mint",
    "type": "hack",
-   "status": "confirmed_upcoming",
+   "status": "completed",
    "event_date": null,
    "coins": [
     "GALA"
    ],
    "rel": "direct",
-   "b": "An attacker exploited the Gala Games bridge, netting $4.5 million and minting 3.5 billion GALA tokens after bypassing bridge pause attempts.",
+   "b": "Gala Games faced an exploit where an owner key minted 3.5 billion GALA tokens, resulting in a $4.5 million drain after an attacker bypassed bridge pause attempts.",
    "per": {
-    "GALA": "Tokens experienced massive unauthorized minting and sell pressure from the exploit."
+    "GALA": "Hit by an unauthorized mint of 3.5 billion tokens and a $4.5 million exploit."
    },
    "direction": "negative",
-   "quality": 94,
+   "quality": 85,
    "label": "NEGATIVE CATALYST",
    "parts": {
     "credibility": 19,
     "relevance": 25,
     "impact": 20,
     "novelty": 15,
-    "timing": 15
+    "timing": 6
    },
-   "impact": 9,
-   "s": "building",
+   "impact": 8,
+   "s": "fading",
    "c": "high",
    "sources": [
     {
@@ -83,79 +37,7 @@
      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOYVNQWEJORVBNSURvb1NiTl9MZEk0dHlUU0FMUkJGMDJ0VFFvYWw0dXNhX1BMWTdkNWFiTnJOcUxUYXJOMGY4ZUdvbnhNQVhuR0kybkREdXRzS2plUWFDYW10TXdzN2tTYVdKYw?oc=5"
     }
    ],
-   "missing": "Recovery status of the drained funds and total circulating impact."
-  },
-  {
-   "t": "Bittensor Upgrades to Quantum-Resistant Signatures with Kill Switch",
-   "type": "mainnet",
-   "status": "completed",
-   "event_date": null,
-   "coins": [
-    "TAO"
-   ],
-   "rel": "direct",
-   "b": "Bittensor upgraded its decentralized AI network infrastructure with quantum-resistant signatures and an emergency kill switch without requiring user wallet migrations.",
-   "per": {
-    "TAO": "Core network infrastructure is now secured against quantum threats without requiring user action."
-   },
-   "direction": "positive",
-   "quality": 75,
-   "label": "COMPLETED CATALYST",
-   "parts": {
-    "credibility": 17,
-    "relevance": 25,
-    "impact": 12,
-    "novelty": 15,
-    "timing": 6
-   },
-   "impact": 8,
-   "s": "fading",
-   "c": "high",
-   "sources": [
-    {
-     "name": "cointelegraph.com",
-     "url": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    }
-   ],
-   "missing": "Technical details on how the kill switch is triggered."
-  },
-  {
-   "t": "Binance Adds USDC-Settled Perpetuals for TradFi Assets",
-   "type": "listing",
-   "status": "officially_announced",
-   "event_date": null,
-   "coins": [
-    "USDC"
-   ],
-   "rel": "direct",
-   "b": "Binance expanded its Circle partnership to launch four new USDC-settled traditional asset perpetuals covering gold, silver, and chip stocks.",
-   "per": {
-    "USDC": "Serves as the settlement asset for Binance's new traditional asset perpetual contracts."
-   },
-   "direction": "positive",
-   "quality": 66,
-   "label": "MODERATE CATALYST",
-   "parts": {
-    "credibility": 19,
-    "relevance": 12,
-    "impact": 5,
-    "novelty": 15,
-    "timing": 15
-   },
-   "impact": 7,
-   "s": "building",
-   "c": "medium",
-   "sources": [
-    {
-     "name": "Altcoin Buzz",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1QMkJ5TFVISWwteUxybUJ2YklDbmVCd00wSUV3SFZ0NmFXUVFRZll5N1hnTmJFM19xRHJtdE5XQTRpem9rT1F6aGR6TktzYlk0NUJJTWVWY1N6N3Nxb1hySGpocVZ4ZWQ1cW1wd1FQMHlld183ak96Qg?oc=5"
-    },
-    {
-     "name": "theblock.co",
-     "url": "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186"
-    }
-   ],
-   "missing": "Specific trading start times and exact ticker symbols for the perpetuals."
+   "missing": "Full recovery status of the drained funds."
   }
  ]
 }
