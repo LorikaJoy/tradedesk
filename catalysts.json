@@ -1,22 +1,136 @@
 {
- "updated": "2026-12-20T18:59:08.949768+00:00",
+ "updated": "2026-12-20T22:11:52.484992+00:00",
  "cards": [
   {
-   "t": "Bybit EU discontinues USDT and trading support",
-   "type": "delisting",
-   "status": "confirmed_upcoming",
-   "event_date": "2027-01-08",
+   "t": "Ondo Token Drops Amid Legal Battle Over Firm Control",
+   "type": "other",
+   "status": "ongoing",
+   "event_date": null,
    "coins": [
-    "USDT"
+    "ONDO"
    ],
    "rel": "direct",
-   "b": "Bybit EU is ending support for USDT trading and facilitating a free swap into USDC.",
+   "b": "Ondo's token price dropped significantly as markets reacted to legal disputes and court rulings regarding company control following the late founder's passing.",
    "per": {
-    "USDT": "Trading ends January 8, 2027."
+    "ONDO": "Price fell due to court battles and executive control disputes."
    },
    "direction": "negative",
-   "quality": 75,
+   "quality": 93,
    "label": "NEGATIVE CATALYST",
+   "parts": {
+    "credibility": 21,
+    "relevance": 25,
+    "impact": 20,
+    "novelty": 15,
+    "timing": 12
+   },
+   "impact": 9,
+   "s": "building",
+   "c": "high",
+   "sources": [
+    {
+     "name": "theblock.co",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249"
+    },
+    {
+     "name": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQT0dHLVg1ZFdzZUlFbGtpTHpGRnduVTBjb1YwbUFJcHYwamNnVEhUMTVwWU41SldHVFpLUkxHSXI5YmJHUWhSaUJON0llMzJYaFhvSTVTSmNWQ0pYYVZxdFdreFRncHBDbVJSZktILWRiOTljVHZFaEVIQ2g4OFBBMmRuODVTVGF6Rkl2V1lnRkkzWFRCMVM2am5hSm4zX01XZjlDeGRRb21UWGpzTmozMllSaDVzUnR0Tk1neXF5UkJHR2x5TzZzRFdrZE9aR0lNRUEzY0syc3RzdXFyN0xZRWIxdS1CdE1Zb21rYXd3SnhIUQ?oc=5"
+    },
+    {
+     "name": "Traders Union",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVzhUMDQ3Y3BDVFl0cF9CSWdaTTl5WFlyWWRDdDV5bjYxTEFCcVFEd2lMWU84LVB0UVJzNDJiMTZBSVNIUm5nd1pjcDVSM0I2NXNEWC1zcDljMkJIX2k0MUx5QV83U1NZSGJzNDBHUkt5ZkVYWFJqamk3SjFjVW05VkN3Z01WdERpSVFJSG1vdGp3NWkwaWlIcXZ2Z1RBTXBBdUV6QzNiMkFRUHJiWjFLbg?oc=5"
+    }
+   ],
+   "missing": "Final resolution of the estate and corporate control"
+  },
+  {
+   "t": "Gala Games Suffers Multi-Million Dollar Exploit via Owner Key Mint",
+   "type": "hack",
+   "status": "ongoing",
+   "event_date": null,
+   "coins": [
+    "GALA"
+   ],
+   "rel": "direct",
+   "b": "An attacker utilized an owner key mint to create 3.5 billion unbacked GALA tokens, netting millions in an exploit that bypassed bridge pausing mechanisms.",
+   "per": {
+    "GALA": "Compromised by unauthorized token minting and bridge draining."
+   },
+   "direction": "negative",
+   "quality": 91,
+   "label": "NEGATIVE CATALYST",
+   "parts": {
+    "credibility": 19,
+    "relevance": 25,
+    "impact": 20,
+    "novelty": 15,
+    "timing": 12
+   },
+   "impact": 9,
+   "s": "building",
+   "c": "high",
+   "sources": [
+    {
+     "name": "theblock.co",
+     "url": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215"
+    },
+    {
+     "name": "CryptoTicker.io",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOYVNQWEJORVBNSURvb1NiTl9MZEk0dHlUU0FMUkJGMDJ0VFFvYWw0dXNhX1BMWTdkNWFiTnJOcUxUYXJOMGY4ZUdvbnhNQVhuR0kybkREdXRzS2plUWFDYW10TXdzN2tTYVdKYw?oc=5"
+    }
+   ],
+   "missing": "Total exact funds recovered"
+  },
+  {
+   "t": "Binance to Delist PNUT from Spot Trading",
+   "type": "delisting",
+   "status": "officially_announced",
+   "event_date": null,
+   "coins": [
+    "PNUT"
+   ],
+   "rel": "direct",
+   "b": "Binance has announced plans to pull PNUT from its spot trading platform, which contributed to a 35% drop in the meme coin's price.",
+   "per": {
+    "PNUT": "Facing spot trading removal on Binance, causing negative price impact."
+   },
+   "direction": "negative",
+   "quality": 83,
+   "label": "NEGATIVE CATALYST",
+   "parts": {
+    "credibility": 8,
+    "relevance": 25,
+    "impact": 20,
+    "novelty": 15,
+    "timing": 15
+   },
+   "impact": 8,
+   "s": "building",
+   "c": "high",
+   "sources": [
+    {
+     "name": "BigGo Finance",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5zUHY5NVpmWElzMG1mbWdId0JZSHh4LWJ3SzZRWENTTnQ1MkxORDBqTHFvN3lnSjF4aE55VXBEck9HcGlXc3M1WmtjVjZyMXA2a0tpSnQ5Umd0a1V2UXpfRVpHRG1wU2kzUFU5WklxXzVlQW1EOHc?oc=5"
+    }
+   ],
+   "missing": "Exact delisting timestamp/date"
+  },
+  {
+   "t": "Zcash Holders Approve Emergency Pause Button",
+   "type": "mainnet",
+   "status": "confirmed_upcoming",
+   "event_date": null,
+   "coins": [
+    "ZEC"
+   ],
+   "rel": "direct",
+   "b": "Zcash holders have approved the implementation of an emergency pause button feature for the network.",
+   "per": {
+    "ZEC": "Holders approved an emergency pause button implementation."
+   },
+   "direction": "positive",
+   "quality": 75,
+   "label": "STRONG CATALYST",
    "parts": {
     "credibility": 8,
     "relevance": 25,
@@ -29,113 +143,45 @@
    "c": "high",
    "sources": [
     {
-     "name": "CryptoTicker.io",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fRjJoa2ZONm85Nkk1NW5hRnVmWlcxdnZFNm1hcTQ0aE5ab0pKTmNMWnJIWmFNcTBzOW41YWlJaDdLT3VsT0dYTGxLaWMtbnhEQ3c4ZlZQMlNDWlR1TFA4RXlEOGdOR0RQNmV6QWhyQXBNT2VWbzhROGNSQQ?oc=5"
+     "name": "Coindoo",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1yUm5XT1U2NzhPaDY0VkswUFZKSVpwUzFwQ2theXhUcWVYZ0xqc0gwYTYtQVNYMnVyeTRSLXdCdDNEdG9aazBEbHZzcjVjQmx6YkQyMEZZUWloNnB2X1VxMXZlY28zbkZ0Vnlnb3R0YlBWVzN2c0lZ?oc=5"
     }
    ],
-   "missing": "None"
+   "missing": "Deployment date"
   },
   {
-   "t": "Starknet validator delegation program update",
-   "type": "mainnet",
-   "status": "ongoing",
+   "t": "Doge.gay Bridge Exploited for Two Septillion Fake DOGE",
+   "type": "hack",
+   "status": "completed",
    "event_date": null,
    "coins": [
-    "STRK"
-   ],
-   "rel": "direct",
-   "b": "Starknet has seen recent price gains attributed to updates in its validator delegation program.",
-   "per": {
-    "STRK": "Gained nearly 12% following delegation program news."
-   },
-   "direction": "positive",
-   "quality": 72,
-   "label": "MODERATE CATALYST",
-   "parts": {
-    "credibility": 8,
-    "relevance": 25,
-    "impact": 12,
-    "novelty": 15,
-    "timing": 12
-   },
-   "impact": 7,
-   "s": "building",
-   "c": "medium",
-   "sources": [
-    {
-     "name": "Traders Union",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSnFwVi05RnpZaDVjV2xsX1lMWUtKeHo0eVIxZEhlRVh5bmlJZ0pVUlRLRzFMbV9SSHZIWF8zSGs4cFQ2NVRfVDRzckpXOGNaajBrckhON29xWTVfSm14N0d3RnNxSzdHNTNHRVN5dHk0UHV6M2d4SkttUnZlQ29lY01wMHAxc1pQcHpjZ2ctVC1xS29zTWh5dlMwelRIUVpzZjg3RGFxeHg?oc=5"
-    }
-   ],
-   "missing": "None"
-  },
-  {
-   "t": "Bitwise Italy listing",
-   "type": "listing",
-   "status": "confirmed_upcoming",
-   "event_date": "2027-01-01",
-   "coins": [
-    "BTC"
-   ],
-   "rel": "direct",
-   "b": "Bitwise is scheduled to launch a listing in Italy in January 2027.",
-   "per": {
-    "BTC": "Bitwise Italy listing scheduled for January 2027."
-   },
-   "direction": "positive",
-   "quality": 68,
-   "label": "MODERATE CATALYST",
-   "parts": {
-    "credibility": 8,
-    "relevance": 25,
-    "impact": 5,
-    "novelty": 15,
-    "timing": 15
-   },
-   "impact": 7,
-   "s": "building",
-   "c": "medium",
-   "sources": [
-    {
-     "name": "AD HOC NEWS",
-     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQMEhmcll1Q3pUZXpGcFVseThKTm0wWXkzakh4eVUzR3FkeE9neFpjSGJyMzNRRDdZU0hicmVZS3lrVEQ2VW9fd0Y0X2VtNGwzd1lQQ0Y4TEZaQWtKcGdJaXFUZGNHZlNqX2d4OUlod0ZsbjRWQ3NJNUZOekNXZEw1b0tyQTJPSFlpZi1FRE9nQkhfSUQ5QlRDUTRHSURvLWRLemp1WFJ6aWl0MDRIZzRhTnRYRFJqVDBHY2Z5TUNGOXZPZEZMajZSUGRoZnkxTXdsak1rZnlGdHVxQUNLU0IxbEN4ZnQxZzJNMjFxX0lyNHRIdw?oc=5"
-    }
-   ],
-   "missing": "None"
-  },
-  {
-   "t": "KuCoin EU withdrawal deadline",
-   "type": "other",
-   "status": "confirmed_upcoming",
-   "event_date": "2027-01-07",
-   "coins": [
-    "KCS"
+    "DOGE"
    ],
    "rel": "indirect",
-   "b": "KuCoin users in the EU must withdraw their funds by January 7, 2027, following a platform ban.",
+   "b": "An attacker minted two septillion fake DOGE tokens on the doge.gay bridge and sold them for $5 million in real crypto assets.",
    "per": {
-    "KCS": "Withdrawals must be completed by January 7."
+    "DOGE": "Exposed to severe unbacked token minting via a compromised cross-chain bridge."
    },
    "direction": "negative",
-   "quality": 62,
+   "quality": 70,
    "label": "NEGATIVE CATALYST",
    "parts": {
-    "credibility": 8,
+    "credibility": 17,
     "relevance": 12,
-    "impact": 12,
+    "impact": 20,
     "novelty": 15,
-    "timing": 15
+    "timing": 6
    },
-   "impact": 6,
-   "s": "building",
+   "impact": 7,
+   "s": "fading",
    "c": "medium",
    "sources": [
     {
-     "name": "CryptoTicker.io",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1BZ0ZDZHk4cnl1c3Z2b1RiQjdDNzdVYmhuOHRYWTNYUi04R09pVXZINEJsWnBUOVdlNjExTnc3QXJud3JtbXFoR1RYX09nWGY3VWNXNE5rUktMUDlXMWd3VWxKd0dCcnM?oc=5"
+     "name": "theblock.co",
+     "url": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245"
     }
    ],
-   "missing": "None"
+   "missing": "Full extent of secondary market spread"
   }
  ]
 }
