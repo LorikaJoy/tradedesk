@@ -1,52 +1,8 @@
 {
- "updated": "2026-12-21T17:12:52.531400+00:00",
+ "updated": "2026-12-21T23:34:48.323775+00:00",
  "cards": [
   {
-   "t": "Strategy Buys 1,500 BTC and Conducts Preferred Share Buybacks",
-   "type": "buyback",
-   "status": "completed",
-   "event_date": null,
-   "coins": [
-    "BTC",
-    "STRC"
-   ],
-   "rel": "direct",
-   "b": "Strategy purchased 1,500 BTC for $68.3 million and spent $328.3 million on preferred share buybacks, funded by $630 million of MSTR stock sales.",
-   "per": {
-    "BTC": "Strategy purchased 1,500 BTC, lifting its bitcoin treasury holdings to 855,000.",
-    "STRC": "Strategy spent $328.3 million buying back STRC preferred stock."
-   },
-   "direction": "positive",
-   "quality": 87,
-   "label": "COMPLETED CATALYST",
-   "parts": {
-    "credibility": 21,
-    "relevance": 25,
-    "impact": 20,
-    "novelty": 15,
-    "timing": 6
-   },
-   "impact": 9,
-   "s": "fading",
-   "c": "high",
-   "sources": [
-    {
-     "name": "cointelegraph.com",
-     "url": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-     "name": "decrypt.co",
-     "url": "https://decrypt.co/385569/an-orange-dot-for-christmas-strategy-triples-weekly-bitcoin-buy-with-68-3m-purchase"
-    },
-    {
-     "name": "theblock.co",
-     "url": "https://www.theblock.co/news/markets/2026-12-21-strategy-buys-1500-bitcoin-855000-btc-strive-bitmine-456324"
-    }
-   ],
-   "missing": "Exact dates of the individual purchases within the week are not specified beyond the announcement timing."
-  },
-  {
-   "t": "Attacker Exploits doge.gay Bridge to Mint Fake DOGE and Steal $5 Million",
+   "t": "doge.gay Bridge Exploit",
    "type": "hack",
    "status": "completed",
    "event_date": null,
@@ -54,9 +10,9 @@
     "DOGE"
    ],
    "rel": "direct",
-   "b": "An attacker minted two septillion fake DOGE tokens on the doge.gay bridge and walked off with $5 million after selling them for real crypto.",
+   "b": "An attacker exploited the doge.gay bridge by minting two septillion fake DOGE tokens and walking off with $5 million in stolen funds.",
    "per": {
-    "DOGE": "Two septillion unbacked tokens were minted on a bridge and sold, impacting market stability and security perceptions."
+    "DOGE": "The ecosystem was impacted by an unauthorized mint of two septillion fake tokens on a bridge."
    },
    "direction": "negative",
    "quality": 85,
@@ -81,44 +37,10 @@
      "url": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245"
     }
    ],
-   "missing": "The precise recovery status of the funds and the vulnerability specifics of the bridge contract are unstated."
+   "missing": "Identities of the attacker"
   },
   {
-   "t": "Aptos Community Approves AIP-137 Post-Quantum Signatures",
-   "type": "mainnet",
-   "status": "confirmed_upcoming",
-   "event_date": null,
-   "coins": [
-    "APT"
-   ],
-   "rel": "direct",
-   "b": "The Aptos community approved AIP-137 with 100% support, introducing a hash-based signature scheme for opt-in quantum-safe account authentication.",
-   "per": {
-    "APT": "Users can opt into quantum-safe account authentication while retaining existing wallet addresses."
-   },
-   "direction": "positive",
-   "quality": 84,
-   "label": "STRONG CATALYST",
-   "parts": {
-    "credibility": 17,
-    "relevance": 25,
-    "impact": 12,
-    "novelty": 15,
-    "timing": 15
-   },
-   "impact": 8,
-   "s": "building",
-   "c": "high",
-   "sources": [
-    {
-     "name": "cointelegraph.com",
-     "url": "https://cointelegraph.com/news/aptos-approves-post-quantum-signatures-100-support?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    }
-   ],
-   "missing": "The exact mainnet activation or deployment block number for the upgrade is not specified."
-  },
-  {
-   "t": "TAC Bridge Suffers $4.97 Million Security Breach",
+   "t": "TAC Bridge Exploit",
    "type": "hack",
    "status": "completed",
    "event_date": null,
@@ -126,9 +48,9 @@
     "TAC"
    ],
    "rel": "direct",
-   "b": "The TAC bridge was hit by its third security breach of 2026, resulting in an estimated $4.97 million in digital assets being drained as its token plunged 88%.",
+   "b": "The TAC bridge suffered its third security breach of the year, resulting in an estimated $4.97 million in digital assets being drained and causing the token to plunge 88%.",
    "per": {
-    "TAC": "An estimated $4.97 million was drained from the bridge, causing the token to plunge 88%."
+    "TAC": "Token plunged 88% following a security breach that drained $4.97 million."
    },
    "direction": "negative",
    "quality": 83,
@@ -149,26 +71,28 @@
      "url": "https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
    ],
-   "missing": "The exact time of day of the exploit and the identity of the attacker are not disclosed."
+   "missing": "Attacker wallet addresses or recovery plans"
   },
   {
-   "t": "Ondo Token Drops 14% Following Delaware Court Ruling on Control",
-   "type": "regulation",
+   "t": "Strategy Buys 1,500 BTC",
+   "type": "treasury",
    "status": "completed",
    "event_date": null,
    "coins": [
-    "ONDO"
+    "BTC",
+    "STRC"
    ],
    "rel": "direct",
-   "b": "The price of Ondo's token fell nearly 14% after a Delaware court upheld Kathleen Allman's appointment of herself as Ondo Finance CEO, while Ian De Bode remains acting CEO.",
+   "b": "Strategy purchased 1,500 BTC for $68.3 million and spent $328 million buying back STRC preferred stock, funded by $630 million of MSTR sales, lifting its total bitcoin treasury holdings to 855,000.",
    "per": {
-    "ONDO": "Token price dropped nearly 14% over 24 hours in reaction to the leadership legal battle ruling."
+    "BTC": "Strategy increased its purchases to 1,500 BTC, bringing its total treasury holdings to 855,000 BTC.",
+    "STRC": "Strategy spent $328.3 million on preferred share buybacks."
    },
-   "direction": "negative",
-   "quality": 77,
-   "label": "NEGATIVE CATALYST",
+   "direction": "positive",
+   "quality": 79,
+   "label": "COMPLETED CATALYST",
    "parts": {
-    "credibility": 19,
+    "credibility": 21,
     "relevance": 25,
     "impact": 12,
     "novelty": 15,
@@ -180,14 +104,60 @@
    "sources": [
     {
      "name": "cointelegraph.com",
-     "url": "https://cointelegraph.com/news/ondo-founder-mother-win-battle-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+     "url": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+     "name": "decrypt.co",
+     "url": "https://decrypt.co/385569/an-orange-dot-for-christmas-strategy-triples-weekly-bitcoin-buy-with-68-3m-purchase"
     },
     {
      "name": "theblock.co",
-     "url": "https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249"
+     "url": "https://www.theblock.co/news/markets/2026-12-21-strategy-buys-1500-bitcoin-855000-btc-strive-bitmine-456324"
     }
    ],
-   "missing": "The long-term operational impact on management control between the competing executives remains unresolved."
+   "missing": "Exact purchase dates within the week"
+  },
+  {
+   "t": "Bitmine Reaches 5% Ethereum Supply Goal",
+   "type": "treasury",
+   "status": "completed",
+   "event_date": null,
+   "coins": [
+    "ETH"
+   ],
+   "rel": "direct",
+   "b": "Bitmine extended its continuous buying streak to reach its stated limit of 5% of the total Ethereum supply, holding 6.1 million ETH, and has now halted its regular buys.",
+   "per": {
+    "ETH": "Bitmine's accumulation campaign reached 6.1 million ETH (5% of supply) before it halted regular buys."
+   },
+   "direction": "positive",
+   "quality": 79,
+   "label": "COMPLETED CATALYST",
+   "parts": {
+    "credibility": 21,
+    "relevance": 25,
+    "impact": 12,
+    "novelty": 15,
+    "timing": 6
+   },
+   "impact": 8,
+   "s": "fading",
+   "c": "high",
+   "sources": [
+    {
+     "name": "cointelegraph.com",
+     "url": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+     "name": "decrypt.co",
+     "url": "https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase"
+    },
+    {
+     "name": "theblock.co",
+     "url": "https://www.theblock.co/news/markets/2026-12-21-tom-lees-bitmine-reaches-5-of-ethereum-supply-goal-after-17-months-of-relentless-buying-456310"
+    }
+   ],
+   "missing": "Future plans for the accumulated ETH treasury beyond staking"
   }
  ]
 }
