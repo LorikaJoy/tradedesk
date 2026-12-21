@@ -1,22 +1,24 @@
 {
- "updated": "2026-12-21T07:34:05.244562+00:00",
+ "updated": "2026-12-21T17:12:52.531400+00:00",
  "cards": [
   {
-   "t": "Ondo Finance Token Drops Following Court Ruling on Control Dispute",
-   "type": "other",
+   "t": "Strategy Buys 1,500 BTC and Conducts Preferred Share Buybacks",
+   "type": "buyback",
    "status": "completed",
    "event_date": null,
    "coins": [
-    "ONDO"
+    "BTC",
+    "STRC"
    ],
    "rel": "direct",
-   "b": "The price of Ondo's token fell 14% after a Delaware court ruled in favor of the late founder's mother in a fight for control of the firm.",
+   "b": "Strategy purchased 1,500 BTC for $68.3 million and spent $328.3 million on preferred share buybacks, funded by $630 million of MSTR stock sales.",
    "per": {
-    "ONDO": "Dropped 14% following a Delaware court ruling in the corporate control dispute."
+    "BTC": "Strategy purchased 1,500 BTC, lifting its bitcoin treasury holdings to 855,000.",
+    "STRC": "Strategy spent $328.3 million buying back STRC preferred stock."
    },
-   "direction": "negative",
+   "direction": "positive",
    "quality": 87,
-   "label": "NEGATIVE CATALYST",
+   "label": "COMPLETED CATALYST",
    "parts": {
     "credibility": 21,
     "relevance": 25,
@@ -29,26 +31,22 @@
    "c": "high",
    "sources": [
     {
+     "name": "cointelegraph.com",
+     "url": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+     "name": "decrypt.co",
+     "url": "https://decrypt.co/385569/an-orange-dot-for-christmas-strategy-triples-weekly-bitcoin-buy-with-68-3m-purchase"
+    },
+    {
      "name": "theblock.co",
-     "url": "https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249"
-    },
-    {
-     "name": "WSJ",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVFh3UG9vMThnVUNBNldRd283MFVwR0NacFBrTVUyX0RVazJPYjVOaTRZQ1REa0wxLTNBeUJyTVNRc2RINWN6LXFUdXphUFJrWnhXVjVVNmVMZlI1eFN0VjRfbndzVXZ0SDUtSEUwbVZYM0dGWDBMbzd0SF9wMWpkVkYyUTQybUs4Q0o1MTc1bGRmcDRyNTV0ay1BRXFKS0pQbi1Ra1JOVkdOUkNUNXhxeS1EUQ?oc=5"
-    },
-    {
-     "name": "finance.biggo.com",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBSZU9MaHl0VjFVRklNZ0Z5NXJJN1RBOTY0WVMxZVZrSlQwS1NDaGQ0TkZMTG5PeDRab1BZcDZsdzk2WVhMd051NzlMdXVsQmt3dG9waC1Qc29KNDJKUFBlUFBSNjdWQTc2Wnl4akxKMk9WNzcxZmc?oc=5"
-    },
-    {
-     "name": "Blockhead",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRF9RNVpsUlpaU2dJQ2JPZWtGc2RjQ0M4bUdKa25hZE9FY0p2SVAyQ2ZybGd1OUVtN0o0TFNMbDNQRl9VaE43SWgtLUlLLS11aldpOGN0SURvSEc3emNyQVRUcUZRbndXckRkMXRudGdCRjYzZ25DRnhYMVE1WW15MHI4UVQxNlhwTW5iTXExSUFHX3I3N1lhZw?oc=5"
+     "url": "https://www.theblock.co/news/markets/2026-12-21-strategy-buys-1500-bitcoin-855000-btc-strive-bitmine-456324"
     }
    ],
-   "missing": "Long-term governance structure and leadership plan."
+   "missing": "Exact dates of the individual purchases within the week are not specified beyond the announcement timing."
   },
   {
-   "t": "DOGE Bridge Exploit and Fake Token Minting",
+   "t": "Attacker Exploits doge.gay Bridge to Mint Fake DOGE and Steal $5 Million",
    "type": "hack",
    "status": "completed",
    "event_date": null,
@@ -56,9 +54,9 @@
     "DOGE"
    ],
    "rel": "direct",
-   "b": "An attacker minted two septillion fake DOGE tokens on the doge.gay bridge and stole $5 million in an exploit.",
+   "b": "An attacker minted two septillion fake DOGE tokens on the doge.gay bridge and walked off with $5 million after selling them for real crypto.",
    "per": {
-    "DOGE": "Suffered a major bridge exploit involving unbacked token minting and a $5 million theft."
+    "DOGE": "Two septillion unbacked tokens were minted on a bridge and sold, impacting market stability and security perceptions."
    },
    "direction": "negative",
    "quality": 85,
@@ -83,95 +81,26 @@
      "url": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245"
     }
    ],
-   "missing": "Exact date of the exploit."
+   "missing": "The precise recovery status of the funds and the vulnerability specifics of the bridge contract are unstated."
   },
   {
-   "t": "Upbit Sets BONK Delisting for September",
-   "type": "delisting",
+   "t": "Aptos Community Approves AIP-137 Post-Quantum Signatures",
+   "type": "mainnet",
    "status": "confirmed_upcoming",
-   "event_date": "2026-09-01",
+   "event_date": null,
    "coins": [
-    "BONK"
+    "APT"
    ],
    "rel": "direct",
-   "b": "Upbit has scheduled a delisting for BONK, causing the token to tumble to a near three-year low.",
+   "b": "The Aptos community approved AIP-137 with 100% support, introducing a hash-based signature scheme for opt-in quantum-safe account authentication.",
    "per": {
-    "BONK": "Facing a confirmed upcoming delisting on Upbit."
-   },
-   "direction": "negative",
-   "quality": 83,
-   "label": "NEGATIVE CATALYST",
-   "parts": {
-    "credibility": 8,
-    "relevance": 25,
-    "impact": 20,
-    "novelty": 15,
-    "timing": 15
-   },
-   "impact": 8,
-   "s": "building",
-   "c": "high",
-   "sources": [
-    {
-     "name": "BigGo Finance",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9YSmtSWHdxcEUxd0FRcUY2Ul9UWDE4OXFVVml6LUUxdHdpc2tzbEZPaGNvNGM0eFF6QUZ5ZUdKazgyb1ZqVzA3eG9RbS1UQU83aWhGQ0J2SllJczQ1Vm9Ha0JvR2ZHREdIbkdIVkhHUFMxdjlLbUE?oc=5"
-    }
-   ],
-   "missing": "Exact day in September 2026 for the delisting."
-  },
-  {
-   "t": "Bybit USDT Delisting and USDC Swap Deadline",
-   "type": "delisting",
-   "status": "confirmed_upcoming",
-   "event_date": "2027-01-08",
-   "coins": [
-    "USDT",
-    "USDC"
-   ],
-   "rel": "direct",
-   "b": "Bybit has set a January 8 deadline for a USDT delisting and USDC swap.",
-   "per": {
-    "USDT": "Set for delisting on Bybit with a USDC swap deadline on January 8."
-   },
-   "direction": "negative",
-   "quality": 83,
-   "label": "NEGATIVE CATALYST",
-   "parts": {
-    "credibility": 8,
-    "relevance": 25,
-    "impact": 20,
-    "novelty": 15,
-    "timing": 15
-   },
-   "impact": 8,
-   "s": "building",
-   "c": "high",
-   "sources": [
-    {
-     "name": "CryptoTicker.io",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fRjJoa2ZONm85Nkk1NW5hRnVmWlcxdnZFNm1hcTQ0aE5ab0pKTmNMWnJIWmFNcTBzOW41YWlJaDdLT3VsT0dYTGxLaWMtbnhEQ3c4ZlZQMlNDWlR1TFA4RXlEOGdOR0RQNmV6QWhyQXBNT2VWbzhROGNSQQ?oc=5"
-    }
-   ],
-   "missing": "Specific time of day for the deadline."
-  },
-  {
-   "t": "Bitwise Targets XRP ETP Launch in Italy",
-   "type": "listing",
-   "status": "confirmed_upcoming",
-   "event_date": "2027-01-11",
-   "coins": [
-    "XRP"
-   ],
-   "rel": "direct",
-   "b": "Bitwise has targeted January 11, 2027, for the launch of its XRP ETP aimed at Italian retail investors.",
-   "per": {
-    "XRP": "Targeted for an Italian retail ETP launch by Bitwise on January 11, 2027."
+    "APT": "Users can opt into quantum-safe account authentication while retaining existing wallet addresses."
    },
    "direction": "positive",
-   "quality": 79,
+   "quality": 84,
    "label": "STRONG CATALYST",
    "parts": {
-    "credibility": 12,
+    "credibility": 17,
     "relevance": 25,
     "impact": 12,
     "novelty": 15,
@@ -182,57 +111,83 @@
    "c": "high",
    "sources": [
     {
-     "name": "Pluang",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOHd4NFBpSjVMeC1iWGxVN3N1TExTb0dINWZaUnJlRFltLXdBd1kySjFUbWdOYVotS2ttWVFOaU5rQ2VBU2FKY1JKdzh0S2ZUTUxCSUJ4SFp2VjdSandrMmJidWNoaXY0bkNfLTItR1dxMHpiSEd2VlF4SEgyRlhqemkwMnUySDhQa0taZmxva2N3bjJxaDdtbko4RDM?oc=5"
-    },
-    {
-     "name": "Blockonomi",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUDJzN0JjTnI4TmZnbXpmSHFZSkRrUHpYeHlKSDRkVU5LTzZFajVPdExwQVBKTjNtWVY3NGtrQ2hubW5hQnozVlhfSWdCYWw3VGZsakQydFFfZ0tsdXQ0SWRETmpyX3VjWW5EMHdVNEwtaUhKNXpkMmNpU1RJcXlIa3FPVzRZTnd4ZmdFMkVNZlpFVGJuZDdFOTN6dll0UQ?oc=5"
-    },
-    {
-     "name": "AD HOC NEWS",
-     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQMEhmcll1Q3pUZXpGcFVseThKTm0wWXkzakh4eVUzR3FkeE9neFpjSGJyMzNRRDdZU0hicmVZS3lrVEQ2VW9fd0Y0X2VtNGwzd1lQQ0Y4TEZaQWtKcGdJaXFUZGNHZlNqX2d4OUlod0ZsbjRWQ3NJNUZOekNXZEw1b0tyQTJPSFlpZi1FRE9nQkhfSUQ5QlRDUTRHSURvLWRLemp1WFJ6aWl0MDRIZzRhTnRYRFJqVDBHY2Z5TUNGOXZPZEZMajZSUGRoZnkxTXdsak1rZnlGdHVxQUNLU0IxbEN4ZnQxZzJNMjFxX0lyNHRIdw?oc=5"
+     "name": "cointelegraph.com",
+     "url": "https://cointelegraph.com/news/aptos-approves-post-quantum-signatures-100-support?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
    ],
-   "missing": "Regulatory approval status from Italian authorities."
+   "missing": "The exact mainnet activation or deployment block number for the upgrade is not specified."
   },
   {
-   "t": "Proposed Leveraged Crypto ETFs Scheduled to Take Effect",
-   "type": "etf",
-   "status": "confirmed_upcoming",
-   "event_date": "2026-12-23",
+   "t": "TAC Bridge Suffers $4.97 Million Security Breach",
+   "type": "hack",
+   "status": "completed",
+   "event_date": null,
    "coins": [
-    "XRP"
+    "TAC"
    ],
    "rel": "direct",
-   "b": "Eight proposed leveraged crypto ETFs, including two XRP funds, are scheduled to take effect on December 23, 2026.",
+   "b": "The TAC bridge was hit by its third security breach of 2026, resulting in an estimated $4.97 million in digital assets being drained as its token plunged 88%.",
    "per": {
-    "XRP": "Two leveraged XRP ETFs are scheduled to take effect before Christmas on December 23, 2026."
+    "TAC": "An estimated $4.97 million was drained from the bridge, causing the token to plunge 88%."
    },
-   "direction": "positive",
+   "direction": "negative",
+   "quality": 83,
+   "label": "NEGATIVE CATALYST",
+   "parts": {
+    "credibility": 17,
+    "relevance": 25,
+    "impact": 20,
+    "novelty": 15,
+    "timing": 6
+   },
+   "impact": 8,
+   "s": "fading",
+   "c": "high",
+   "sources": [
+    {
+     "name": "cointelegraph.com",
+     "url": "https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    }
+   ],
+   "missing": "The exact time of day of the exploit and the identity of the attacker are not disclosed."
+  },
+  {
+   "t": "Ondo Token Drops 14% Following Delaware Court Ruling on Control",
+   "type": "regulation",
+   "status": "completed",
+   "event_date": null,
+   "coins": [
+    "ONDO"
+   ],
+   "rel": "direct",
+   "b": "The price of Ondo's token fell nearly 14% after a Delaware court upheld Kathleen Allman's appointment of herself as Ondo Finance CEO, while Ian De Bode remains acting CEO.",
+   "per": {
+    "ONDO": "Token price dropped nearly 14% over 24 hours in reaction to the leadership legal battle ruling."
+   },
+   "direction": "negative",
    "quality": 77,
-   "label": "STRONG CATALYST",
+   "label": "NEGATIVE CATALYST",
    "parts": {
-    "credibility": 10,
+    "credibility": 19,
     "relevance": 25,
     "impact": 12,
     "novelty": 15,
-    "timing": 15
+    "timing": 6
    },
    "impact": 8,
-   "s": "building",
+   "s": "fading",
    "c": "high",
    "sources": [
     {
-     "name": "Coinpaper",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTWRXMkpJUGk0VmhxbjFlQTJ5MHZqSnlBQjdwYjF2YlNUSnZMbE1GM2F0WGFXMW02eTlMdGxDTnZ4M1hud3RwWFJGLW9NUmQwdy1vYXphaEF0ODVTRml5ekRCelUwclJMSmstM3V5N09xbm0tWjdZNXljMURqOGh4cnpFWmR6OVpfSEpnSlVoZ1VkSzBFbU05RkNMSEtGcUstSHc?oc=5"
+     "name": "cointelegraph.com",
+     "url": "https://cointelegraph.com/news/ondo-founder-mother-win-battle-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-     "name": "Pluang",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbzQtVzJhS1U2cU9jWEVpMkNVVjVwa0xDYjhuVWVmUVdDNTQtcDRBUndRcEFiTnJFMFhvc0E0aE4wRFoyYXQwZEt1ZUloelZOWTFaSUZnSEllZnpVajZ0bndhMmZxLUQ5a0lvN3QzQk1CdjdYZk9QOEN3VnEwMU1lUVJWaXVfZS15Znc?oc=5"
+     "name": "theblock.co",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249"
     }
    ],
-   "missing": "Full list of all eight proposed funds."
+   "missing": "The long-term operational impact on management control between the competing executives remains unresolved."
   }
  ]
 }
