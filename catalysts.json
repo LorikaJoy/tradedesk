@@ -1,24 +1,64 @@
 {
- "updated": "2026-12-22T04:13:55.049081+00:00",
+ "updated": "2026-12-22T11:39:08.494774+00:00",
  "cards": [
   {
-   "t": "Doge.gay Bridge Exploit",
+   "t": "Binance Quarterly Futures Listings",
+   "type": "listing",
+   "status": "confirmed_upcoming",
+   "event_date": "2026-12-25",
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "rel": "direct",
+   "b": "Binance is launching new USD-M and COIN-M quarterly delivery contracts scheduled for settlement on December 25, 2026.",
+   "per": {
+    "BTC": "Listing of new quarterly futures contracts.",
+    "ETH": "Listing of new quarterly futures contracts."
+   },
+   "direction": "positive",
+   "quality": 92,
+   "label": "STRONG CATALYST",
+   "parts": {
+    "credibility": 25,
+    "relevance": 25,
+    "impact": 12,
+    "novelty": 15,
+    "timing": 15
+   },
+   "impact": 9,
+   "s": "building",
+   "c": "high",
+   "sources": [
+    {
+     "name": "Binance",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNmhfSFpQOVBMRTUtV01NUjIxeFRmRXB4eV8zcHQtcnRvbEhuOV9yeHR1LVJqV3poY2VXUkJEUGlvb1NFR3otWlU1TUZqOWxSSzJEeng4UUtDQ1dBX3I0S0dKM2hqaTBldGpBQl9XX2NjZlpHU2FqN3BPcjB1R1ZWd0pJVUNUY3FGRy1WZlBuTVA?oc=5"
+    },
+    {
+     "name": "www.tokenpost.com",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92LTVKOTRoTmNiOGYxTHQ5WVh6YjFDN1JCbUNLTURobXhkN0MzcnNRTUh3SXlVb19KWl9BZTJ4UkQyM2NTc0dQSFd6YnRjeHpUYmNJU2tIOHZ1QQ?oc=5"
+    }
+   ],
+   "missing": "None"
+  },
+  {
+   "t": "TAC Bridge Security Breach",
    "type": "hack",
    "status": "completed",
    "event_date": null,
    "coins": [
-    "DOGE"
+    "TAC"
    ],
    "rel": "direct",
-   "b": "An attacker exploited the doge.gay bridge by minting two septillion fake DOGE tokens and stealing approximately $5 million.",
+   "b": "The TAC bridge suffered a security breach resulting in the loss of approximately $4.97 million in digital assets.",
    "per": {
-    "DOGE": "The token faced a severe security breach resulting in the creation of unbacked tokens and stolen funds."
+    "TAC": "Token price plunged 88% following the exploit."
    },
    "direction": "negative",
-   "quality": 85,
+   "quality": 83,
    "label": "NEGATIVE CATALYST",
    "parts": {
-    "credibility": 19,
+    "credibility": 17,
     "relevance": 25,
     "impact": 20,
     "novelty": 15,
@@ -29,37 +69,101 @@
    "c": "high",
    "sources": [
     {
-     "name": "ForkLog",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbjh0UFBZMVRPUHVoZjlXMWVpSmREeTBsOHJuWDVUWjh4MkpxQUYwUXNnbnFIRU52SzVWV0JjTEEzcEJRam83ckJKQXFqd2xYLVhSZmZFYVVzTGFxZ1AyODJocFJIdlVNRG5fUFJ1TkM3UkY4Q0FTMFl1bmoxRGxhb2xFRmlyR0FTelFr?oc=5"
-    },
-    {
-     "name": "theblock.co",
-     "url": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245"
+     "name": "cointelegraph.com",
+     "url": "https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
    ],
-   "missing": "The exact recovery status and future security patches for the bridge."
+   "missing": "None"
   },
   {
-   "t": "Ondo Finance Leadership Dispute and Token Drop",
+   "t": "Aptos Quantum-Safe Upgrade",
+   "type": "mainnet",
+   "status": "officially_announced",
+   "event_date": null,
+   "coins": [
+    "APT"
+   ],
+   "rel": "direct",
+   "b": "The Aptos community has approved AIP-137, enabling optional post-quantum signature schemes for account authentication.",
+   "per": {
+    "APT": "Implementation of quantum-safe authentication standards."
+   },
+   "direction": "positive",
+   "quality": 77,
+   "label": "STRONG CATALYST",
+   "parts": {
+    "credibility": 17,
+    "relevance": 25,
+    "impact": 5,
+    "novelty": 15,
+    "timing": 15
+   },
+   "impact": 8,
+   "s": "building",
+   "c": "high",
+   "sources": [
+    {
+     "name": "cointelegraph.com",
+     "url": "https://cointelegraph.com/news/aptos-approves-post-quantum-signatures-100-support?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    }
+   ],
+   "missing": "Timeline for deployment"
+  },
+  {
+   "t": "Arch Network Token Plan",
    "type": "other",
+   "status": "confirmed_upcoming",
+   "event_date": null,
+   "coins": [
+    "ARCH"
+   ],
+   "rel": "direct",
+   "b": "Following a $35 million acquisition of Velox, Arch Network confirmed plans to launch a proprietary token.",
+   "per": {
+    "ARCH": "Upcoming token launch related to its crypto trading expansion."
+   },
+   "direction": "positive",
+   "quality": 77,
+   "label": "STRONG CATALYST",
+   "parts": {
+    "credibility": 17,
+    "relevance": 25,
+    "impact": 5,
+    "novelty": 15,
+    "timing": 15
+   },
+   "impact": 8,
+   "s": "building",
+   "c": "high",
+   "sources": [
+    {
+     "name": "theblock.co",
+     "url": "https://www.theblock.co/news/deals/2026-12-21-arch-network-acquires-crypto-quant-trading-firm-velox-35-million-deal-valuing-arch-200-million-456339"
+    }
+   ],
+   "missing": "Token launch date"
+  },
+  {
+   "t": "Strategy Increases BTC Purchases",
+   "type": "buyback",
    "status": "ongoing",
    "event_date": null,
    "coins": [
-    "ONDO"
+    "BTC"
    ],
    "rel": "direct",
-   "b": "A Delaware court upheld Kathleen Allman's appointment for control of Ondo Finance, while ONDO token prices dropped roughly 14% following the ruling.",
+   "b": "Strategy has tripled its weekly Bitcoin purchase rate to 1,500 BTC per week while executing $328 million in preferred stock buybacks.",
    "per": {
-    "ONDO": "Market reacted negatively to ongoing corporate and legal disputes regarding firm control."
+    "BTC": "Increased institutional buying pressure."
    },
-   "direction": "negative",
-   "quality": 83,
-   "label": "NEGATIVE CATALYST",
+   "direction": "positive",
+   "quality": 75,
+   "label": "STRONG CATALYST",
    "parts": {
     "credibility": 19,
     "relevance": 25,
     "impact": 12,
-    "novelty": 15,
+    "novelty": 7,
     "timing": 12
    },
    "impact": 8,
@@ -68,56 +172,52 @@
    "sources": [
     {
      "name": "cointelegraph.com",
-     "url": "https://cointelegraph.com/news/ondo-founder-mother-win-battle-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-     "name": "theblock.co",
-     "url": "https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249"
-    }
-   ],
-   "missing": "Final resolution on executive leadership."
-  },
-  {
-   "t": "Strategy Increases Bitcoin Purchases",
-   "type": "buyback",
-   "status": "completed",
-   "event_date": null,
-   "coins": [
-    "BTC"
-   ],
-   "rel": "direct",
-   "b": "Strategy purchased 1,500 BTC for $68.3 million, lifting its total bitcoin treasury holdings to 855,000.",
-   "per": {
-    "BTC": "Continued large-scale accumulation by corporate treasuries supports underlying demand."
-   },
-   "direction": "positive",
-   "quality": 66,
-   "label": "COMPLETED CATALYST",
-   "parts": {
-    "credibility": 21,
-    "relevance": 12,
-    "impact": 12,
-    "novelty": 15,
-    "timing": 6
-   },
-   "impact": 7,
-   "s": "fading",
-   "c": "medium",
-   "sources": [
-    {
-     "name": "cointelegraph.com",
      "url": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
      "name": "decrypt.co",
      "url": "https://decrypt.co/385569/an-orange-dot-for-christmas-strategy-triples-weekly-bitcoin-buy-with-68-3m-purchase"
-    },
-    {
-     "name": "theblock.co",
-     "url": "https://www.theblock.co/news/markets/2026-12-21-strategy-buys-1500-bitcoin-855000-btc-strive-bitmine-456324"
     }
    ],
-   "missing": "Future weekly purchase targets."
+   "missing": "None"
+  },
+  {
+   "t": "Eclipse Network Wind-down",
+   "type": "other",
+   "status": "officially_announced",
+   "event_date": "2027-03-31",
+   "coins": [
+    "ETH"
+   ],
+   "rel": "indirect",
+   "b": "Ethereum Layer-2 project Eclipse will shut down on March 31, 2027, two years after its mainnet launch.",
+   "per": {
+    "ETH": "Users must initiate withdrawals through the bridge by February 15, 2027."
+   },
+   "direction": "negative",
+   "quality": 66,
+   "label": "NEGATIVE CATALYST",
+   "parts": {
+    "credibility": 19,
+    "relevance": 12,
+    "impact": 5,
+    "novelty": 15,
+    "timing": 15
+   },
+   "impact": 7,
+   "s": "building",
+   "c": "medium",
+   "sources": [
+    {
+     "name": "bloomingbit",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1rWURFeWs2SENiSjMwenZRSzhlMFk3aVZUMXNQT0hUTjh2cWpkelZERFFrYVV3TGJoVGtYdXJNWEdDY3oyNWkwSFZEak5VcjJBX09nNA?oc=5"
+    },
+    {
+     "name": "cointelegraph.com",
+     "url": "https://cointelegraph.com/news/eclipse-wind-down-two-years-mainnet-launch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    }
+   ],
+   "missing": "None"
   }
  ]
 }
