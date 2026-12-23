@@ -1,131 +1,43 @@
 {
- "updated": "2026-12-22T23:25:11.563177+00:00",
+ "updated": "2026-12-23T03:28:14.113509+00:00",
  "cards": [
   {
-   "t": "Strategy Triples Weekly Bitcoin Purchases to 1,500 BTC",
-   "type": "treasury",
+   "t": "Binance Margin to Delist INIT",
+   "type": "delisting",
    "status": "confirmed_upcoming",
-   "event_date": null,
+   "event_date": "2026-12-22",
    "coins": [
-    "BTC"
+    "INIT"
    ],
    "rel": "direct",
-   "b": "Strategy increased its weekly Bitcoin acquisitions, purchasing 1,500 BTC for $68.3 million at an average price, lifting its total treasury holdings to 855,000 BTC.",
+   "b": "Binance Margin will delist INIT on December 22, 2026, which preceded a sharp 35% fall in Initia's price.",
    "per": {
-    "BTC": "Increased institutional accumulation by Strategy supports treasury holdings."
-   },
-   "direction": "positive",
-   "quality": 88,
-   "label": "STRONG CATALYST",
-   "parts": {
-    "credibility": 21,
-    "relevance": 25,
-    "impact": 12,
-    "novelty": 15,
-    "timing": 15
-   },
-   "impact": 9,
-   "s": "building",
-   "c": "high",
-   "sources": [
-    {
-     "name": "Blockchainreporter",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPX1NUdUswTHNpTm52ZVlYdVVxSkpQSG1KQ3NfbDRlTXlFTlp3YlVvQ2tCS3RNbXNFeEllSkRpR19WVVRwMk0tbDlRV0x2Z3dxU3JFbzFWNk9sblZ5WWwxUE1Jc25YU3AtRHhxdV83U3M3WXBnQVU3Qm8xOUdsdUlKSQ?oc=5"
-    },
-    {
-     "name": "cointelegraph.com",
-     "url": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-     "name": "theblock.co",
-     "url": "https://www.theblock.co/news/markets/2026-12-21-strategy-buys-1500-bitcoin-855000-btc-strive-bitmine-456324"
-    }
-   ],
-   "missing": "Specific date of purchase settlement"
-  },
-  {
-   "t": "Ethereum Layer-2 Network Eclipse Announces Wind-Down",
-   "type": "mainnet",
-   "status": "confirmed_upcoming",
-   "event_date": "2027-03-31",
-   "coins": [
-    "ETH"
-   ],
-   "rel": "direct",
-   "b": "Ethereum Layer-2 network Eclipse is shutting down two years after its mainnet launch, giving users until February 15 to withdraw funds via its bridge ahead of the final March 31 shutdown.",
-   "per": {
-    "ETH": "Users must bridge funds back to Ethereum before the network shutdown."
+    "INIT": "Binance Margin trading support ends on December 22, 2026."
    },
    "direction": "negative",
-   "quality": 86,
+   "quality": 100,
    "label": "NEGATIVE CATALYST",
    "parts": {
-    "credibility": 19,
+    "credibility": 25,
     "relevance": 25,
-    "impact": 12,
+    "impact": 20,
     "novelty": 15,
     "timing": 15
    },
-   "impact": 9,
+   "impact": 10,
    "s": "building",
    "c": "high",
    "sources": [
     {
-     "name": "bloomingbit",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1rWURFeWs2SENiSjMwenZRSzhlMFk3aVZUMXNQT0hUTjh2cWpkelZERFFrYVV3TGJoVGtYdXJNWEdDY3oyNWkwSFZEak5VcjJBX09nNA?oc=5"
+     "name": "Binance",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUzdUcXQtc29WMUNVZmRhbHk2c2FCcXBfaDZubS01VTVTZnRGZHhib1lYUFN1U3RIRnpLTVl2Skg4Y21qRmEtTW5aS2Zqdk9WWExGM3FQMVZsVmdZdmRndzhjbEZzdXFFRmh6TUFrdkJoRXpNMzFUdlJDRDVPNnFfV0x6TVgtdGxmaGhaWEhpWmI?oc=5"
     },
     {
-     "name": "cointelegraph.com",
-     "url": "https://cointelegraph.com/news/eclipse-wind-down-two-years-mainnet-launch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+     "name": "The Defiant",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTFlEQmFtdFhWdU4waEExWVpWVHZ4TUVlNDh2X0FPVlg1cnNmTzVNRkJwWXVmd3lwMFRPSTZxQWljN0lWLWpfekI1bEdiQXlubkVUUDJ6Mlp5VzhzR0xoRV9xckNwTXpMMi1yai02eC1xVHlzMndiVkMtWHpmNkpuZVZ1QV9aMFJnQ2o2NA?oc=5"
     }
    ],
-   "missing": "Total value locked remaining on the network"
-  },
-  {
-   "t": "Bitmine Reaches Goal of Accumulating 5% of Ethereum Supply",
-   "type": "treasury",
-   "status": "completed",
-   "event_date": null,
-   "coins": [
-    "ETH"
-   ],
-   "rel": "direct",
-   "b": "Bitmine has hit its stated target of accumulating 5% of the total Ethereum supply, holding 6.1 million ETH, and has now halted its regular weekly buying streak.",
-   "per": {
-    "ETH": "Accumulation campaign concluded after reaching 5% supply milestone."
-   },
-   "direction": "mixed",
-   "quality": 79,
-   "label": "COMPLETED CATALYST",
-   "parts": {
-    "credibility": 21,
-    "relevance": 25,
-    "impact": 12,
-    "novelty": 15,
-    "timing": 6
-   },
-   "impact": 8,
-   "s": "fading",
-   "c": "high",
-   "sources": [
-    {
-     "name": "Blockchainreporter",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBUeUVTR3hOR01nNVJzOXVCb0ZtZXpnaGUzTU5OZXJrb1BycEgxbnFfbS1nWEloQ3UxMHFwZUFhc1NyZFJmVGsxNmNETlQ2TWlmZ3pSNDB2d1k0THlsV29oSFdiVkRKZWpYRnByRW5PN2ZvRGdNSHktVg?oc=5"
-    },
-    {
-     "name": "cointelegraph.com",
-     "url": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-     "name": "decrypt.co",
-     "url": "https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase"
-    },
-    {
-     "name": "theblock.co",
-     "url": "https://www.theblock.co/news/markets/2026-12-21-tom-lees-bitmine-reaches-5-of-ethereum-supply-goal-after-17-months-of-relentless-buying-456310"
-    }
-   ],
-   "missing": "Future deployment plans for the accumulated treasury"
+   "missing": "Exact time of the delisting on December 22."
   }
  ]
 }
