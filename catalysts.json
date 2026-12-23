@@ -1,43 +1,211 @@
 {
- "updated": "2026-12-23T03:28:14.113509+00:00",
+ "updated": "2026-12-23T10:41:09.972981+00:00",
  "cards": [
   {
-   "t": "Binance Margin to Delist INIT",
-   "type": "delisting",
-   "status": "confirmed_upcoming",
-   "event_date": "2026-12-22",
+   "t": "Upbit Lists DIA",
+   "type": "listing",
+   "status": "officially_announced",
+   "event_date": null,
    "coins": [
-    "INIT"
+    "DIA"
    ],
    "rel": "direct",
-   "b": "Binance Margin will delist INIT on December 22, 2026, which preceded a sharp 35% fall in Initia's price.",
+   "b": "Upbit has announced the listing of DIA across South Korean Won, Bitcoin, and USDT trading markets, triggering a significant price rally.",
    "per": {
-    "INIT": "Binance Margin trading support ends on December 22, 2026."
+    "DIA": "Listed on Upbit across multiple trading markets, causing a major price increase."
    },
-   "direction": "negative",
-   "quality": 100,
-   "label": "NEGATIVE CATALYST",
+   "direction": "positive",
+   "quality": 87,
+   "label": "STRONG CATALYST",
    "parts": {
-    "credibility": 25,
+    "credibility": 12,
     "relevance": 25,
     "impact": 20,
     "novelty": 15,
     "timing": 15
    },
-   "impact": 10,
+   "impact": 9,
    "s": "building",
    "c": "high",
    "sources": [
     {
-     "name": "Binance",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUzdUcXQtc29WMUNVZmRhbHk2c2FCcXBfaDZubS01VTVTZnRGZHhib1lYUFN1U3RIRnpLTVl2Skg4Y21qRmEtTW5aS2Zqdk9WWExGM3FQMVZsVmdZdmRndzhjbEZzdXFFRmh6TUFrdkJoRXpNMzFUdlJDRDVPNnFfV0x6TVgtdGxmaGhaWEhpWmI?oc=5"
+     "name": "Bitcoin Foundation",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT2gxb05sTHA1TXpWQUJ5NWw2Q0FUMGJOUEZLckxlWnBPOG15OEZSSUxqMS1TUUI5YWR6SVE2Y0ZGcFFKT1lYRTZ2MEsxQzBSaVhkWlV2N1hkSmVSLUhkRmxSUjEtRnFqajNpaUZaS1BwT2czSk5LOTBUclJmMGt2d1VzQzBPTE42UnpSa2FiOHM4WUg0RGdxRmpOc1FIX2VOckhPLWJNZDBWdw?oc=5"
     },
     {
      "name": "The Defiant",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTFlEQmFtdFhWdU4waEExWVpWVHZ4TUVlNDh2X0FPVlg1cnNmTzVNRkJwWXVmd3lwMFRPSTZxQWljN0lWLWpfekI1bEdiQXlubkVUUDJ6Mlp5VzhzR0xoRV9xckNwTXpMMi1yai02eC1xVHlzMndiVkMtWHpmNkpuZVZ1QV9aMFJnQ2o2NA?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbjVadTNFT1dUcm43X0RFdVI3Yk0wdUJZeUhzTFRtNDAyMHRBRGZ5UTBMSXBTWWdHMkZVODBIUWNHWjgzT25EUUF5WWRta040RHBPNElmT3Z3SlRMUUJGaTByUDVKdkVqOUs4OGFNQWdybWRVMy1oNjhSVnVYVERESG9pODFaSUdteGN0Zw?oc=5"
+    },
+    {
+     "name": "Crypto News",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5RaGRKclk5UGhlYkxHeklQdFlSNWhYUlBVT0RfNXUyOWw3d1NMd3g0eUtaTGpvTGh0cW1YVmRUdVN1bjlXb0hPRVliYVFSalZOWVNESGdxN1NuVC1TMTJfejgwS3pkQQ?oc=5"
+    },
+    {
+     "name": "Cryptonews.net",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PajhxUktFa0tGLTBZNVlJYUJjRlIzaEZsRnV2SkI0UTdIeDUteFRiNmQ3RFZPM25PZWlsLVEwWGVQQUlfa0hadGw2dkhCRk9vcW9UbDFYX2hVa3M?oc=5"
     }
    ],
-   "missing": "Exact time of the delisting on December 22."
+   "missing": "Exact trading start time."
+  },
+  {
+   "t": "Bitmax to Sell All Holdings of Bitcoin",
+   "type": "treasury",
+   "status": "officially_announced",
+   "event_date": null,
+   "coins": [
+    "BTC"
+   ],
+   "rel": "direct",
+   "b": "South Korean Bitcoin treasury firm Bitmax plans to sell all 551.5 of its Bitcoin holdings at a loss and convert them into USDT due to short-term market uncertainty.",
+   "per": {
+    "BTC": "Facing potential sell pressure as a corporate holder liquidates its entire treasury."
+   },
+   "direction": "negative",
+   "quality": 81,
+   "label": "NEGATIVE CATALYST",
+   "parts": {
+    "credibility": 19,
+    "relevance": 12,
+    "impact": 20,
+    "novelty": 15,
+    "timing": 15
+   },
+   "impact": 8,
+   "s": "building",
+   "c": "high",
+   "sources": [
+    {
+     "name": "Altcoin Buzz",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPT2RQOTY5RUZyOTdYdWx4UWtyVlhnTC1qakFfdkhqYmlicExfMzlnOVRKanJCc25hek5wQ1hIcmc5Nk9DU2JrUG9MNVJualRyclQ0TnZWSnI0U0JzOEZhS1BtVGdfVkdLS1ZjaXZVV2ZoRmdaSEx5eUU4dGtQV1VFUHVWTzdBX25Qbm1r?oc=5"
+    },
+    {
+     "name": "Altcoin Buzz",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBjejIzaWtReklaZnF4aDgyT0FGRl82VWp6elZHTER6ejI2MjQ3WS1MMFBXY0s5aV9MejVBd0xuVjQwdThIYnRtVUZSSG5lSGVsVlJTalc4aW5DZmxyczI1RURJNEE4Ry1uZ2UzZnBHWXJpVmZiRW5FUHEzeGlyQQ?oc=5"
+    },
+    {
+     "name": "cointelegraph.com",
+     "url": "https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    }
+   ],
+   "missing": "Exact execution date of the sale."
+  },
+  {
+   "t": "Upbit Lists NeoSoul (DNA)",
+   "type": "listing",
+   "status": "confirmed_upcoming",
+   "event_date": null,
+   "coins": [
+    "DNA"
+   ],
+   "rel": "direct",
+   "b": "Upbit plans to list NeoSoul\u2019s DNA token in BTC and USDT markets, with trading scheduled to begin on Wednesday.",
+   "per": {
+    "DNA": "Set for listing on Upbit in BTC and USDT markets."
+   },
+   "direction": "positive",
+   "quality": 79,
+   "label": "STRONG CATALYST",
+   "parts": {
+    "credibility": 12,
+    "relevance": 25,
+    "impact": 12,
+    "novelty": 15,
+    "timing": 15
+   },
+   "impact": 8,
+   "s": "building",
+   "c": "high",
+   "sources": [
+    {
+     "name": "BigGo Finance",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0d05aMC1iNGk1bXg4ZVE2eUZMRDZtV1N1RGFwUjJTbkF5dEd2TnQzLTBka1FSRmN2VjM1QkFkdDZ5Ti1zVEdXbzFtZFk2OUhId1RQQTB4bjhwY1hMUXJyMmVNRWJuRDFGNjFvR2Q2Q0hHYUZmQlE?oc=5"
+    },
+    {
+     "name": "Pluang",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWjZvenJ6M19PbWhvaFE1OENhX2ItUjRjYUdsYlRyOUd1ZUI2bTV5WjcxVVJfR2xIYXpHOXlqcnpUazlfUW9rRjUxMUt1MlhOLTJVTUR5SDdoR080djcyVUpZLUlrQlBlS0poN0xzc2ViZHBaOUNScGxtSzVsdkhZWDRGR2VTSGxUNEE0Qmg5NEdNVFIyWV9mbTRIYlFhcDhaV2Y0?oc=5"
+    },
+    {
+     "name": "bloomingbit",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5XYWw4V01famZWSDlMaWU4RFl3Tkw2dmFBbktEZDZCQThVSDVNb1FxX2Yyb2xsZGNZOThGdFBnLW5NamRtelFHZzJOYkZvN2JCYTc1Yw?oc=5"
+    },
+    {
+     "name": "TOKENPOST",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB6RjVUclZKTmdjNlhwTnZVS3hGXzg4Q3lhVF8xbG9JeTNpVjVFYkFXTFBpV0JUcVJDYjdSamZGcE5qRmpCN0NBa21MRGlWTFNPcVJDeEh6d1M?oc=5"
+    }
+   ],
+   "missing": "Exact time of day for trading launch."
+  },
+  {
+   "t": "Eclipse Layer-2 Shutdown Announcement",
+   "type": "other",
+   "status": "officially_announced",
+   "event_date": "2027-03-31",
+   "coins": [
+    "ETH"
+   ],
+   "rel": "direct",
+   "b": "Ethereum Layer-2 network Eclipse announced it is winding down operations two years after mainnet launch, with a full shutdown scheduled for March 31.",
+   "per": {
+    "ETH": "Users must initiate ETH withdrawals through the bridge before the February 15 deadline ahead of the March shutdown."
+   },
+   "direction": "negative",
+   "quality": 73,
+   "label": "NEGATIVE CATALYST",
+   "parts": {
+    "credibility": 19,
+    "relevance": 12,
+    "impact": 12,
+    "novelty": 15,
+    "timing": 15
+   },
+   "impact": 7,
+   "s": "building",
+   "c": "medium",
+   "sources": [
+    {
+     "name": "bloomingbit",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1rWURFeWs2SENiSjMwenZRSzhlMFk3aVZUMXNQT0hUTjh2cWpkelZERFFrYVV3TGJoVGtYdXJNWEdDY3oyNWkwSFZEak5VcjJBX09nNA?oc=5"
+    },
+    {
+     "name": "cointelegraph.com",
+     "url": "https://cointelegraph.com/news/eclipse-wind-down-two-years-mainnet-launch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    }
+   ],
+   "missing": "Specific block height for final closure."
+  },
+  {
+   "t": "Zcash Foundation Proposes Sapling Withdrawal Halt",
+   "type": "other",
+   "status": "rumored",
+   "event_date": null,
+   "coins": [
+    "ZEC"
+   ],
+   "rel": "direct",
+   "b": "The Zcash Foundation has proposed a temporary withdrawal halt next month for Sapling to counter potential quantum computing threats.",
+   "per": {
+    "ZEC": "Proposed temporary withdrawal halt introduces temporary liquidity friction."
+   },
+   "direction": "negative",
+   "quality": 63,
+   "label": "NEGATIVE CATALYST",
+   "parts": {
+    "credibility": 8,
+    "relevance": 25,
+    "impact": 12,
+    "novelty": 15,
+    "timing": 3
+   },
+   "impact": 6,
+   "s": "building",
+   "c": "medium",
+   "sources": [
+    {
+     "name": "bloomingbit",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBzRE1VSVdNUEFKcENhelFlNk9kbWtaTTZ2Q25aaEdneV9ua1FDcEw4aGh2bzBZMjdkeXJENVVTRHNmbmtSMmZrQmV1OXdXbnhzUkpwZA?oc=5"
+    }
+   ],
+   "missing": "Formal governance approval and exact dates."
   }
  ]
 }
