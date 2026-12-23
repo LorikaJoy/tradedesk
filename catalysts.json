@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-23T10:41:09.972981+00:00",
+ "updated": "2026-12-23T17:34:50.166943+00:00",
  "cards": [
   {
-   "t": "Upbit Lists DIA",
+   "t": "Upbit Lists NeoSoul (DNA)",
    "type": "listing",
-   "status": "officially_announced",
-   "event_date": null,
+   "status": "confirmed_upcoming",
+   "event_date": "2027-01-06",
    "coins": [
-    "DIA"
+    "DNA"
    ],
    "rel": "direct",
-   "b": "Upbit has announced the listing of DIA across South Korean Won, Bitcoin, and USDT trading markets, triggering a significant price rally.",
+   "b": "Upbit has announced plans to list NeoSoul's DNA token in BTC and USDT markets this Wednesday.",
    "per": {
-    "DIA": "Listed on Upbit across multiple trading markets, causing a major price increase."
+    "DNA": "Upcoming listing on Upbit scheduled for mid-week."
    },
    "direction": "positive",
    "quality": 87,
@@ -29,44 +29,40 @@
    "c": "high",
    "sources": [
     {
-     "name": "Bitcoin Foundation",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT2gxb05sTHA1TXpWQUJ5NWw2Q0FUMGJOUEZLckxlWnBPOG15OEZSSUxqMS1TUUI5YWR6SVE2Y0ZGcFFKT1lYRTZ2MEsxQzBSaVhkWlV2N1hkSmVSLUhkRmxSUjEtRnFqajNpaUZaS1BwT2czSk5LOTBUclJmMGt2d1VzQzBPTE42UnpSa2FiOHM4WUg0RGdxRmpOc1FIX2VOckhPLWJNZDBWdw?oc=5"
+     "name": "BigGo Finance",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0d05aMC1iNGk1bXg4ZVE2eUZMRDZtV1N1RGFwUjJTbkF5dEd2TnQzLTBka1FSRmN2VjM1QkFkdDZ5Ti1zVEdXbzFtZFk2OUhId1RQQTB4bjhwY1hMUXJyMmVNRWJuRDFGNjFvR2Q2Q0hHYUZmQlE?oc=5"
     },
     {
-     "name": "The Defiant",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbjVadTNFT1dUcm43X0RFdVI3Yk0wdUJZeUhzTFRtNDAyMHRBRGZ5UTBMSXBTWWdHMkZVODBIUWNHWjgzT25EUUF5WWRta040RHBPNElmT3Z3SlRMUUJGaTByUDVKdkVqOUs4OGFNQWdybWRVMy1oNjhSVnVYVERESG9pODFaSUdteGN0Zw?oc=5"
+     "name": "Pluang",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWjZvenJ6M19PbWhvaFE1OENhX2ItUjRjYUdsYlRyOUd1ZUI2bTV5WjcxVVJfR2xIYXpHOXlqcnpUazlfUW9rRjUxMUt1MlhOLTJVTUR5SDdoR080djcyVUpZLUlrQlBlS0poN0xzc2ViZHBaOUNScGxtSzVsdkhZWDRGR2VTSGxUNEE0Qmg5NEdNVFIyWV9mbTRIYlFhcDhaV2Y0?oc=5"
     },
     {
-     "name": "Crypto News",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5RaGRKclk5UGhlYkxHeklQdFlSNWhYUlBVT0RfNXUyOWw3d1NMd3g0eUtaTGpvTGh0cW1YVmRUdVN1bjlXb0hPRVliYVFSalZOWVNESGdxN1NuVC1TMTJfejgwS3pkQQ?oc=5"
-    },
-    {
-     "name": "Cryptonews.net",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PajhxUktFa0tGLTBZNVlJYUJjRlIzaEZsRnV2SkI0UTdIeDUteFRiNmQ3RFZPM25PZWlsLVEwWGVQQUlfa0hadGw2dkhCRk9vcW9UbDFYX2hVa3M?oc=5"
+     "name": "TOKENPOST",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB6RjVUclZKTmdjNlhwTnZVS3hGXzg4Q3lhVF8xbG9JeTNpVjVFYkFXTFBpV0JUcVJDYjdSamZGcE5qRmpCN0NBa21MRGlWTFNPcVJDeEh6d1M?oc=5"
     }
    ],
-   "missing": "Exact trading start time."
+   "missing": "None"
   },
   {
-   "t": "Bitmax to Sell All Holdings of Bitcoin",
-   "type": "treasury",
-   "status": "officially_announced",
-   "event_date": null,
+   "t": "Stacks Quantum-Resistant Upgrade",
+   "type": "mainnet",
+   "status": "confirmed_upcoming",
+   "event_date": "2027-02-01",
    "coins": [
-    "BTC"
+    "STX"
    ],
    "rel": "direct",
-   "b": "South Korean Bitcoin treasury firm Bitmax plans to sell all 551.5 of its Bitcoin holdings at a loss and convert them into USDT due to short-term market uncertainty.",
+   "b": "Stacks Labs targeted a February mainnet launch for a vault upgrade requiring a second, quantum-resistant signature for withdrawals.",
    "per": {
-    "BTC": "Facing potential sell pressure as a corporate holder liquidates its entire treasury."
+    "STX": "Security upgrade focused on quantum-resistance for user withdrawals."
    },
-   "direction": "negative",
-   "quality": 81,
-   "label": "NEGATIVE CATALYST",
+   "direction": "positive",
+   "quality": 84,
+   "label": "STRONG CATALYST",
    "parts": {
-    "credibility": 19,
-    "relevance": 12,
-    "impact": 20,
+    "credibility": 17,
+    "relevance": 25,
+    "impact": 12,
     "novelty": 15,
     "timing": 15
    },
@@ -75,34 +71,26 @@
    "c": "high",
    "sources": [
     {
-     "name": "Altcoin Buzz",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPT2RQOTY5RUZyOTdYdWx4UWtyVlhnTC1qakFfdkhqYmlicExfMzlnOVRKanJCc25hek5wQ1hIcmc5Nk9DU2JrUG9MNVJualRyclQ0TnZWSnI0U0JzOEZhS1BtVGdfVkdLS1ZjaXZVV2ZoRmdaSEx5eUU4dGtQV1VFUHVWTzdBX25Qbm1r?oc=5"
-    },
-    {
-     "name": "Altcoin Buzz",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBjejIzaWtReklaZnF4aDgyT0FGRl82VWp6elZHTER6ejI2MjQ3WS1MMFBXY0s5aV9MejVBd0xuVjQwdThIYnRtVUZSSG5lSGVsVlJTalc4aW5DZmxyczI1RURJNEE4Ry1uZ2UzZnBHWXJpVmZiRW5FUHEzeGlyQQ?oc=5"
-    },
-    {
      "name": "cointelegraph.com",
-     "url": "https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+     "url": "https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
    ],
-   "missing": "Exact execution date of the sale."
+   "missing": "None"
   },
   {
-   "t": "Upbit Lists NeoSoul (DNA)",
-   "type": "listing",
+   "t": "XRPI ETF Reverse Split",
+   "type": "other",
    "status": "confirmed_upcoming",
-   "event_date": null,
+   "event_date": "2026-12-29",
    "coins": [
-    "DNA"
+    "XRPI"
    ],
    "rel": "direct",
-   "b": "Upbit plans to list NeoSoul\u2019s DNA token in BTC and USDT markets, with trading scheduled to begin on Wednesday.",
+   "b": "The XRP-linked ETF (XRPI) is undergoing a 1-for-10 reverse split following an 82% price decline from its 2025 peak.",
    "per": {
-    "DNA": "Set for listing on Upbit in BTC and USDT markets."
+    "XRPI": "The ETF is consolidating shares to address significant price depreciation."
    },
-   "direction": "positive",
+   "direction": "mixed",
    "quality": 79,
    "label": "STRONG CATALYST",
    "parts": {
@@ -117,95 +105,145 @@
    "c": "high",
    "sources": [
     {
-     "name": "BigGo Finance",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0d05aMC1iNGk1bXg4ZVE2eUZMRDZtV1N1RGFwUjJTbkF5dEd2TnQzLTBka1FSRmN2VjM1QkFkdDZ5Ti1zVEdXbzFtZFk2OUhId1RQQTB4bjhwY1hMUXJyMmVNRWJuRDFGNjFvR2Q2Q0hHYUZmQlE?oc=5"
+     "name": "Bitcoin News",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbnY5Yy1JNEt6enZYcWg1OFZfQzNpUC1fcnlvZkVXYjVfNjE2ckp6cS1CNlByajVOVktCYV9qZ3FkbjJtd2VkYXNQVzZBVGF1ZjM1WHFpMFE4Qkh2U014Q0N0SElITENtSDJJMTFNdHJDMzBwajh0TnV5ZDJUck1QdjhLejNDYk15?oc=5"
     },
     {
      "name": "Pluang",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWjZvenJ6M19PbWhvaFE1OENhX2ItUjRjYUdsYlRyOUd1ZUI2bTV5WjcxVVJfR2xIYXpHOXlqcnpUazlfUW9rRjUxMUt1MlhOLTJVTUR5SDdoR080djcyVUpZLUlrQlBlS0poN0xzc2ViZHBaOUNScGxtSzVsdkhZWDRGR2VTSGxUNEE0Qmg5NEdNVFIyWV9mbTRIYlFhcDhaV2Y0?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbjFXMGxvREo0aTRpQVctNFVieEhPdjVmVloyQkp4c2NBMHc4aXVOYWRxYkZ5X2ZCc2lWdTctRTFFb3FCZjdQYk5sMFVKY1hMb0xPUTNfc0g0NE1kU1o1N21PRE9JdVU2WktxUTlIZ2lSOE1aNUdPdmZJd050VEdLUGlUTU90OE0tSkh4bnFtOGVuUQ?oc=5"
     },
     {
-     "name": "bloomingbit",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5XYWw4V01famZWSDlMaWU4RFl3Tkw2dmFBbktEZDZCQThVSDVNb1FxX2Yyb2xsZGNZOThGdFBnLW5NamRtelFHZzJOYkZvN2JCYTc1Yw?oc=5"
+     "name": "Howl.link",
+     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBhbzRkSDNnRmNHUjlZWDFQNUE4OFJMaEJHUzZMNVNJdGxqS0NLLTZZTWlUOUlnaERmWXJB?oc=5"
     },
     {
-     "name": "TOKENPOST",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB6RjVUclZKTmdjNlhwTnZVS3hGXzg4Q3lhVF8xbG9JeTNpVjVFYkFXTFBpV0JUcVJDYjdSamZGcE5qRmpCN0NBa21MRGlWTFNPcVJDeEh6d1M?oc=5"
+     "name": "Pluang",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTDBDdnBubXNIa3lxRUw4SHJSMVU0NjhfMWRpclFHNWI0U1pXZ21USjcwd3dhRmZaMVVqbS05bVBjUlZyYVhtU3Z2RGVkb3E5N2dmVGxvLUkwcl9HS1IwMnZjaTdsMno0R2l5aENEYmFGWC16ZDBNbTN5aFNyeWJjQngxOWRoWkE3YzB1NGtNU0dZRGRIY1E?oc=5"
     }
    ],
-   "missing": "Exact time of day for trading launch."
+   "missing": "None"
   },
   {
-   "t": "Eclipse Layer-2 Shutdown Announcement",
+   "t": "Upbit Lists DIA",
+   "type": "listing",
+   "status": "completed",
+   "event_date": null,
+   "coins": [
+    "DIA"
+   ],
+   "rel": "direct",
+   "b": "Upbit listed DIA token across Korean Won, Bitcoin, and USDT trading markets, triggering a significant price surge.",
+   "per": {
+    "DIA": "Token price experienced a triple-digit surge following the listing announcement."
+   },
+   "direction": "positive",
+   "quality": 78,
+   "label": "COMPLETED CATALYST",
+   "parts": {
+    "credibility": 12,
+    "relevance": 25,
+    "impact": 20,
+    "novelty": 15,
+    "timing": 6
+   },
+   "impact": 8,
+   "s": "fading",
+   "c": "high",
+   "sources": [
+    {
+     "name": "Bitcoin Foundation",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT2gxb05sTHA1TXpWQUJ5NWw2Q0FUMGJOUEZLckxlWnBPOG15OEZSSUxqMS1TUUI5YWR6SVE2Y0ZGcFFKT1lYRTZ2MEsxQzBSaVhkWlV2N1hkSmVSLUhkRmxSUjEtRnFqajNpaUZaS1BwT2czSk5LOTBUclJmMGt2d1VzQzBPTE42UnpSa2FiOHM4WUg0RGdxRmpOc1FIX2VOckhPLWJNZDBWdw?oc=5"
+    },
+    {
+     "name": "The Defiant",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbjVadTNFT1dUcm43X0RFdVI3Yk0wdUJZeUhzTFRtNDAyMHRBRGZ5UTBMSXBTWWdHMkZVODBIUWNHWjgzT25EUUF5WWRta040RHBPNElmT3Z3SlRMUUJGaTByUDVKdkVqOUs4OGFNQWdybWRVMy1oNjhSVnVYVERESG9pODFaSUdteGN0Zw?oc=5"
+    },
+    {
+     "name": "Crypto News",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5RaGRKclk5UGhlYkxHeklQdFlSNWhYUlBVT0RfNXUyOWw3d1NMd3g0eUtaTGpvTGh0cW1YVmRUdVN1bjlXb0hPRVliYVFSalZOWVNESGdxN1NuVC1TMTJfejgwS3pkQQ?oc=5"
+    },
+    {
+     "name": "BigGo Finance",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zeUJ6LXRpaC11eXhLQnd4OVRYdmJqMzQ4YWx4cHppMmo1dXpDZ2FNSFowRXhTUHl3amVNSUpVVmptNmdwWm15WWFORzgxMTQxZ3lCS3V3RDhXT1MxR2FkMHVTNDVVbWVycmdnMzZhT3NsRS1ISEE?oc=5"
+    }
+   ],
+   "missing": "None"
+  },
+  {
+   "t": "Eclipse Network Shutdown",
    "type": "other",
-   "status": "officially_announced",
+   "status": "confirmed_upcoming",
    "event_date": "2027-03-31",
    "coins": [
     "ETH"
    ],
    "rel": "direct",
-   "b": "Ethereum Layer-2 network Eclipse announced it is winding down operations two years after mainnet launch, with a full shutdown scheduled for March 31.",
+   "b": "Eclipse announced its wind-down with a hard deadline for users to bridge funds by February 15 ahead of a full network shutdown in March.",
    "per": {
-    "ETH": "Users must initiate ETH withdrawals through the bridge before the February 15 deadline ahead of the March shutdown."
+    "ETH": "Users must initiate withdrawals through the bridge before the network closes."
    },
    "direction": "negative",
-   "quality": 73,
+   "quality": 64,
    "label": "NEGATIVE CATALYST",
    "parts": {
-    "credibility": 19,
+    "credibility": 17,
     "relevance": 12,
-    "impact": 12,
+    "impact": 5,
     "novelty": 15,
     "timing": 15
-   },
-   "impact": 7,
-   "s": "building",
-   "c": "medium",
-   "sources": [
-    {
-     "name": "bloomingbit",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1rWURFeWs2SENiSjMwenZRSzhlMFk3aVZUMXNQT0hUTjh2cWpkelZERFFrYVV3TGJoVGtYdXJNWEdDY3oyNWkwSFZEak5VcjJBX09nNA?oc=5"
-    },
-    {
-     "name": "cointelegraph.com",
-     "url": "https://cointelegraph.com/news/eclipse-wind-down-two-years-mainnet-launch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    }
-   ],
-   "missing": "Specific block height for final closure."
-  },
-  {
-   "t": "Zcash Foundation Proposes Sapling Withdrawal Halt",
-   "type": "other",
-   "status": "rumored",
-   "event_date": null,
-   "coins": [
-    "ZEC"
-   ],
-   "rel": "direct",
-   "b": "The Zcash Foundation has proposed a temporary withdrawal halt next month for Sapling to counter potential quantum computing threats.",
-   "per": {
-    "ZEC": "Proposed temporary withdrawal halt introduces temporary liquidity friction."
-   },
-   "direction": "negative",
-   "quality": 63,
-   "label": "NEGATIVE CATALYST",
-   "parts": {
-    "credibility": 8,
-    "relevance": 25,
-    "impact": 12,
-    "novelty": 15,
-    "timing": 3
    },
    "impact": 6,
    "s": "building",
    "c": "medium",
    "sources": [
     {
-     "name": "bloomingbit",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBzRE1VSVdNUEFKcENhelFlNk9kbWtaTTZ2Q25aaEdneV9ua1FDcEw4aGh2bzBZMjdkeXJENVVTRHNmbmtSMmZrQmV1OXdXbnhzUkpwZA?oc=5"
+     "name": "cointelegraph.com",
+     "url": "https://cointelegraph.com/news/eclipse-wind-down-two-years-mainnet-launch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
    ],
-   "missing": "Formal governance approval and exact dates."
+   "missing": "None"
+  },
+  {
+   "t": "Circle Partnership with Variational",
+   "type": "partnership",
+   "status": "completed",
+   "event_date": null,
+   "coins": [
+    "USDC"
+   ],
+   "rel": "direct",
+   "b": "Circle committed $300 million to a strategic partnership with Variational, including a $100 million Series B investment for institutional trading development.",
+   "per": {
+    "USDC": "Investment strengthens infrastructure for institutional derivatives trading."
+   },
+   "direction": "positive",
+   "quality": 64,
+   "label": "COMPLETED CATALYST",
+   "parts": {
+    "credibility": 19,
+    "relevance": 12,
+    "impact": 12,
+    "novelty": 15,
+    "timing": 6
+   },
+   "impact": 6,
+   "s": "fading",
+   "c": "medium",
+   "sources": [
+    {
+     "name": "cointelegraph.com",
+     "url": "https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+     "name": "theblock.co",
+     "url": "https://www.theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto-news-456621"
+    },
+    {
+     "name": "theblock.co",
+     "url": "https://www.theblock.co/news/business/2026-12-22-circle-backs-variational-with-300-million-as-omni-moves-to-arc-456579"
+    }
+   ],
+   "missing": "None"
   }
  ]
 }
