@@ -1,62 +1,74 @@
 {
- "updated": "2026-12-24T02:38:19.582971+00:00",
+ "updated": "2026-12-24T09:22:08.510658+00:00",
  "cards": [
   {
-   "t": "Coinbase Halts Trading in Five Assets",
+   "t": "Binance Extends Monitoring Tag to Eight Tokens",
    "type": "delisting",
-   "status": "confirmed_upcoming",
-   "event_date": "2027-01-22",
+   "status": "officially_announced",
+   "event_date": "2026-12-24",
    "coins": [
-    "BLUR",
-    "DOLO"
+    "BB",
+    "JOE",
+    "MANTRA",
+    "RVN"
    ],
    "rel": "direct",
-   "b": "Coinbase has scheduled trading suspensions for five crypto assets including Blur and Dolomite, taking effect on January 22, 2027, while withdrawals will remain available.",
+   "b": "Binance added eight altcoins to its Monitoring Tag list on December 24, 2026, increasing their delisting risk and causing an immediate downward slide in prices.",
    "per": {
-    "BLUR": "Trading suspension on Coinbase scheduled for Jan 22, 2027.",
-    "DOLO": "Trading suspension on Coinbase scheduled for Jan 22, 2027."
+    "BB": "Placed under Binance monitoring tag, raising delisting concerns.",
+    "JOE": "Placed under Binance monitoring tag, raising delisting concerns.",
+    "MANTRA": "Placed under Binance monitoring tag, raising delisting concerns.",
+    "RVN": "Placed under Binance monitoring tag, raising delisting concerns.",
+    "SAGA": "Placed under Binance monitoring tag, raising delisting concerns.",
+    "STRAX": "Placed under Binance monitoring tag, raising delisting concerns.",
+    "TNSR": "Placed under Binance monitoring tag, raising delisting concerns.",
+    "WAXP": "Placed under Binance monitoring tag, raising delisting concerns."
    },
    "direction": "negative",
-   "quality": 87,
+   "quality": 100,
    "label": "NEGATIVE CATALYST",
    "parts": {
-    "credibility": 12,
+    "credibility": 25,
     "relevance": 25,
     "impact": 20,
     "novelty": 15,
     "timing": 15
    },
-   "impact": 9,
+   "impact": 10,
    "s": "building",
    "c": "high",
    "sources": [
     {
+     "name": "BeInCrypto",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE52UlB1NUJrTEJDRVAtWUFHLTR2UVFWeGpEeVUxZ204ZXdKVEJmc3hid1FtNk5yemRhRXNIOWVnS1l5MVdrbk1VSGc2ZGRxYzBpd2VXeWJUVDRfUDg1RFl1LVpCSk1LX09Tb1JsLS1jU1FEWE55VVR3Yy1nbw?oc=5"
+    },
+    {
      "name": "Crypto News",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Wb1A0VzJ4TnlpeUxQMjBkalZaQ2FiVVc4T0NwTjZqZVBlUU1RdDB6Wnp5SVJLU2d4N2pOV2VtSXRFVmhzRkNPX01VaExkWGZ6QkN3T0R5U1hSNF9aZzhYSzlvOElGc0dWQy1hZUhvU3RoWS1pQS03VmhqUUhSdw?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ENFh2aENTOUl0emw2SjI4aW8tcWVYME5mMk5PZVFJR2prWW45QjlST01VMkViOUx2RzU2NThtc2V2Z3pYTlNROW5KVGZkXzdndkhGWlIxaWR6X0NIWmRVbGpSU1gweGVYRzYwRnlGQmcwd1ZRREJKcA?oc=5"
     },
     {
-     "name": "The Defiant",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPV0VXaGR0N1VheGVsXzZiblRKRUIta0tfdmhJWmFyU3ZxNnhrb0hFcnNoelFpTE1rVjV0ZHdxeDVWZ0tURUNBRlVYSTExWFo2b3JDUkFjcXk1VE51TmRyUnZzWE0zWjNJWnN3eWR6dE8weTBjdkk0TE9fUkhmbmQ4eC1TaVYwdmRiellFcmVLNEdYRVk?oc=5"
+     "name": "grafa.com",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8ydkhYcUszZmQydjlRZHRiMEQtUkNGRjVRaUxUOGM3dUpvOE5QMlpnYWxkNkZHMmhGbDZkdjJNeGlCTUZnc3hFRzFrMzBrRTZnNndfSGVGRlpMN1g4Q21pOFd3ZWd5MHpNaDJWaTZGWXlJVkZ2Zm4zN3JCYXIxbms?oc=5"
     },
     {
-     "name": "Pluang",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPM3lhczZ5YUFWYlZOa0FlTjBZal9JX0diRmM3Q2ZaR0VoeDBXUE91cE1TU0NpYWxvVkY4el9lS2E4Nl9MSi1HUTdzUjJsc2NOWXExdS1LOVQxZWllYXFzUTFUSGE2TkNCTWRGNjYzbDZINjMxNmVXdmRqWGRlV3p5MmhRV2Jjdw?oc=5"
+     "name": "BigGo Finance",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwRDNXT28xSnQ0VzM2Sk4yb0ptbmpyMWlRakRKaFBFNkpYdkc5SzlUbVB4bTMtSXFfc05MWGxrRkw0UFRIUXdBb0NCcVJqQlZ4enU3NmV2N2NwS20tUmhFM2xkdVFoRkVOOGxRajJuekw1c1lsbFE?oc=5"
     }
    ],
-   "missing": "The names of the other three tokens included in the delisting."
+   "missing": "Whether any of these tokens will ultimately be delisted."
   },
   {
-   "t": "Upbit Lists DIA Across Three Trading Markets",
+   "t": "Upbit Lists DIA with Multiple Trading Pairs",
    "type": "listing",
-   "status": "officially_announced",
+   "status": "confirmed_upcoming",
    "event_date": null,
    "coins": [
     "DIA"
    ],
    "rel": "direct",
-   "b": "Upbit has announced and executed the listing of DIA across South Korean Won, Bitcoin, and USDT trading markets, sparking a significant pre-launch and post-announcement rally.",
+   "b": "Upbit has announced the listing of DIA with Korean Won, Bitcoin, and USDT trading pairs, driving a significant pre-launch rally.",
    "per": {
-    "DIA": "Listed on Upbit across KRW, BTC, and USDT pairs, driving a sharp surge in price."
+    "DIA": "Rallied over 175% to 200% following Upbit's listing announcement."
    },
    "direction": "positive",
    "quality": 87,
@@ -73,28 +85,76 @@
    "c": "high",
    "sources": [
     {
+     "name": "FXStreet",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNE56dWllaWVwaF8yWWRoMkNqV3VOUEhUMjB1NkpfcVVad0NtUm5hcGxRdjJTY3BMWTBhMXdqU0R5MmZkZDkwMEtWSUZ5b1M3dFBDX2dQbUp5cTRYWWw5MDRFa1UzbXpJX0R1UVZGUVY4TUZhWGlhLWRuR2trX3c2b25kOXowbEwxREpGVXkyLURRTnFRdjR6Uko3cjh6WFpKb1hpTmNxQmFycUFmWGx3?oc=5"
+    },
+    {
      "name": "The Defiant",
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbjVadTNFT1dUcm43X0RFdVI3Yk0wdUJZeUhzTFRtNDAyMHRBRGZ5UTBMSXBTWWdHMkZVODBIUWNHWjgzT25EUUF5WWRta040RHBPNElmT3Z3SlRMUUJGaTByUDVKdkVqOUs4OGFNQWdybWRVMy1oNjhSVnVYVERESG9pODFaSUdteGN0Zw?oc=5"
     },
     {
-     "name": "Crypto News",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5RaGRKclk5UGhlYkxHeklQdFlSNWhYUlBVT0RfNXUyOWw3d1NMd3g0eUtaTGpvTGh0cW1YVmRUdVN1bjlXb0hPRVliYVFSalZOWVNESGdxN1NuVC1TMTJfejgwS3pkQQ?oc=5"
+     "name": "Bitcoin Foundation",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT2gxb05sTHA1TXpWQUJ5NWw2Q0FUMGJOUEZLckxlWnBPOG15OEZSSUxqMS1TUUI5YWR6SVE2Y0ZGcFFKT1lYRTZ2MEsxQzBSaVhkWlV2N1hkSmVSLUhkRmxSUjEtRnFqajNpaUZaS1BwT2czSk5LOTBUclJmMGt2d1VzQzBPTE42UnpSa2FiOHM4WUg0RGdxRmpOc1FIX2VOckhPLWJNZDBWdw?oc=5"
     },
     {
      "name": "BigGo Finance",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0d05aMC1iNGk1bXg4ZVE2eUZMRDZtV1N1RGFwUjJTbkF5dEd2TnQzLTBka1FSRmN2VjM1QkFkdDZ5Ti1zVEdXbzFtZFk2OUhId1RQQTB4bjhwY1hMUXJyMmVNRWJuRDFGNjFvR2Q2Q0hHYUZmQlE?oc=5"
-    },
-    {
-     "name": "Pluang",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZlJMQ0JjbklmeDFyamFHeVoyUzJFNVo2NG9BdHo2OThzNUxtRGU1OEVsR3R4T1NoTTBlV0ZLYzROSzdQQ2dJLTFETW1Ua1RTaUREd09nRW9zWS1TVXJOU2szRlI4ZHJZUkxYNEQ5WVJfeXRDbl9rcEVnZEs2bkh0c2lMQ3ZUUQ?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zeUJ6LXRpaC11eXhLQnd4OVRYdmJqMzQ4YWx4cHppMmo1dXpDZ2FNSFowRXhTUHl3amVNSUpVVmptNmdwWm15WWFORzgxMTQxZ3lCS3V3RDhXT1MxR2FkMHVTNDVVbWVycmdnMzZhT3NsRS1ISEE?oc=5"
     }
    ],
-   "missing": "Exact hour of the listing."
+   "missing": "Exact listing time and date."
+  },
+  {
+   "t": "Coinbase Schedules Trading Suspensions for Five Tokens",
+   "type": "delisting",
+   "status": "confirmed_upcoming",
+   "event_date": "2027-01-22",
+   "coins": [
+    "BLUR",
+    "DOLO"
+   ],
+   "rel": "direct",
+   "b": "Coinbase announced plans to suspend trading in Blur, Dolomite, and three other tokens on January 22, 2027, with withdrawals remaining open.",
+   "per": {
+    "BLUR": "Scheduled for trading suspension on Coinbase on January 22, 2027.",
+    "DOLO": "Scheduled for trading suspension on Coinbase on January 22, 2027."
+   },
+   "direction": "negative",
+   "quality": 87,
+   "label": "NEGATIVE CATALYST",
+   "parts": {
+    "credibility": 12,
+    "relevance": 25,
+    "impact": 20,
+    "novelty": 15,
+    "timing": 15
+   },
+   "impact": 9,
+   "s": "building",
+   "c": "high",
+   "sources": [
+    {
+     "name": "CryptoPotato",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSERTX3lLTkxzZldfMmNsVHZJak1LeG9uMWktazE4TFZuc3F5RUFPSmFWVUZ3bWRIVmtPVEk1aWpDZGJjTjU1YzN0VThUSS1GTTNPWkFOT2hFbUhfYWpveGF1RlEwWUxudkFBMmVxTlU0Z2RNNmRWTUU2M1dnUU53V25kZ2draUEtZEY2aGhnX3NuNHgxbXFWSUFNWUdMdmJoUzNsU1hYc0M1WXByOFZNS1lZaGg?oc=5"
+    },
+    {
+     "name": "Crypto News",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Wb1A0VzJ4TnlpeUxQMjBkalZaQ2FiVVc4T0NwTjZqZVBlUU1RdDB6Wnp5SVJLU2d4N2pOV2VtSXRFVmhzRkNPX01VaExkWGZ6QkN3T0R5U1hSNF9aZzhYSzlvOElGc0dWQy1hZUhvU3RoWS1pQS03VmhqUUhSdw?oc=5"
+    },
+    {
+     "name": "PrimeXBT",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWkxPT0pIeTBuOS1RTDJEYkNtWVlKY2lGRkdZLUhZdEdxamFZc25TeDFQeE1LaVJ2SEFYQzc5a0NBdUlmclN1QnNieU9TcENjTThkOVpOY0d4al8xN0d3WEpQektKSUVuYVVnS1BEcEJrRWpKaG14OXVBbFVlLVpTcUptNjRkb1lPMFJ6NzFQSDBNcGVoWGJ6a0ZZc1VXbFQyM2JGRlhCZw?oc=5"
+    },
+    {
+     "name": "The Defiant",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPV0VXaGR0N1VheGVsXzZiblRKRUIta0tfdmhJWmFyU3ZxNnhrb0hFcnNoelFpTE1rVjV0ZHdxeDVWZ0tURUNBRlVYSTExWFo2b3JDUkFjcXk1VE51TmRyUnZzWE0zWjNJWnN3eWR6dE8weTBjdkk0TE9fUkhmbmQ4eC1TaVYwdmRiellFcmVLNEdYRVk?oc=5"
+    }
+   ],
+   "missing": "The exact tickers of the other three tokens included in the suspension."
   },
   {
    "t": "Binance Ends Spot Trading for GLMR, MOVR, GNS, and HEI",
    "type": "delisting",
-   "status": "confirmed_upcoming",
+   "status": "officially_announced",
    "event_date": "2027-02-21",
    "coins": [
     "GLMR",
@@ -103,10 +163,12 @@
     "HEI"
    ],
    "rel": "direct",
-   "b": "Binance is ending spot trading for GLMR, MOVR, GNS, and HEI, with user withdrawals remaining open until February 21.",
+   "b": "Binance has ended spot trading for GLMR, MOVR, GNS, and HEI, with user withdrawals remaining open until February 21.",
    "per": {
-    "GLMR": "Spot trading ending on Binance, withdrawals open until Feb 21.",
-    "MOVR": "Spot trading ending on Binance, withdrawals open until Feb 21."
+    "GLMR": "Spot trading ended on Binance, withdrawals open until Feb 21.",
+    "MOVR": "Spot trading ended on Binance, withdrawals open until Feb 21.",
+    "GNS": "Spot trading ended on Binance, withdrawals open until Feb 21.",
+    "HEI": "Spot trading ended on Binance, withdrawals open until Feb 21."
    },
    "direction": "negative",
    "quality": 83,
@@ -127,24 +189,24 @@
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSmptTGIzX2V5dEJaUUF0R2FUR1M1blhENVV3dnYySmxDMFRZaU5ibmZ0T2VEaGlrYlduNnlQU1J5QTV3OTMzYlNOWm9OeEUyTnVNb0ZBdUs4dkN4MXBzN1FpQUhLMzNZWFBUbjd0TTBscnVFVXdybnY1TEVYZGJ6UFdVVExUYkVJNXZLMHk1Qnh0aFQtanM1czZBVkxuLVVpcDlYdDdWVTZ2TkFiejE4eQ?oc=5"
     }
    ],
-   "missing": "The exact time withdrawals close on February 21."
+   "missing": "Exact time withdrawals close on February 21."
   },
   {
-   "t": "Upbit Schedules NeoSoul Token Listing",
-   "type": "listing",
+   "t": "XRP ETF Plans 1-for-10 Reverse Split",
+   "type": "etf",
    "status": "confirmed_upcoming",
-   "event_date": null,
+   "event_date": "2026-12-29",
    "coins": [
-    "DNA"
+    "XRP"
    ],
    "rel": "direct",
-   "b": "Upbit announced plans to add trading support for NeoSoul's DNA token across Bitcoin and USDT markets on Wednesday.",
+   "b": "The XRPI XRP ETF is planning a 1-for-10 reverse split on December 29, 2026, following a steep decline from its previous peak.",
    "per": {
-    "DNA": "Scheduled for listing on Upbit in BTC and USDT markets."
+    "XRP": "Underlying asset affected by ETF structural adjustments and poor performance."
    },
-   "direction": "positive",
+   "direction": "negative",
    "quality": 79,
-   "label": "STRONG CATALYST",
+   "label": "NEGATIVE CATALYST",
    "parts": {
     "credibility": 12,
     "relevance": 25,
@@ -157,69 +219,67 @@
    "c": "high",
    "sources": [
     {
-     "name": "BigGo Finance",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0d05aMC1iNGk1bXg4ZVE2eUZMRDZtV1N1RGFwUjJTbkF5dEd2TnQzLTBka1FSRmN2VjM1QkFkdDZ5Ti1zVEdXbzFtZFk2OUhId1RQQTB4bjhwY1hMUXJyMmVNRWJuRDFGNjFvR2Q2Q0hHYUZmQlE?oc=5"
-    },
-    {
-     "name": "bloomingbit",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5XYWw4V01famZWSDlMaWU4RFl3Tkw2dmFBbktEZDZCQThVSDVNb1FxX2Yyb2xsZGNZOThGdFBnLW5NamRtelFHZzJOYkZvN2JCYTc1Yw?oc=5"
-    },
-    {
-     "name": "Pluang",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWjZvenJ6M19PbWhvaFE1OENhX2ItUjRjYUdsYlRyOUd1ZUI2bTV5WjcxVVJfR2xIYXpHOXlqcnpUazlfUW9rRjUxMUt1MlhOLTJVTUR5SDdoR080djcyVUpZLUlrQlBlS0poN0xzc2ViZHBaOUNScGxtSzVsdkhZWDRGR2VTSGxUNEE0Qmg5NEdNVFIyWV9mbTRIYlFhcDhaV2Y0?oc=5"
-    },
-    {
-     "name": "TOKENPOST",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB6RjVUclZKTmdjNlhwTnZVS3hGXzg4Q3lhVF8xbG9JeTNpVjVFYkFXTFBpV0JUcVJDYjdSamZGcE5qRmpCN0NBa21MRGlWTFNPcVJDeEh6d1M?oc=5"
-    }
-   ],
-   "missing": "The specific calendar date for Wednesday's listing."
-  },
-  {
-   "t": "XRPI ETF Confirms 1-for-10 Reverse Split",
-   "type": "other",
-   "status": "confirmed_upcoming",
-   "event_date": "2025-12-29",
-   "coins": [
-    "XRP"
-   ],
-   "rel": "indirect",
-   "b": "The XRP-linked ETF XRPI has confirmed plans for a 1-for-10 reverse split on December 29 following steep declines from its peak.",
-   "per": {
-    "XRP": "Underlying asset affected by ETF structure changes and reverse split plans."
-   },
-   "direction": "negative",
-   "quality": 66,
-   "label": "NEGATIVE CATALYST",
-   "parts": {
-    "credibility": 12,
-    "relevance": 12,
-    "impact": 12,
-    "novelty": 15,
-    "timing": 15
-   },
-   "impact": 7,
-   "s": "building",
-   "c": "medium",
-   "sources": [
-    {
-     "name": "Coinpaper",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdzBJSzgydFl0ODRzUTdMdjFNN1BsUjBQU01wcmY5dDVzdDNielE2ZjNGNlVLX2hNcXFCMTZrYTJNZDJ4Q3lmVVVOVTAwU3dleHhkWl81cjFTamZEbFA2R0hjR2U2cHlfWVB0U3F3c1FCdEV1QjRjRDItQlpkLTVMOVNhM2lmTUJNemJuSTVFanFobktC?oc=5"
+     "name": "CryptoRank",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOM2lSNE94bTRoU1Z2bkRUTmxJT1ctQkNqSjhwdkdhcVV3c3ltNFU5bGUxSlFXTWNPamozakRXbE5ZbmNPU29KTXRfZVNKSWFwZHBjMmUybnNMd2RDNGVkVGs5T3pCbWdqc2FGTkRWbXE4eXk3bW9DZVRPTTE3NlVpYVo2aUEtTncwYU8xWGI5X1F5c3dHRnZJQUw1NVZlYlZNbEE?oc=5"
     },
     {
      "name": "Pluang",
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbjFXMGxvREo0aTRpQVctNFVieEhPdjVmVloyQkp4c2NBMHc4aXVOYWRxYkZ5X2ZCc2lWdTctRTFFb3FCZjdQYk5sMFVKY1hMb0xPUTNfc0g0NE1kU1o1N21PRE9JdVU2WktxUTlIZ2lSOE1aNUdPdmZJd050VEdLUGlUTU90OE0tSkh4bnFtOGVuUQ?oc=5"
     },
     {
-     "name": "Howl.link",
-     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBhbzRkSDNnRmNHUjlZWDFQNUE4OFJMaEJHUzZMNVNJdGxqS0NLLTZZTWlUOUlnaERmWXJB?oc=5"
-    },
-    {
-     "name": "CoinGabbar",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQ0RsbExmTkFsOElFb1lRcDFxbXNpWGF4M1M2bXZBMVdPLTZKRGJCakxkWGlMcUk4bHE5WVFmcEJRMGl6WXFRME9WT2E2RmtPVzh1Ty15cWpTbVVNUEZhdHRhVHBVbnlkWjExTWgweTBHR0lRa0tfcGpIVnA4eFFSb0dUOUVHOEU?oc=5"
+     "name": "Bitcoin News",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbnY5Yy1JNEt6enZYcWg1OFZfQzNpUC1fcnlvZkVXYjVfNjE2ckp6cS1CNlByajVOVktCYV9qZ3FkbjJtd2VkYXNQVzZBVGF1ZjM1WHFpMFE4Qkh2U014Q0N0SElITENtSDJJMTFNdHJDMzBwajh0TnV5ZDJUck1QdjhLejNDYk15?oc=5"
     }
    ],
-   "missing": "Exact implementation details beyond the split ratio and date."
+   "missing": "Final market impact of the reverse split execution."
+  },
+  {
+   "t": "Zcash Surges Following Anthropic Quantum Cryptography Review",
+   "type": "other",
+   "status": "completed",
+   "event_date": null,
+   "coins": [
+    "ZEC",
+    "BTC"
+   ],
+   "rel": "direct",
+   "b": "Zcash saw double-digit gains after AI firm Anthropic highlighted its cryptography as exceptionally sophisticated in a post-quantum research review.",
+   "per": {
+    "ZEC": "Surged double digits following Anthropic's praise of its cryptography.",
+    "BTC": "Edged higher alongside the wider market move."
+   },
+   "direction": "positive",
+   "quality": 72,
+   "label": "COMPLETED CATALYST",
+   "parts": {
+    "credibility": 19,
+    "relevance": 12,
+    "impact": 20,
+    "novelty": 15,
+    "timing": 6
+   },
+   "impact": 7,
+   "s": "fading",
+   "c": "medium",
+   "sources": [
+    {
+     "name": "decrypt.co",
+     "url": "https://decrypt.co/385630/morning-minute-claude-calls-zcash-most-sophisticated-cryptography-ever"
+    },
+    {
+     "name": "decrypt.co",
+     "url": "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts"
+    },
+    {
+     "name": "theblock.co",
+     "url": "https://www.theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto-news-456621"
+    },
+    {
+     "name": "theblock.co",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611"
+    }
+   ],
+   "missing": "Long-term protocol integration details."
   }
  ]
 }
