@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-24T16:41:43.596109+00:00",
+ "updated": "2026-12-24T21:33:36.123732+00:00",
  "cards": [
   {
-   "t": "Binance Adds 8 Tokens to Monitoring List",
+   "t": "Binance Adds Eight Tokens to Monitoring Tag",
    "type": "delisting",
-   "status": "confirmed_upcoming",
+   "status": "officially_announced",
    "event_date": "2026-12-24",
    "coins": [
     "BB",
@@ -13,16 +13,9 @@
     "RVN"
    ],
    "rel": "direct",
-   "b": "Binance has extended its monitoring tag to include eight altcoins, raising delisting concerns for these assets starting December 24, 2026.",
+   "b": "Binance extended its Monitoring Tag to include BB, JOE, MANTRA, RVN, SAGA, STRAX, TNSR, and WAXP, increasing their delisting risk.",
    "per": {
-    "BB": "Added to Binance monitoring tag, raising delisting concerns.",
-    "JOE": "Added to Binance monitoring tag, raising delisting concerns.",
-    "MANTRA": "Added to Binance monitoring tag, raising delisting concerns.",
-    "RVN": "Added to Binance monitoring tag, raising delisting concerns.",
-    "SAGA": "Added to Binance monitoring tag, raising delisting concerns.",
-    "STRAX": "Added to Binance monitoring tag, raising delisting concerns.",
-    "TNSR": "Added to Binance monitoring tag, raising delisting concerns.",
-    "WAXP": "Added to Binance monitoring tag, raising delisting concerns."
+    "JOE": "Placed under Binance monitoring tag, raising delisting concerns."
    },
    "direction": "negative",
    "quality": 100,
@@ -39,52 +32,45 @@
    "c": "high",
    "sources": [
     {
-     "name": "BeInCrypto",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE52UlB1NUJrTEJDRVAtWUFHLTR2UVFWeGpEeVUxZ204ZXdKVEJmc3hid1FtNk5yemRhRXNIOWVnS1l5MVdrbk1VSGc2ZGRxYzBpd2VXeWJUVDRfUDg1RFl1LVpCSk1LX09Tb1JsLS1jU1FEWE55VVR3Yy1nbw?oc=5"
-    },
-    {
-     "name": "CryptoRank",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbEVxdURQS3hKQUZoUGNaY25mWVNJZFdMSE81ekpLb1g4RXJYZHpvODBfNFFxSFBWVFRSVGZ3d1Y3OUwwVzVYdkNuelVlclA0QUtIM0M5cnhfbzVkaXNtcmltbmNQaGlTdkFwYzRIN2lKT3pFVHl0YXYtTVNiMUpocEZJWWxrU2k3ajFCWDNDZlIxaTc5RGpKWHliTTlwWnZqX0NKUjViODZRWUd5YzVYODBKNFlLeFJVUGNHM1g0N3FUeFZt?oc=5"
-    },
-    {
      "name": "TradingView",
      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbHozNThYeTRnZUhsT0h5RGpHUlh0Tmt2YkJoTzV3QUZtbS1lQ3J2bkpIQ0pTdFVjWDRFZjc1ejVaZnB3Nlk4ZEFDVDVCdExQZWNqdEFudTFhbzJERWJWU3ItUkVza2RZM0g1ZGdsY3pXTkdkNlFuLWlvc3dTVG9RclI5YUstU0Y1NTc5NFFVU2l2c0NsOVFBSzlPS2hPM2JJR2FWMWJ6R2dtc1JaanNpT09IdzRwLXMxWXlCSGMtejA?oc=5"
     },
     {
-     "name": "Crypto News",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ENFh2aENTOUl0emw2SjI4aW8tcWVYME5mMk5PZVFJR2prWW45QjlST01VMkViOUx2RzU2NThtc2V2Z3pYTlNROW5KVGZkXzdndkhGWlIxaWR6X0NIWmRVbGpSU1gweGVYRzYwRnlGQmcwd1ZRREJKcA?oc=5"
+     "name": "Binance",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYnBJLUpLd2RwWUQyYU5FQXJIeUNGd2g2WHlMWlR6TFpBTHJxNFk4R2hsMDNjZDJnS2xMbUhRbTZjallXVV9pSERjVXF5T3ZnODFDbjk2bEVMT3RsTW1WbmhsbFNnNXdFRWxac3BrVWVmSXRmRFJGVWYyMFNEMUszb0paM2RDdUlCTl9GRl9uWUM?oc=5"
+    },
+    {
+     "name": "BigGo Finance",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5pQ1hYMEtqUHQ1Mk0yVzhaemxmclloMnM1alhHclNNZ2x1T29UdW90XzU1ZmtZY2hRbEpTOTRBRWZkYy1jV3oxSGpOTndfNTVSbjFUcHJqYUEtUlRKNmN1Ull2WU04ZWV2emdrRVd3MDhhRElSMkE?oc=5"
     }
    ],
-   "missing": "Exact final delisting dates or criteria for removal from the monitoring list."
+   "missing": "Whether any of the tokens will ultimately be delisted or when a final delisting decision will occur."
   },
   {
-   "t": "Coinbase to Suspend Trading for Five Tokens in January",
+   "t": "Coinbase to Suspend Trading for Five Assets",
    "type": "delisting",
    "status": "confirmed_upcoming",
-   "event_date": "2027-01-22",
+   "event_date": "2027-01-01",
    "coins": [
     "BLUR",
-    "DOLO",
-    "HIGH"
+    "DOLO"
    ],
    "rel": "direct",
-   "b": "Coinbase announced plans to suspend trading for five tokens, including Blur and Dolomite, on January 22, 2027, while keeping user withdrawals active.",
+   "b": "Coinbase announced plans to suspend trading in BLUR, DOLO, and three other assets in January.",
    "per": {
-    "BLUR": "Facing trading suspension on Coinbase on January 22, 2027.",
-    "DOLO": "Facing trading suspension on Coinbase on January 22, 2027.",
-    "HIGH": "Impacted by Coinbase delisting announcement, experiencing downward price pressure."
+    "BLUR": "Scheduled for trading suspension on Coinbase in January."
    },
    "direction": "negative",
-   "quality": 87,
+   "quality": 85,
    "label": "NEGATIVE CATALYST",
    "parts": {
-    "credibility": 12,
+    "credibility": 10,
     "relevance": 25,
     "impact": 20,
     "novelty": 15,
     "timing": 15
    },
-   "impact": 9,
+   "impact": 8,
    "s": "building",
    "c": "high",
    "sources": [
@@ -95,74 +81,22 @@
     {
      "name": "The Defiant",
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPV0VXaGR0N1VheGVsXzZiblRKRUIta0tfdmhJWmFyU3ZxNnhrb0hFcnNoelFpTE1rVjV0ZHdxeDVWZ0tURUNBRlVYSTExWFo2b3JDUkFjcXk1VE51TmRyUnZzWE0zWjNJWnN3eWR6dE8weTBjdkk0TE9fUkhmbmQ4eC1TaVYwdmRiellFcmVLNEdYRVk?oc=5"
-    },
-    {
-     "name": "Crypto News",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Wb1A0VzJ4TnlpeUxQMjBkalZaQ2FiVVc4T0NwTjZqZVBlUU1RdDB6Wnp5SVJLU2d4N2pOV2VtSXRFVmhzRkNPX01VaExkWGZ6QkN3T0R5U1hSNF9aZzhYSzlvOElGc0dWQy1hZUhvU3RoWS1pQS03VmhqUUhSdw?oc=5"
-    },
-    {
-     "name": "Cryptonews.net",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5VeVlCRkdBa2poY1dIRkVheWQzNVZSMllXa2JZaXJWYzY3NERWbnc3d3RxRldXYmpxSjdUTW1SMTQzaXpGNUplSVZjRWJPNU51akVoTTlrOA?oc=5"
     }
    ],
-   "missing": "The complete list of all five tokens slated for suspension."
+   "missing": "The exact date in January for the suspensions and the tickers of the other three affected assets."
   },
   {
-   "t": "Sberbank Launches Bitcoin and Ether Trading",
-   "type": "listing",
-   "status": "completed",
-   "event_date": null,
-   "coins": [
-    "BTC",
-    "ETH"
-   ],
-   "rel": "direct",
-   "b": "Russia\u2019s largest bank, Sberbank, has officially launched Bitcoin and Ether trading within its banking app following high user demand.",
-   "per": {
-    "BTC": "Now tradable directly within Sberbank's banking application in Russia.",
-    "ETH": "Now tradable directly within Sberbank's banking application in Russia."
-   },
-   "direction": "positive",
-   "quality": 87,
-   "label": "COMPLETED CATALYST",
-   "parts": {
-    "credibility": 21,
-    "relevance": 25,
-    "impact": 20,
-    "novelty": 15,
-    "timing": 6
-   },
-   "impact": 9,
-   "s": "fading",
-   "c": "high",
-   "sources": [
-    {
-     "name": "Altcoin Buzz",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1TTHZ5bllUdk5TZVNEcVp2SElHMGI4WUVwUGZfcGhWR3pWYWhFWEZUeWFWOEFmYmJybU1yckxsWlRfV25kNEdDZmZkZk5yZTRsdnZCRWY3dmtZSm80R3ZkYnE3YlR0ajZ5SGpPV19n?oc=5"
-    },
-    {
-     "name": "cointelegraph.com",
-     "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-     "name": "Crypto News",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9LOFJ2TFJocHNxbG5hVk9Jc2dOUXE1T1VIa1hfemxkQUFKWVdET2dVd3VIRHRfQUxDR0d5N0gyd1c5eThpWTBSQml4X25lMjBrZU1ZRjg5RUVoOHY3eFEyQmU5YVVkRjFJaGQ0RllR?oc=5"
-    }
-   ],
-   "missing": "Transaction fee structures and full retail rollout limits."
-  },
-  {
-   "t": "Evernode Shuts Down Network Following Smart Contract Hack",
+   "t": "Evernode Shuts Down Network Following Hack",
    "type": "hack",
    "status": "completed",
-   "event_date": null,
+   "event_date": "2026-12-25",
    "coins": [
     "EVR"
    ],
    "rel": "direct",
-   "b": "Evernode shut down its network after a security exploit because its smart contracts lacked an emergency pause function, warning users against buying EVR.",
+   "b": "Evernode announced it must shut down and relaunch its network after a hack because its smart contracts lack an emergency pause function.",
    "per": {
-    "EVR": "Network shut down following a security hack and lack of an emergency pause function."
+    "EVR": "Network is shutting down following a hack, and users are warned against buying EVR."
    },
    "direction": "negative",
    "quality": 83,
@@ -183,45 +117,52 @@
      "url": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
    ],
-   "missing": "Total funds stolen and timeline for the potential relaunch."
+   "missing": "The exact timeline for the network relaunch and the amount of funds lost."
   },
   {
-   "t": "DIA Rallies Following Upbit Korean Won Listing",
-   "type": "listing",
+   "t": "Sberbank Launches Crypto Trading",
+   "type": "other",
    "status": "completed",
-   "event_date": null,
+   "event_date": "2026-12-25",
    "coins": [
-    "DIA"
+    "BTC",
+    "ETH",
+    "USDT"
    ],
    "rel": "direct",
-   "b": "DIA experienced a sharp rally following a new listing with a Korean Won trading pair on Upbit, which expanded its market access.",
+   "b": "Russia\u2019s largest bank, Sberbank, rolled out Bitcoin and Ether trading in its banking app following strong demand and plans to expand to USDT in 2027.",
    "per": {
-    "DIA": "Rallied significantly following its Korean Won listing on Upbit."
+    "BTC": "Now tradable directly within Russia's Sberbank mobile app.",
+    "ETH": "Now tradable directly within Russia's Sberbank mobile app."
    },
    "direction": "positive",
-   "quality": 68,
+   "quality": 79,
    "label": "COMPLETED CATALYST",
    "parts": {
-    "credibility": 10,
+    "credibility": 21,
     "relevance": 25,
     "impact": 12,
     "novelty": 15,
     "timing": 6
    },
-   "impact": 7,
+   "impact": 8,
    "s": "fading",
-   "c": "medium",
+   "c": "high",
    "sources": [
     {
-     "name": "FXStreet",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNE56dWllaWVwaF8yWWRoMkNqV3VOUEhUMjB1NkpfcVVad0NtUm5hcGxRdjJTY3BMWTBhMXdqU0R5MmZkZDkwMEtWSUZ5b1M3dFBDX2dQbUp5cTRYWWw5MDRFa1UzbXpJX0R1UVZGUVY4TUZhWGlhLWRuR2trX3c2b25kOXowbEwxREpGVXkyLURRTnFRdjR6Uko3cjh6WFpKb1hpTmNxQmFycUFmWGx3?oc=5"
+     "name": "Altcoin Buzz",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1TTHZ5bllUdk5TZVNEcVp2SElHMGI4WUVwUGZfcGhWR3pWYWhFWEZUeWFWOEFmYmJybU1yckxsWlRfV25kNEdDZmZkZk5yZTRsdnZCRWY3dmtZSm80R3ZkYnE3YlR0ajZ5SGpPV19n?oc=5"
     },
     {
-     "name": "Cryptonews.net",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9NWE1taGQyLWZZQWI3NXp5M1BFMTVKY1BNZzN3b3ZlSE5JLUJqLVBsSS1EQ040VmZjZmptam4zSjVsazNIb3FiQVc5TEIxeGh2Y282aVJoVQ?oc=5"
+     "name": "cointelegraph.com",
+     "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+     "name": "BitKE",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBjeHEzTTZFSmh1NThSY3VGaXFKUll2TmxzTHhFaUcwcm52Q190Y0JQakZzWTExb3U1dlA0UGZwTnlwZm9fNnZpN1BpZmhiM2RxTmdNYmgtNjlWWkZCX3dhLTZoX2VXSGh6eEdFTVZhOEtBR3NXa2g1NQ?oc=5"
     }
    ],
-   "missing": "Exact listing timestamp."
+   "missing": "Exact launch timestamps and specific trading fee structures."
   }
  ]
 }
