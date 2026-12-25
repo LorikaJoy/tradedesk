@@ -1,60 +1,26 @@
 {
- "updated": "2026-12-25T15:56:26.916698+00:00",
+ "updated": "2026-12-25T21:03:01.708428+00:00",
  "cards": [
   {
-   "t": "Sberbank Launches Crypto Trading",
-   "type": "listing",
-   "status": "officially_announced",
+   "t": "Sberbank Launches Bitcoin and Ethereum Trading in App",
+   "type": "other",
+   "status": "completed",
    "event_date": null,
    "coins": [
     "BTC",
     "ETH"
    ],
    "rel": "direct",
-   "b": "Russia\u2019s largest bank, Sberbank, rolled out Bitcoin and Ether trading in its banking app following high user demand.",
+   "b": "Russia's largest bank, Sberbank, officially rolled out Bitcoin and Ether trading in its banking application with a 300,000-ruble cap.",
    "per": {
-    "BTC": "Listed for trading on Sberbank's banking application.",
-    "ETH": "Listed for trading on Sberbank's banking application."
+    "BTC": "Now tradable directly within Russia's Sberbank app with a 300,000-ruble cap.",
+    "ETH": "Now tradable directly within Russia's Sberbank app with a 300,000-ruble cap."
    },
    "direction": "positive",
-   "quality": 92,
-   "label": "STRONG CATALYST",
-   "parts": {
-    "credibility": 17,
-    "relevance": 25,
-    "impact": 20,
-    "novelty": 15,
-    "timing": 15
-   },
-   "impact": 9,
-   "s": "building",
-   "c": "high",
-   "sources": [
-    {
-     "name": "cointelegraph.com",
-     "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    }
-   ],
-   "missing": "Trading fees, exact rollout schedule for all app users, and volume limits."
-  },
-  {
-   "t": "US Spot Bitcoin ETFs Record $282M Inflows on Christmas Eve",
-   "type": "etf",
-   "status": "completed",
-   "event_date": "2024-12-24",
-   "coins": [
-    "BTC"
-   ],
-   "rel": "direct",
-   "b": "US spot Bitcoin ETFs drew $282 million on Christmas Eve, helping reverse earlier weekly outflows.",
-   "per": {
-    "BTC": "Benefited from $282M in spot ETF inflows on Christmas Eve."
-   },
-   "direction": "positive",
-   "quality": 75,
+   "quality": 79,
    "label": "COMPLETED CATALYST",
    "parts": {
-    "credibility": 17,
+    "credibility": 21,
     "relevance": 25,
     "impact": 12,
     "novelty": 15,
@@ -66,10 +32,52 @@
    "sources": [
     {
      "name": "cointelegraph.com",
-     "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+     "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+     "name": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYnU1X1ZrS0h1RkRPeENKN01ycWU1X0FUSEtPZ2p3c0hKb1FiSENaeUw5WWVra2prS2JmVXNHMVdVRVR4UTBFTHBvWGw1dFNQdExTeml0b3ZjOUhZdmdINkNrSjFMdzFpUF8tUE5ISWZObVdvZ1BLb3l3TXBWOWczMmdlSXVZX0hxTHh4M2ZWZUZrZ2dsZURYQnlLcVk1MVdBemRFRmw3azZNYXdkQmZHM1NGenhSMzhrM21ZN0Nlb2ZEMXZZRHBEMlVaZ3BOZkctRGw3MlcteFM0Ukk?oc=5"
+    },
+    {
+     "name": "Cointribune",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdEFDa1VOOWRXQ21vQU9GSEdXMHVSSDdXeFlSUDcxMC1LRlRPV3JnXzd0aHY3XzhuTFY4VXl1dWZDdDdXck01VXg3NnpiMGNha2gySV83RDJMU0FrU0dKUGZ4eXphVzBwNnd1UHNfelRfX3JnTjV0M3hIVTJqbWRVUDRGVGwyUnZoSmNWYlVhOV8?oc=5"
     }
    ],
-   "missing": "Full weekly net flow total and subsequent trading day volumes."
+   "missing": "Total volume uptake and long-term user restrictions."
+  },
+  {
+   "t": "Dawn (DAWN) Added to Coinbase Roadmap",
+   "type": "listing",
+   "status": "officially_announced",
+   "event_date": null,
+   "coins": [
+    "DAWN"
+   ],
+   "rel": "direct",
+   "b": "Dawn (DAWN) has been added to the Coinbase roadmap prior to trading.",
+   "per": {
+    "DAWN": "Added to Coinbase Roadmap ahead of potential trading."
+   },
+   "direction": "positive",
+   "quality": 75,
+   "label": "STRONG CATALYST",
+   "parts": {
+    "credibility": 8,
+    "relevance": 25,
+    "impact": 12,
+    "novelty": 15,
+    "timing": 15
+   },
+   "impact": 8,
+   "s": "building",
+   "c": "high",
+   "sources": [
+    {
+     "name": "Cryptonews.net",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9EZ2tjMGtCNWRPcHZmVGRKVlpJUFZuMDRTWmladkxGOTltUGdkcnMtY2UzeE41Y3pUYlJyMHBtRWpIME9IOEZ3M1hMeUNDSFl3c0hhYXpocw?oc=5"
+    }
+   ],
+   "missing": "Exact listing date and trading start time."
   }
  ]
 }
