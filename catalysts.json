@@ -1,94 +1,56 @@
 {
- "updated": "2026-12-25T01:49:12.223471+00:00",
+ "updated": "2026-12-25T08:27:16.391217+00:00",
  "cards": [
   {
-   "t": "Binance Adds Eight Tokens to Monitoring List",
-   "type": "delisting",
-   "status": "confirmed_upcoming",
-   "event_date": "2026-12-24",
-   "coins": [
-    "BB",
-    "JOE",
-    "MANTRA",
-    "RVN"
-   ],
-   "rel": "direct",
-   "b": "Binance has extended its monitoring tag to include BB, JOE, MANTRA, RVN, SAGA, STRAX, TNSR, and WAXP, raising potential delisting concerns.",
-   "per": {
-    "BB": "Added to Binance monitoring tag list, increasing delisting watch risk.",
-    "JOE": "Added to Binance monitoring tag list, increasing delisting watch risk.",
-    "MANTRA": "Added to Binance monitoring tag list, increasing delisting watch risk.",
-    "RVN": "Added to Binance monitoring tag list, increasing delisting watch risk.",
-    "SAGA": "Added to Binance monitoring tag list, increasing delisting watch risk.",
-    "STRAX": "Added to Binance monitoring tag list, increasing delisting watch risk.",
-    "TNSR": "Added to Binance monitoring tag list, increasing delisting watch risk.",
-    "WAXP": "Added to Binance monitoring tag list, increasing delisting watch risk."
-   },
-   "direction": "negative",
-   "quality": 100,
-   "label": "NEGATIVE CATALYST",
-   "parts": {
-    "credibility": 25,
-    "relevance": 25,
-    "impact": 20,
-    "novelty": 15,
-    "timing": 15
-   },
-   "impact": 10,
-   "s": "building",
-   "c": "high",
-   "sources": [
-    {
-     "name": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbHozNThYeTRnZUhsT0h5RGpHUlh0Tmt2YkJoTzV3QUZtbS1lQ3J2bkpIQ0pTdFVjWDRFZjc1ejVaZnB3Nlk4ZEFDVDVCdExQZWNqdEFudTFhbzJERWJWU3ItUkVza2RZM0g1ZGdsY3pXTkdkNlFuLWlvc3dTVG9RclI5YUstU0Y1NTc5NFFVU2l2c0NsOVFBSzlPS2hPM2JJR2FWMWJ6R2dtc1JaanNpT09IdzRwLXMxWXlCSGMtejA?oc=5"
-    },
-    {
-     "name": "Binance",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYnBJLUpLd2RwWUQyYU5FQXJIeUNGd2g2WHlMWlR6TFpBTHJxNFk4R2hsMDNjZDJnS2xMbUhRbTZjallXVV9pSERjVXF5T3ZnODFDbjk2bEVMT3RsTW1WbmhsbFNnNXdFRWxac3BrVWVmSXRmRFJGVWYyMFNEMUszb0paM2RDdUlCTl9GRl9uWUM?oc=5"
-    },
-    {
-     "name": "BigGo Finance",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5pQ1hYMEtqUHQ1Mk0yVzhaemxmclloMnM1alhHclNNZ2x1T29UdW90XzU1ZmtZY2hRbEpTOTRBRWZkYy1jV3oxSGpOTndfNTVSbjFUcHJqYUEtUlRKNmN1Ull2WU04ZWV2emdrRVd3MDhhRElSMkE?oc=5"
-    }
-   ],
-   "missing": "Exact date of potential delisting action beyond the monitoring tag extension."
-  },
-  {
-   "t": "Evernode Shuts Down Network Following Hack",
-   "type": "hack",
-   "status": "ongoing",
+   "t": "Sberbank Launches Bitcoin and Ether Trading in Banking App",
+   "type": "listing",
+   "status": "completed",
    "event_date": null,
    "coins": [
-    "EVR"
+    "BTC",
+    "ETH"
    ],
    "rel": "direct",
-   "b": "Evernode announced it is shutting down and relaunching its network following a hack, warning users against purchasing EVR due to a lack of an emergency pause function.",
+   "b": "Russia's largest bank, Sberbank, has officially rolled out Bitcoin and Ethereum trading for all clients directly inside its banking app. The launch follows high demand with over 40,000 crypto wallet applications.",
    "per": {
-    "EVR": "Network forced to shut down after hack, with users advised not to buy."
+    "BTC": "Gains direct retail access through Russia's largest bank app.",
+    "ETH": "Gains direct retail access through Russia's largest bank app."
    },
-   "direction": "negative",
-   "quality": 89,
-   "label": "NEGATIVE CATALYST",
+   "direction": "positive",
+   "quality": 87,
+   "label": "COMPLETED CATALYST",
    "parts": {
-    "credibility": 17,
+    "credibility": 21,
     "relevance": 25,
     "impact": 20,
     "novelty": 15,
-    "timing": 12
+    "timing": 6
    },
    "impact": 9,
-   "s": "building",
+   "s": "fading",
    "c": "high",
    "sources": [
     {
+     "name": "Coinfomania",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQS2dlMGdIVi1xd1d1clpjYmhvMENYQ253SnpzTm5vRWdkSkFnWmRBZkN0b19YX0czX1ZhelFQZzJ6WlI3REY5MzVpYkh4aFQ2bm1mQW43UnU5UlhlcklSRkFhR3hfUGxmUWlPYjY2Q2hfbHNNdlVyaVVTZFVMckw3eHpiSUdzU21BYVg0?oc=5"
+    },
+    {
+     "name": "Altcoin Buzz",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1TTHZ5bllUdk5TZVNEcVp2SElHMGI4WUVwUGZfcGhWR3pWYWhFWEZUeWFWOEFmYmJybU1yckxsWlRfV25kNEdDZmZkZk5yZTRsdnZCRWY3dmtZSm80R3ZkYnE3YlR0ajZ5SGpPV19n?oc=5"
+    },
+    {
      "name": "cointelegraph.com",
-     "url": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+     "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+     "name": "BitKE",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBjeHEzTTZFSmh1NThSY3VGaXFKUll2TmxzTHhFaUcwcm52Q190Y0JQakZzWTExb3U1dlA0UGZwTnlwZm9fNnZpN1BpZmhiM2RxTmdNYmgtNjlWWkZCX3dhLTZoX2VXSGh6eEdFTVZhOEtBR3NXa2g1NQ?oc=5"
     }
    ],
-   "missing": "Timeline for the network relaunch."
+   "missing": "Exact trading fee structures and transaction limits."
   },
   {
-   "t": "Volatility Shares XRP ETF 10-for-1 Reverse Split",
+   "t": "Volatility Shares XRP ETF Schedules 10-for-1 Reverse Split",
    "type": "etf",
    "status": "confirmed_upcoming",
    "event_date": "2026-12-29",
@@ -96,49 +58,11 @@
     "XRP"
    ],
    "rel": "direct",
-   "b": "The Volatility Shares XRP ETF is scheduled to conduct a 10-for-1 reverse split on December 29, 2026.",
+   "b": "The Volatility Shares XRP ETF is set to conduct a 10-for-1 reverse split on December 29, 2026. This corporate action affects share structure and pricing for the ETF.",
    "per": {
-    "XRP": "Underlying asset affected by ETF structure changes and share consolidation."
+    "XRP": "The underlying asset of the Volatility Shares ETF undergoing a reverse split."
    },
    "direction": "mixed",
-   "quality": 77,
-   "label": "STRONG CATALYST",
-   "parts": {
-    "credibility": 10,
-    "relevance": 25,
-    "impact": 12,
-    "novelty": 15,
-    "timing": 15
-   },
-   "impact": 8,
-   "s": "building",
-   "c": "high",
-   "sources": [
-    {
-     "name": "CryptoRank",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOM2lSNE94bTRoU1Z2bkRUTmxJT1ctQkNqSjhwdkdhcVV3c3ltNFU5bGUxSlFXTWNPamozakRXbE5ZbmNPU29KTXRfZVNKSWFwZHBjMmUybnNMd2RDNGVkVGs5T3pCbWdqc2FGTkRWbXE4eXk3bW9DZVRPTTE3NlVpYVo2aUEtTncwYU8xWGI5X1F5c3dHRnZJQUw1NVZlYlZNbEE?oc=5"
-    },
-    {
-     "name": "KuCoin",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYk1HNHNQb2ZxOUJCbEU2ajF6Nks1UGxGVW9IaWUwc2U5M2RYVHZ1aDBPSkU4MExvNDhOYVhkVWo2ek5BLVpRUHA0MXNSUEhhdDNJM1RILXF5clRTMlJaZUlrM2JJY3NCdkpCLVI4bmdQQmQ5b29Sbko2SWt3WUE5ZW9xT3g0N3FIS1ZZbDZSVUxDdUU2dHdPeW1WQnVoQzlrTU9mRkpLUmQ0RDNV?oc=5"
-    }
-   ],
-   "missing": "Market reaction and impact on liquidity for fractional holders."
-  },
-  {
-   "t": "Coinbase Adds DAWN to Listing Roadmap",
-   "type": "listing",
-   "status": "confirmed_upcoming",
-   "event_date": null,
-   "coins": [
-    "DAWN"
-   ],
-   "rel": "direct",
-   "b": "Coinbase has added the Solana-based altcoin DAWN to its official listing roadmap.",
-   "per": {
-    "DAWN": "Added to Coinbase listing roadmap, signaling future spot listing."
-   },
-   "direction": "positive",
    "quality": 75,
    "label": "STRONG CATALYST",
    "parts": {
@@ -153,11 +77,11 @@
    "c": "high",
    "sources": [
     {
-     "name": "Kriptofoni",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5mMXhXTS1obnNMTVdockt1dUhwY19jclR1SXNtZFJxbGg5V3lsYmFvSEdLcXFjMWFGcUlRZ0RfZUpHOFpzbUZYSnZMSUJaZU94Nm1pRlZJSnRzSmlmUEU2SEhnMzF1bkNfZ0kzSGxDQ2V2LUhZNmdB?oc=5"
+     "name": "KuCoin",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYk1HNHNQb2ZxOUJCbEU2ajF6Nks1UGxGVW9IaWUwc2U5M2RYVHZ1aDBPSkU4MExvNDhOYVhkVWo2ek5BLVpRUHA0MXNSUEhhdDNJM1RILXF5clRTMlJaZUlrM2JJY3NCdkpCLVI4bmdQQmQ5b29Sbko2SWt3WUE5ZW9xT3g0N3FIS1ZZbDZSVUxDdUU2dHdPeW1WQnVoQzlrTU9mRkpLUmQ0RDNV?oc=5"
     }
    ],
-   "missing": "Exact listing date and trading pairs."
+   "missing": "Market reaction and pre-split net asset values."
   }
  ]
 }
