@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-24T21:33:36.123732+00:00",
+ "updated": "2026-12-25T01:49:12.223471+00:00",
  "cards": [
   {
-   "t": "Binance Adds Eight Tokens to Monitoring Tag",
+   "t": "Binance Adds Eight Tokens to Monitoring List",
    "type": "delisting",
-   "status": "officially_announced",
+   "status": "confirmed_upcoming",
    "event_date": "2026-12-24",
    "coins": [
     "BB",
@@ -13,9 +13,16 @@
     "RVN"
    ],
    "rel": "direct",
-   "b": "Binance extended its Monitoring Tag to include BB, JOE, MANTRA, RVN, SAGA, STRAX, TNSR, and WAXP, increasing their delisting risk.",
+   "b": "Binance has extended its monitoring tag to include BB, JOE, MANTRA, RVN, SAGA, STRAX, TNSR, and WAXP, raising potential delisting concerns.",
    "per": {
-    "JOE": "Placed under Binance monitoring tag, raising delisting concerns."
+    "BB": "Added to Binance monitoring tag list, increasing delisting watch risk.",
+    "JOE": "Added to Binance monitoring tag list, increasing delisting watch risk.",
+    "MANTRA": "Added to Binance monitoring tag list, increasing delisting watch risk.",
+    "RVN": "Added to Binance monitoring tag list, increasing delisting watch risk.",
+    "SAGA": "Added to Binance monitoring tag list, increasing delisting watch risk.",
+    "STRAX": "Added to Binance monitoring tag list, increasing delisting watch risk.",
+    "TNSR": "Added to Binance monitoring tag list, increasing delisting watch risk.",
+    "WAXP": "Added to Binance monitoring tag list, increasing delisting watch risk."
    },
    "direction": "negative",
    "quality": 100,
@@ -44,29 +51,62 @@
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5pQ1hYMEtqUHQ1Mk0yVzhaemxmclloMnM1alhHclNNZ2x1T29UdW90XzU1ZmtZY2hRbEpTOTRBRWZkYy1jV3oxSGpOTndfNTVSbjFUcHJqYUEtUlRKNmN1Ull2WU04ZWV2emdrRVd3MDhhRElSMkE?oc=5"
     }
    ],
-   "missing": "Whether any of the tokens will ultimately be delisted or when a final delisting decision will occur."
+   "missing": "Exact date of potential delisting action beyond the monitoring tag extension."
   },
   {
-   "t": "Coinbase to Suspend Trading for Five Assets",
-   "type": "delisting",
-   "status": "confirmed_upcoming",
-   "event_date": "2027-01-01",
+   "t": "Evernode Shuts Down Network Following Hack",
+   "type": "hack",
+   "status": "ongoing",
+   "event_date": null,
    "coins": [
-    "BLUR",
-    "DOLO"
+    "EVR"
    ],
    "rel": "direct",
-   "b": "Coinbase announced plans to suspend trading in BLUR, DOLO, and three other assets in January.",
+   "b": "Evernode announced it is shutting down and relaunching its network following a hack, warning users against purchasing EVR due to a lack of an emergency pause function.",
    "per": {
-    "BLUR": "Scheduled for trading suspension on Coinbase in January."
+    "EVR": "Network forced to shut down after hack, with users advised not to buy."
    },
    "direction": "negative",
-   "quality": 85,
+   "quality": 89,
    "label": "NEGATIVE CATALYST",
+   "parts": {
+    "credibility": 17,
+    "relevance": 25,
+    "impact": 20,
+    "novelty": 15,
+    "timing": 12
+   },
+   "impact": 9,
+   "s": "building",
+   "c": "high",
+   "sources": [
+    {
+     "name": "cointelegraph.com",
+     "url": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    }
+   ],
+   "missing": "Timeline for the network relaunch."
+  },
+  {
+   "t": "Volatility Shares XRP ETF 10-for-1 Reverse Split",
+   "type": "etf",
+   "status": "confirmed_upcoming",
+   "event_date": "2026-12-29",
+   "coins": [
+    "XRP"
+   ],
+   "rel": "direct",
+   "b": "The Volatility Shares XRP ETF is scheduled to conduct a 10-for-1 reverse split on December 29, 2026.",
+   "per": {
+    "XRP": "Underlying asset affected by ETF structure changes and share consolidation."
+   },
+   "direction": "mixed",
+   "quality": 77,
+   "label": "STRONG CATALYST",
    "parts": {
     "credibility": 10,
     "relevance": 25,
-    "impact": 20,
+    "impact": 12,
     "novelty": 15,
     "timing": 15
    },
@@ -76,93 +116,48 @@
    "sources": [
     {
      "name": "CryptoRank",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbEVxdURQS3hKQUZoUGNaY25mWVNJZFdMSE81ekpLb1g4RXJYZHpvODBfNFFxSFBWVFRSVGZ3d1Y3OUwwVzVYdkNuelVlclA0QUtIM0M5cnhfbzVkaXNtcmltbmNQaGlTdkFwYzRIN2lKT3pFVHl0YXYtTVNiMUpocEZJWWxrU2k3ajFCWDNDZlIxaTc5RGpKWHliTTlwWnZqX0NKUjViODZRWUd5YzVYODBKNFlLeFJVUGNHM1g0N3FUeFZt?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOM2lSNE94bTRoU1Z2bkRUTmxJT1ctQkNqSjhwdkdhcVV3c3ltNFU5bGUxSlFXTWNPamozakRXbE5ZbmNPU29KTXRfZVNKSWFwZHBjMmUybnNMd2RDNGVkVGs5T3pCbWdqc2FGTkRWbXE4eXk3bW9DZVRPTTE3NlVpYVo2aUEtTncwYU8xWGI5X1F5c3dHRnZJQUw1NVZlYlZNbEE?oc=5"
     },
     {
-     "name": "The Defiant",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPV0VXaGR0N1VheGVsXzZiblRKRUIta0tfdmhJWmFyU3ZxNnhrb0hFcnNoelFpTE1rVjV0ZHdxeDVWZ0tURUNBRlVYSTExWFo2b3JDUkFjcXk1VE51TmRyUnZzWE0zWjNJWnN3eWR6dE8weTBjdkk0TE9fUkhmbmQ4eC1TaVYwdmRiellFcmVLNEdYRVk?oc=5"
+     "name": "KuCoin",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYk1HNHNQb2ZxOUJCbEU2ajF6Nks1UGxGVW9IaWUwc2U5M2RYVHZ1aDBPSkU4MExvNDhOYVhkVWo2ek5BLVpRUHA0MXNSUEhhdDNJM1RILXF5clRTMlJaZUlrM2JJY3NCdkpCLVI4bmdQQmQ5b29Sbko2SWt3WUE5ZW9xT3g0N3FIS1ZZbDZSVUxDdUU2dHdPeW1WQnVoQzlrTU9mRkpLUmQ0RDNV?oc=5"
     }
    ],
-   "missing": "The exact date in January for the suspensions and the tickers of the other three affected assets."
+   "missing": "Market reaction and impact on liquidity for fractional holders."
   },
   {
-   "t": "Evernode Shuts Down Network Following Hack",
-   "type": "hack",
-   "status": "completed",
-   "event_date": "2026-12-25",
+   "t": "Coinbase Adds DAWN to Listing Roadmap",
+   "type": "listing",
+   "status": "confirmed_upcoming",
+   "event_date": null,
    "coins": [
-    "EVR"
+    "DAWN"
    ],
    "rel": "direct",
-   "b": "Evernode announced it must shut down and relaunch its network after a hack because its smart contracts lack an emergency pause function.",
+   "b": "Coinbase has added the Solana-based altcoin DAWN to its official listing roadmap.",
    "per": {
-    "EVR": "Network is shutting down following a hack, and users are warned against buying EVR."
-   },
-   "direction": "negative",
-   "quality": 83,
-   "label": "NEGATIVE CATALYST",
-   "parts": {
-    "credibility": 17,
-    "relevance": 25,
-    "impact": 20,
-    "novelty": 15,
-    "timing": 6
-   },
-   "impact": 8,
-   "s": "fading",
-   "c": "high",
-   "sources": [
-    {
-     "name": "cointelegraph.com",
-     "url": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    }
-   ],
-   "missing": "The exact timeline for the network relaunch and the amount of funds lost."
-  },
-  {
-   "t": "Sberbank Launches Crypto Trading",
-   "type": "other",
-   "status": "completed",
-   "event_date": "2026-12-25",
-   "coins": [
-    "BTC",
-    "ETH",
-    "USDT"
-   ],
-   "rel": "direct",
-   "b": "Russia\u2019s largest bank, Sberbank, rolled out Bitcoin and Ether trading in its banking app following strong demand and plans to expand to USDT in 2027.",
-   "per": {
-    "BTC": "Now tradable directly within Russia's Sberbank mobile app.",
-    "ETH": "Now tradable directly within Russia's Sberbank mobile app."
+    "DAWN": "Added to Coinbase listing roadmap, signaling future spot listing."
    },
    "direction": "positive",
-   "quality": 79,
-   "label": "COMPLETED CATALYST",
+   "quality": 75,
+   "label": "STRONG CATALYST",
    "parts": {
-    "credibility": 21,
+    "credibility": 8,
     "relevance": 25,
     "impact": 12,
     "novelty": 15,
-    "timing": 6
+    "timing": 15
    },
    "impact": 8,
-   "s": "fading",
+   "s": "building",
    "c": "high",
    "sources": [
     {
-     "name": "Altcoin Buzz",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1TTHZ5bllUdk5TZVNEcVp2SElHMGI4WUVwUGZfcGhWR3pWYWhFWEZUeWFWOEFmYmJybU1yckxsWlRfV25kNEdDZmZkZk5yZTRsdnZCRWY3dmtZSm80R3ZkYnE3YlR0ajZ5SGpPV19n?oc=5"
-    },
-    {
-     "name": "cointelegraph.com",
-     "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-     "name": "BitKE",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBjeHEzTTZFSmh1NThSY3VGaXFKUll2TmxzTHhFaUcwcm52Q190Y0JQakZzWTExb3U1dlA0UGZwTnlwZm9fNnZpN1BpZmhiM2RxTmdNYmgtNjlWWkZCX3dhLTZoX2VXSGh6eEdFTVZhOEtBR3NXa2g1NQ?oc=5"
+     "name": "Kriptofoni",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5mMXhXTS1obnNMTVdockt1dUhwY19jclR1SXNtZFJxbGg5V3lsYmFvSEdLcXFjMWFGcUlRZ0RfZUpHOFpzbUZYSnZMSUJaZU94Nm1pRlZJSnRzSmlmUEU2SEhnMzF1bkNfZ0kzSGxDQ2V2LUhZNmdB?oc=5"
     }
    ],
-   "missing": "Exact launch timestamps and specific trading fee structures."
+   "missing": "Exact listing date and trading pairs."
   }
  ]
 }
