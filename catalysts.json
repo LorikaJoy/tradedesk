@@ -1,87 +1,75 @@
 {
- "updated": "2026-12-25T08:27:16.391217+00:00",
+ "updated": "2026-12-25T15:56:26.916698+00:00",
  "cards": [
   {
-   "t": "Sberbank Launches Bitcoin and Ether Trading in Banking App",
+   "t": "Sberbank Launches Crypto Trading",
    "type": "listing",
-   "status": "completed",
+   "status": "officially_announced",
    "event_date": null,
    "coins": [
     "BTC",
     "ETH"
    ],
    "rel": "direct",
-   "b": "Russia's largest bank, Sberbank, has officially rolled out Bitcoin and Ethereum trading for all clients directly inside its banking app. The launch follows high demand with over 40,000 crypto wallet applications.",
+   "b": "Russia\u2019s largest bank, Sberbank, rolled out Bitcoin and Ether trading in its banking app following high user demand.",
    "per": {
-    "BTC": "Gains direct retail access through Russia's largest bank app.",
-    "ETH": "Gains direct retail access through Russia's largest bank app."
+    "BTC": "Listed for trading on Sberbank's banking application.",
+    "ETH": "Listed for trading on Sberbank's banking application."
    },
    "direction": "positive",
-   "quality": 87,
-   "label": "COMPLETED CATALYST",
+   "quality": 92,
+   "label": "STRONG CATALYST",
    "parts": {
-    "credibility": 21,
+    "credibility": 17,
     "relevance": 25,
     "impact": 20,
     "novelty": 15,
-    "timing": 6
-   },
-   "impact": 9,
-   "s": "fading",
-   "c": "high",
-   "sources": [
-    {
-     "name": "Coinfomania",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQS2dlMGdIVi1xd1d1clpjYmhvMENYQ253SnpzTm5vRWdkSkFnWmRBZkN0b19YX0czX1ZhelFQZzJ6WlI3REY5MzVpYkh4aFQ2bm1mQW43UnU5UlhlcklSRkFhR3hfUGxmUWlPYjY2Q2hfbHNNdlVyaVVTZFVMckw3eHpiSUdzU21BYVg0?oc=5"
-    },
-    {
-     "name": "Altcoin Buzz",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1TTHZ5bllUdk5TZVNEcVp2SElHMGI4WUVwUGZfcGhWR3pWYWhFWEZUeWFWOEFmYmJybU1yckxsWlRfV25kNEdDZmZkZk5yZTRsdnZCRWY3dmtZSm80R3ZkYnE3YlR0ajZ5SGpPV19n?oc=5"
-    },
-    {
-     "name": "cointelegraph.com",
-     "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-     "name": "BitKE",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBjeHEzTTZFSmh1NThSY3VGaXFKUll2TmxzTHhFaUcwcm52Q190Y0JQakZzWTExb3U1dlA0UGZwTnlwZm9fNnZpN1BpZmhiM2RxTmdNYmgtNjlWWkZCX3dhLTZoX2VXSGh6eEdFTVZhOEtBR3NXa2g1NQ?oc=5"
-    }
-   ],
-   "missing": "Exact trading fee structures and transaction limits."
-  },
-  {
-   "t": "Volatility Shares XRP ETF Schedules 10-for-1 Reverse Split",
-   "type": "etf",
-   "status": "confirmed_upcoming",
-   "event_date": "2026-12-29",
-   "coins": [
-    "XRP"
-   ],
-   "rel": "direct",
-   "b": "The Volatility Shares XRP ETF is set to conduct a 10-for-1 reverse split on December 29, 2026. This corporate action affects share structure and pricing for the ETF.",
-   "per": {
-    "XRP": "The underlying asset of the Volatility Shares ETF undergoing a reverse split."
-   },
-   "direction": "mixed",
-   "quality": 75,
-   "label": "STRONG CATALYST",
-   "parts": {
-    "credibility": 8,
-    "relevance": 25,
-    "impact": 12,
-    "novelty": 15,
     "timing": 15
    },
-   "impact": 8,
+   "impact": 9,
    "s": "building",
    "c": "high",
    "sources": [
     {
-     "name": "KuCoin",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYk1HNHNQb2ZxOUJCbEU2ajF6Nks1UGxGVW9IaWUwc2U5M2RYVHZ1aDBPSkU4MExvNDhOYVhkVWo2ek5BLVpRUHA0MXNSUEhhdDNJM1RILXF5clRTMlJaZUlrM2JJY3NCdkpCLVI4bmdQQmQ5b29Sbko2SWt3WUE5ZW9xT3g0N3FIS1ZZbDZSVUxDdUU2dHdPeW1WQnVoQzlrTU9mRkpLUmQ0RDNV?oc=5"
+     "name": "cointelegraph.com",
+     "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
    ],
-   "missing": "Market reaction and pre-split net asset values."
+   "missing": "Trading fees, exact rollout schedule for all app users, and volume limits."
+  },
+  {
+   "t": "US Spot Bitcoin ETFs Record $282M Inflows on Christmas Eve",
+   "type": "etf",
+   "status": "completed",
+   "event_date": "2024-12-24",
+   "coins": [
+    "BTC"
+   ],
+   "rel": "direct",
+   "b": "US spot Bitcoin ETFs drew $282 million on Christmas Eve, helping reverse earlier weekly outflows.",
+   "per": {
+    "BTC": "Benefited from $282M in spot ETF inflows on Christmas Eve."
+   },
+   "direction": "positive",
+   "quality": 75,
+   "label": "COMPLETED CATALYST",
+   "parts": {
+    "credibility": 17,
+    "relevance": 25,
+    "impact": 12,
+    "novelty": 15,
+    "timing": 6
+   },
+   "impact": 8,
+   "s": "fading",
+   "c": "high",
+   "sources": [
+    {
+     "name": "cointelegraph.com",
+     "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    }
+   ],
+   "missing": "Full weekly net flow total and subsequent trading day volumes."
   }
  ]
 }
