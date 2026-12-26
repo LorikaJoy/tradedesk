@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-26T18:52:07.063432+00:00",
+ "updated": "2026-12-26T22:35:01.024761+00:00",
  "cards": [
   {
-   "t": "Upbit January Delistings",
+   "t": "Upbit Delisting Announcement",
    "type": "delisting",
    "status": "confirmed_upcoming",
-   "event_date": "2025-01-01",
+   "event_date": "2026-01-01",
    "coins": [
     "WAVES",
     "CVC",
@@ -13,9 +13,13 @@
     "REI"
    ],
    "rel": "direct",
-   "b": "Upbit announced delistings for WAVES, CVC, AHT, REI, and INIT scheduled for January.",
+   "b": "Upbit has announced the delisting of five tokens: WAVES, CVC, AHT, REI, and INIT in January.",
    "per": {
-    "WAVES": "Upbit scheduled delisting in January."
+    "WAVES": "Delisted from Upbit.",
+    "CVC": "Delisted from Upbit.",
+    "AHT": "Delisted from Upbit.",
+    "REI": "Delisted from Upbit.",
+    "INIT": "Delisted from Upbit."
    },
    "direction": "negative",
    "quality": 83,
@@ -36,79 +40,111 @@
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1OW5paUtNUDhNN1JTQjA4bEt4Mnh5Vi1tQ2tLTkNuaEtYajhjMDB4RUZzeEt3dGZVQzFLTXRXdXg0QThnclBFc2ZDejJlTlpES3Y1RDl0eFJMN3QwcTdXbEVwVXhDOG9nM19NSkw4TXk2b0U4cE5pZTBYbm02bGc?oc=5"
     }
    ],
-   "missing": "Exact date in January."
+   "missing": "Specific delisting date in January."
   },
   {
-   "t": "MEXC Lists GEN",
-   "type": "listing",
-   "status": "completed",
-   "event_date": "2026-12-25",
+   "t": "SBI VC Trade JPYSC Ethereum Bridge",
+   "type": "mainnet",
+   "status": "confirmed_upcoming",
+   "event_date": "2027-01-06",
    "coins": [
-    "GEN"
+    "JPYSC"
    ],
    "rel": "direct",
-   "b": "MEXC listed GEN with trading beginning on December 25.",
+   "b": "SBI VC Trade will enable transfers of the JPY-based stablecoin (JPYSC) on the Ethereum network starting January 6th, removing the \u00a51 million transfer cap.",
    "per": {
-    "GEN": "Trading commenced on MEXC on December 25."
+    "JPYSC": "Expanded utility via Ethereum network integration."
    },
    "direction": "positive",
-   "quality": 66,
-   "label": "COMPLETED CATALYST",
+   "quality": 75,
+   "label": "STRONG CATALYST",
    "parts": {
     "credibility": 8,
     "relevance": 25,
     "impact": 12,
     "novelty": 15,
-    "timing": 6
+    "timing": 15
    },
-   "impact": 7,
-   "s": "fading",
-   "c": "medium",
+   "impact": 8,
+   "s": "building",
+   "c": "high",
    "sources": [
     {
-     "name": "CoinGabbar",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBNVUdEZGVhTXJwMzJjN0RnU2ZkZWsxYU9vYjJ4NWw0R1RFaUFTSWRERkZPNXJldF9IbVNvNElTbzRPOEc3Z0xsME53UThxSnhTLVFZZ1pGQ2xwVjUtV2owYUszZ3dZZFk3LXBSblhaZlo?oc=5"
+     "name": "Blockchainreporter",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1vdDA4VmFJNV9feVU3Z1I2Q3hwRlNzZmdiVVljRkI0eS1lOWJRSDhfWElOVTBlRUtUYm54V2NiLXJ2dVpfbFlEOWI5VEo4bWdCSGx0WnhoeU12RVZQMmlqZTA0NWVOcWg1R29ROERmVEd4SXR3NWF1RA?oc=5"
     }
    ],
    "missing": "None"
   },
   {
-   "t": "Binance User Shift to Regulated Bhutan Entity",
-   "type": "regulation",
-   "status": "officially_announced",
-   "event_date": "2027-01-01",
+   "t": "Venice Token AI Revenue Buyback",
+   "type": "buyback",
+   "status": "ongoing",
+   "event_date": null,
    "coins": [
-    "BNB"
+    "VVV"
    ],
    "rel": "direct",
-   "b": "Binance announced a user shift to its regulated Bhutan entity (Binance Asia) starting January 1, 2027.",
+   "b": "Venice Token is utilizing AI-generated revenue to perform ongoing buybacks of its native token.",
    "per": {
-    "BNB": "Covered users migrating to Binance Asia entity."
+    "VVV": "Token price rising due to revenue-backed buyback program."
    },
-   "direction": "mixed",
-   "quality": 64,
+   "direction": "positive",
+   "quality": 72,
    "label": "MODERATE CATALYST",
    "parts": {
-    "credibility": 10,
-    "relevance": 12,
+    "credibility": 8,
+    "relevance": 25,
     "impact": 12,
     "novelty": 15,
-    "timing": 15
+    "timing": 12
+   },
+   "impact": 7,
+   "s": "building",
+   "c": "medium",
+   "sources": [
+    {
+     "name": "\ub274\uc2a41",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9MbmMzb3ZNUzYxSFRQbW9MOHhmczgwSGhTemNaVkJ0M0E4V2hJUEx3SGh4QlFGakNZUmlOZFdQSGpIMkFVU0YwNTZVNjNReWJ6S2Y2WQ?oc=5"
+    }
+   ],
+   "missing": "Total amount of buybacks executed."
+  },
+  {
+   "t": "STRATO Token Claim Launch",
+   "type": "other",
+   "status": "ongoing",
+   "event_date": null,
+   "coins": [
+    "STRATO",
+    "CATA"
+   ],
+   "rel": "direct",
+   "b": "The STRATO token claim is now open, allowing users to convert points and CATA tokens at a 1:1 ratio.",
+   "per": {
+    "STRATO": "Token distribution via conversion mechanism.",
+    "CATA": "Convertible into STRATO tokens."
+   },
+   "direction": "positive",
+   "quality": 65,
+   "label": "MODERATE CATALYST",
+   "parts": {
+    "credibility": 8,
+    "relevance": 25,
+    "impact": 5,
+    "novelty": 15,
+    "timing": 12
    },
    "impact": 6,
    "s": "building",
    "c": "medium",
    "sources": [
     {
-     "name": "Coinfomania",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbU9xZWt5SExiX3hUMkxYbDdEejRGNWFnZXM0RHNzel9tdDlSYVdGSjFBbVFCSVFpT1puNG5uQXViN3JpaHM0dnVuYkVfREZLNGFmb2dEZm16VHZsUGE1MjdXZGtUZ1J6VG1oM3lSbEY1aTNCbXZoSFBDUWo1T1lOZzcxNnFpWXg1RG5idDdYR1hDYlc2OVc4eDN1eE5nMUJETGhIc1FhRQ?oc=5"
-    },
-    {
-     "name": "The Cryptonomist",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xRGtvdTdGcWJONjk4Q2NEbnhuVExZZVBRN3lsN1pjVWhiTU1mcEFvbmhJdHE2V1Fod2libjJaMWx4YjQzMVlUZFJRcDFaVUZFYzFsQkNJSkxVMGVxRFlIUDAtS0pybERLSVdYcVhPS3A?oc=5"
+     "name": "CoinGabbar",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA4NlFxSVdLNEN4eUFsc3JEaEw3d09CRUUtYU9qQUFQVVdQcDFWVE1JQ3hvb2VxSkZKYUNuWEdIbVk0REF5Vlk0UjY5Zmg0SW5wbVdZcG8tS2tzU3FycTlBcmVNNUg1amFidmNGM3N2VDdxTGFyNU9pTg?oc=5"
     }
    ],
-   "missing": "Full list of affected regional user accounts."
+   "missing": "None"
   }
  ]
 }
