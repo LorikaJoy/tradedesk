@@ -1,4 +1,188 @@
 {
- "updated": "2026-12-26T07:14:11.831705+00:00",
- "cards": []
+ "updated": "2026-12-26T14:12:48.481149+00:00",
+ "cards": [
+  {
+   "t": "Dawn (DAWN) Lands on Coinbase Roadmap",
+   "type": "listing",
+   "status": "confirmed_upcoming",
+   "event_date": null,
+   "coins": [
+    "DAWN"
+   ],
+   "rel": "direct",
+   "b": "Dawn (DAWN) has been added to the Coinbase Roadmap ahead of token trading.",
+   "per": {
+    "DAWN": "Added to Coinbase Roadmap for upcoming listing."
+   },
+   "direction": "positive",
+   "quality": 83,
+   "label": "STRONG CATALYST",
+   "parts": {
+    "credibility": 8,
+    "relevance": 25,
+    "impact": 20,
+    "novelty": 15,
+    "timing": 15
+   },
+   "impact": 8,
+   "s": "building",
+   "c": "high",
+   "sources": [
+    {
+     "name": "Cryptonews.net",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9EZ2tjMGtCNWRPcHZmVGRKVlpJUFZuMDRTWmladkxGOTltUGdkcnMtY2UzeE41Y3pUYlJyMHBtRWpIME9IOEZ3M1hMeUNDSFl3c0hhYXpocw?oc=5"
+    }
+   ],
+   "missing": "Exact listing date and time."
+  },
+  {
+   "t": "Coinbase Confirms Christmas Day Deposit Processing Bug and Exploit",
+   "type": "hack",
+   "status": "confirmed_upcoming",
+   "event_date": "2024-12-25",
+   "coins": [
+    "USDC",
+    "COIN"
+   ],
+   "rel": "direct",
+   "b": "Coinbase confirmed a Christmas Day exploit involving a deposit processing bug that led to corporate cash theft, while investigators and Bybit froze $604,000 in linked USDC.",
+   "per": {
+    "USDC": "604,000 USDC frozen by Bybit and investigators following the exploit."
+   },
+   "direction": "negative",
+   "quality": 83,
+   "label": "NEGATIVE CATALYST",
+   "parts": {
+    "credibility": 21,
+    "relevance": 12,
+    "impact": 20,
+    "novelty": 15,
+    "timing": 15
+   },
+   "impact": 8,
+   "s": "building",
+   "c": "high",
+   "sources": [
+    {
+     "name": "CoinGabbar",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdnRxZmxTT2sxWlZHVFNVZ3AtMU5OVW5NczhDODBzdU45VnY2UEF2MUM2VEptSmY3WWwyUzBVWUlOYm1zei1ZV0ZySk81ZlBxUFV4VjJOSFhxU1A1aVBCeUNscTVxNnZHLTNWbGtXSFZlRmtaNWxqMHRrZUYzM2oxWlFsRQ?oc=5"
+    },
+    {
+     "name": "cointelegraph.com",
+     "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+     "name": "Coinfomania",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNckV0LWJQV3FrQUZiTVRCeHZPVHBEZFZYbEtQM015bjZuekQ3elBDdDdFWEFHZkgwT0dyTVdkTGJRZGF1a3VGQmJpajlqWWF0dUk4bU9fS2JIR29EcFFFRjRCV3NZaDVfMmZpdlZXT0cwcHJnWjBSVEYtU3g4UXk4SEZORQ?oc=5"
+    }
+   ],
+   "missing": "Total exact amount stolen and full remediation steps."
+  },
+  {
+   "t": "Initia Halts Blockchain Following $3.5M Exploit",
+   "type": "hack",
+   "status": "ongoing",
+   "event_date": null,
+   "coins": [
+    "INIT"
+   ],
+   "rel": "direct",
+   "b": "Initia's blockchain remains halted following a $3.5 million exploit, with the project intending to cover losses.",
+   "per": {
+    "INIT": "Blockchain halted after a $3.5M exploit; team intends to cover losses."
+   },
+   "direction": "negative",
+   "quality": 80,
+   "label": "NEGATIVE CATALYST",
+   "parts": {
+    "credibility": 8,
+    "relevance": 25,
+    "impact": 20,
+    "novelty": 15,
+    "timing": 12
+   },
+   "impact": 8,
+   "s": "building",
+   "c": "high",
+   "sources": [
+    {
+     "name": "Cryptonews",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE85Uy10b2J3emIyczgwT3l5RExQcEZXNUgtSUR1eFdJdnZ3UWh1eWJIY3pydHhYQTdwQkhaci1FUEZXX0ZxTXpETDJkZ0xQWDRjRjY4Y01WNWRBa0JWQUR1ZXlwVEtDWE1ZNjlfdVlPZUFwUl9rNFlKN3hVSjY?oc=5"
+    }
+   ],
+   "missing": "Timeline for blockchain restart and loss reimbursement details."
+  },
+  {
+   "t": "Hyperliquid Burns 172,540 HYPE and Unstakes 904,000 HYPE",
+   "type": "burn",
+   "status": "ongoing",
+   "event_date": null,
+   "coins": [
+    "HYPE"
+   ],
+   "rel": "direct",
+   "b": "Hyperliquid burned 172,540 HYPE in a week while Hyperliquid Strategies started unstaking about 904,000 HYPE worth roughly $62 million.",
+   "per": {
+    "HYPE": "Weekly burn of 172,540 tokens alongside an unstaking event of 904,000 HYPE."
+   },
+   "direction": "mixed",
+   "quality": 74,
+   "label": "MODERATE CATALYST",
+   "parts": {
+    "credibility": 10,
+    "relevance": 25,
+    "impact": 12,
+    "novelty": 15,
+    "timing": 12
+   },
+   "impact": 7,
+   "s": "building",
+   "c": "medium",
+   "sources": [
+    {
+     "name": "BigGo Finance",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBCOVhZNlQwRV84NW9SU2VzaXJEN1cxdnpaMFBjbEVtYXQxdnV6WHFHdWJjSnhoNDFZVHM3OEpSVG15OUdJRnlnb0xXU1JRVXlYNm9LNnVBLVpNUTlSV1A3Y2t1TWh2UlBJU1NPOTI3MjlIZmtPQnc?oc=5"
+    },
+    {
+     "name": "FinanceFeeds",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaDdoOE9UZXFweHhjV2JJT1d1TVZmUTU0QllLVXVtdzlHV0lXTGdhRDhhdl9yQVZzVEVNV29TUU5zMDc0clh5Q2czeE9IbGFYT0RvQjJTX2F2ZUliZng5NmhKOHlDbWQ0enEyYVpJZW1GMHYxNWFSdmNNZmlyRnpaU25NX3dIWGlzQXZLOHdlN2xPM3h2QWVUMC1kbVNTMHFQUzdtblJLbWZOckw4?oc=5"
+    }
+   ],
+   "missing": "Full details on the complete unstaking schedule and destination of unstaked tokens."
+  },
+  {
+   "t": "Binance Shifts Users to Regulated Bhutan Entity",
+   "type": "regulation",
+   "status": "confirmed_upcoming",
+   "event_date": "2027-01-01",
+   "coins": [
+    "BNB"
+   ],
+   "rel": "direct",
+   "b": "Binance announced a user migration shift to a regulated Bhutan entity starting January 1, 2027.",
+   "per": {
+    "BNB": "Users shifting to the regulated Bhutan entity starting January 1."
+   },
+   "direction": "neutral",
+   "quality": 62,
+   "label": "MODERATE CATALYST",
+   "parts": {
+    "credibility": 8,
+    "relevance": 12,
+    "impact": 12,
+    "novelty": 15,
+    "timing": 15
+   },
+   "impact": 6,
+   "s": "building",
+   "c": "medium",
+   "sources": [
+    {
+     "name": "Coinfomania",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbU9xZWt5SExiX3hUMkxYbDdEejRGNWFnZXM0RHNzel9tdDlSYVdGSjFBbVFCSVFpT1puNG5uQXViN3JpaHM0dnVuYkVfREZLNGFmb2dEZm16VHZsUGE1MjdXZGtUZ1J6VG1oM3lSbEY1aTNCbXZoSFBDUWo1T1lOZzcxNnFpWXg1RG5idDdYR1hDYlc2OVc4eDN1eE5nMUJETGhIc1FhRQ?oc=5"
+    }
+   ],
+   "missing": "Impact specifics on regional trading restrictions."
+  }
+ ]
 }
