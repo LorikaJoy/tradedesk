@@ -1,49 +1,11 @@
 {
- "updated": "2026-12-27T08:03:08.179898+00:00",
+ "updated": "2026-12-27T15:18:00.171865+00:00",
  "cards": [
   {
-   "t": "Coinbase Christmas Day Exploit and Fund Outflows",
-   "type": "hack",
-   "status": "ongoing",
-   "event_date": "2026-12-25",
-   "coins": [
-    "USDC"
-   ],
-   "rel": "direct",
-   "b": "Coinbase suffered an $86 million hack on Christmas Day involving unusual withdrawal patterns, while investigators reported $604K USDC frozen related to exploits.",
-   "per": {
-    "USDC": "Some funds involved in exploit attempts were frozen."
-   },
-   "direction": "negative",
-   "quality": 91,
-   "label": "NEGATIVE CATALYST",
-   "parts": {
-    "credibility": 19,
-    "relevance": 25,
-    "impact": 20,
-    "novelty": 15,
-    "timing": 12
-   },
-   "impact": 9,
-   "s": "building",
-   "c": "high",
-   "sources": [
-    {
-     "name": "CoinGabbar",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdnRxZmxTT2sxWlZHVFNVZ3AtMU5OVW5NczhDODBzdU45VnY2UEF2MUM2VEptSmY3WWwyUzBVWUlOYm1zei1ZV0ZySk81ZlBxUFV4VjJOSFhxU1A1aVBCeUNscTVxNnZHLTNWbGtXSFZlRmtaNWxqMHRrZUYzM2oxWlFsRQ?oc=5"
-    },
-    {
-     "name": "theblock.co",
-     "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852"
-    }
-   ],
-   "missing": "Total recovery amounts and full list of impacted assets."
-  },
-  {
-   "t": "Upbit January Delistings",
+   "t": "Upbit January Delistings and Caution Alerts",
    "type": "delisting",
    "status": "confirmed_upcoming",
-   "event_date": "2027-01-31",
+   "event_date": "2027-01-01",
    "coins": [
     "WAVES",
     "CVC",
@@ -51,18 +13,101 @@
     "REI"
    ],
    "rel": "direct",
-   "b": "Upbit announced January delistings for tokens including WAVES, CVC, AHT, REI, and INIT.",
+   "b": "Upbit has flagged 21 coins with caution alerts due to surging volumes and announced upcoming January delistings for WAVES, CVC, AHT, REI, and INIT.",
    "per": {
-    "WAVES": "Scheduled for delisting on Upbit in January.",
-    "CVC": "Scheduled for delisting on Upbit in January."
+    "WAVES": "Facing delisting on Upbit in January."
    },
    "direction": "negative",
-   "quality": 83,
+   "quality": 87,
    "label": "NEGATIVE CATALYST",
+   "parts": {
+    "credibility": 12,
+    "relevance": 25,
+    "impact": 20,
+    "novelty": 15,
+    "timing": 15
+   },
+   "impact": 9,
+   "s": "building",
+   "c": "high",
+   "sources": [
+    {
+     "name": "OneBullEx",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWW1fa2VXblRraElLSGdwVGRjb3hxREFIM1JreUJUV1E0S0h4OTJlTXMwRHZrTkdpeXpLaGk4S0pjMDFkenFBVW04bmkxZ3RKbG9Ib2hrdTdEWFVEVWVJSy1FOHU2TzBvN0trM3RIV0JOVWVmSVBBYlNZSTdBQWZtaEtQTWhXelRUWkZaanZMZi1rbUhrZ2dmNGw5dzlWZTNwUWREMVRDRlhUb09YSkstRWVDajBNWjA?oc=5"
+    },
+    {
+     "name": "icobench.com",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1OW5paUtNUDhNN1JTQjA4bEt4Mnh5Vi1tQ2tLTkNuaEtYajhjMDB4RUZzeEt3dGZVQzFLTXRXdXg0QThnclBFc2ZDejJlTlpES3Y1RDl0eFJMN3QwcTdXbEVwVXhDOG9nM19NSkw4TXk2b0U4cE5pZTBYbm02bGc?oc=5"
+    },
+    {
+     "name": "TOKENPOST",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43VmZaUjBtTDZMM0VvTUdPYUtuNDRxTVZ0MWd2aFItc3BwSkVHYkExQm5kcXJFSEpvN2NiTEwweXR1a3ZDTGd2elU5WmJBRkZkNFp3SWFkWHNoQQ?oc=5"
+    }
+   ],
+   "missing": "Exact dates for the January delistings other than the month."
+  },
+  {
+   "t": "Bittensor TAO Rallies on Daily Token Burns",
+   "type": "burn",
+   "status": "ongoing",
+   "event_date": null,
+   "coins": [
+    "TAO"
+   ],
+   "rel": "direct",
+   "b": "Bittensor's TAO has rallied as a continuous daily burn of 1,000 TAO tokens commenced alongside positive AI sentiment.",
+   "per": {
+    "TAO": "Benefiting from a 1,000 TAO daily token burn program."
+   },
+   "direction": "positive",
+   "quality": 84,
+   "label": "STRONG CATALYST",
+   "parts": {
+    "credibility": 12,
+    "relevance": 25,
+    "impact": 20,
+    "novelty": 15,
+    "timing": 12
+   },
+   "impact": 8,
+   "s": "building",
+   "c": "high",
+   "sources": [
+    {
+     "name": "Stocktwits",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNLXgwTXF3V2RTb0tZMHE5TXhGZ0NydWV1NFp1WEJCS1AwNzVJSjVRZ19LWmVCQUg5eERUNVhyLTZOdDR3bnhnQUFxNjBEaWJYVTJOOXAyTzBUNmRhUGdKWDZqZ3c2V0pSWVlHaW5PTHlOREtmNlFIZ3JHeVlqYnAzNTBKNHlrTGJVUkhaU1hhWDUxbEFQUFE1UGJvNHpoTXZBXy1VMDZ0X25KVk9XdFQ2cmdrWnA5Qnk5NFpCWnQ3SVI2eXBUNUJRaXRzYnhwc1ZudG9zT3k3d0hPZUFKQW1Yd0NLdWwzVGNy?oc=5"
+    },
+    {
+     "name": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQVlFCbTZLUVdkY19QMTU1QlZkQUkxZWs3V1JQV3hnOXhYMENaNE1YWnhmdmk4b09OSXFzMmtSZEJMQ3Q4dDJ2Tkx0SjRsRmZFMmZlS3FLX1FRdUpja1lTM0ZUeVFzYkZaTWpUMjRxVkJJZWk3TF9MQlBQdlVDX0o3bjJBVFZBbUNWNnFJYkF6MG5KU2pUaGRETXBYcHJjbm5pTlFneGdfTVFJV1lleGpXbE53ZFVnRzNJcFpqRUdYZjAwQk9iWkZzeXJ5VlplbktfRER5MEZYMW4zTnpKaHYwN2E1RDVzWUR1Z1ZoZFFRaw?oc=5"
+    },
+    {
+     "name": "Crypto Briefing",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1YSjA5SUdLR2dIeGtsaEMtOHBRVFRTRnNqc1VMUVMtU2s4RDRBbFd0T3YzUXpXZHFlV0tIS1pDLVMwSWV0SXZleHlQVWJZMlNlWDhYVk1pSUZCRmlGd2hyU3BVUzR0QUk3VGZTTHQwNzhWUjg?oc=5"
+    }
+   ],
+   "missing": "End date of the daily burn program."
+  },
+  {
+   "t": "Telcoin Treasury Council Approves 20 Billion Token Proposal",
+   "type": "treasury",
+   "status": "officially_announced",
+   "event_date": null,
+   "coins": [
+    "TEL"
+   ],
+   "rel": "direct",
+   "b": "The Telcoin Treasury Council has approved a major proposal concerning 20 billion TEL tokens.",
+   "per": {
+    "TEL": "Treasury council approved a 20 billion token proposal."
+   },
+   "direction": "positive",
+   "quality": 75,
+   "label": "STRONG CATALYST",
    "parts": {
     "credibility": 8,
     "relevance": 25,
-    "impact": 20,
+    "impact": 12,
     "novelty": 15,
     "timing": 15
    },
@@ -71,53 +116,11 @@
    "c": "high",
    "sources": [
     {
-     "name": "icobench.com",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1OW5paUtNUDhNN1JTQjA4bEt4Mnh5Vi1tQ2tLTkNuaEtYajhjMDB4RUZzeEt3dGZVQzFLTXRXdXg0QThnclBFc2ZDejJlTlpES3Y1RDl0eFJMN3QwcTdXbEVwVXhDOG9nM19NSkw4TXk2b0U4cE5pZTBYbm02bGc?oc=5"
+     "name": "Kriptofoni",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE04YXJqemN1UkdIUUtZRVhHaXZSTnNLbjBrc1IybTNqeFRYRWMzbEwzb0pqYmYzV2NTUXZkMXhMNTBSMjJCVGRZMWJjVXkwdEFudDVpaVJ1RmxidEpGNEVuWXNBaXV5a0RiUTFZWjQ5VWt0U3k3QXhOdVJFUQ?oc=5"
     }
    ],
-   "missing": "Exact dates within January for each token."
-  },
-  {
-   "t": "Ondo Explores Tokenized Japanese ETFs",
-   "type": "partnership",
-   "status": "ongoing",
-   "event_date": null,
-   "coins": [
-    "ONDO"
-   ],
-   "rel": "direct",
-   "b": "Ondo Finance and Asset Management One are exploring tokenized Japanese ETFs as part of Ondo's ongoing Asian expansion push.",
-   "per": {
-    "ONDO": "Tokenized product expansion into Japanese markets could increase utility."
-   },
-   "direction": "positive",
-   "quality": 76,
-   "label": "STRONG CATALYST",
-   "parts": {
-    "credibility": 12,
-    "relevance": 25,
-    "impact": 12,
-    "novelty": 15,
-    "timing": 12
-   },
-   "impact": 8,
-   "s": "building",
-   "c": "high",
-   "sources": [
-    {
-     "name": "Cryptonews.net",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zVmtZeWwwNXpzeU83YllyYUdQelRid2NOcF9KSGVtTFA5RkQ3OER6RnFGZTY4VnVDcktGcVJQVXpfNVF4WW93Q3RoYzNDOFZMWTloRC1BZVFiZw?oc=5"
-    },
-    {
-     "name": "Coinspeaker",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNlFxX2FOemxRMUZUWEtNWGhfZnBmaHZleHhUSDNFZjUzRUZmamJqOTg4STF3dEVIZUhfZVZPbWwxd2NlZmtNOUI1d1ZtaUFxZEE4M1hjUTBvYXh4X3RvSENfdHNDaGg3TmJrbmZmdzdvSHpLTzZSVDRuckJ2RGkzbnkxM2bSAYoBQVVfeXFMTVV1ZW9DRnA3cjV6VTZkS09HUUV3QlpybmNVa1dCN3NjX0NCOXBWaU90Q0Y0RklwLVdSVVJ2b0JMNTg5eEF3NmZiZFFESllEejZ1NnNDZEZtakU5V1VWQWRZeHFTMW1LM3RwVmFOMWdpSlhVcU1uYlRabUxBN1Z6Vy1KTGZ1R2ZrWldn?oc=5"
-    },
-    {
-     "name": "Pluang",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZlRZY3hRN1o5bWpFMEd1dkUwSHNKS0lnT0ZLYjYzVUdhOU1fOHBOcGJkemN1bkxZYlh5anEwYjBtTmNvOFNKd1hyS0t1bmtCQ0loOHFsUWtrcTB2M3hGWGlyZ2FCQlo2SDFMM05lV0xqeXVwOVAtS0ExLWU4cmZIZUhFR0JmT0o1Q0QzbE0ySXIyaEU?oc=5"
-    }
-   ],
-   "missing": "Launch timelines and regulatory approvals."
+   "missing": "Implementation timeline and specific utility or allocation details of the 20 billion tokens."
   }
  ]
 }
