@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-28T03:02:58.679519+00:00",
+ "updated": "2026-12-28T11:20:01.280281+00:00",
  "cards": [
   {
-   "t": "Injective Frontier Testnet Approval",
+   "t": "Scroll Upgrade Deadline",
    "type": "mainnet",
    "status": "confirmed_upcoming",
-   "event_date": null,
+   "event_date": "2026-12-31",
    "coins": [
-    "INJ"
+    "SCR"
    ],
    "rel": "direct",
-   "b": "The Injective community has approved a proposal for the Frontier post-quantum testnet, which is set to launch as the network's first public testnet.",
+   "b": "Users are required to secure their SCR and DeFi funds as part of a pending protocol upgrade by December 31.",
    "per": {
-    "INJ": "Community approval secures the path for the upcoming Frontier post-quantum testnet launch."
+    "SCR": "Requires user action to secure assets before the deadline."
    },
    "direction": "positive",
    "quality": 75,
@@ -29,45 +29,84 @@
    "c": "high",
    "sources": [
     {
-     "name": "WEEX",
-     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQU3Fxb05xZnU3S0lzTjZ5U1ctNEIzd1M2WXhJS3NjNHdzVlJUcmxSTDlkRkhrUHc1eUVOY0hYT0pNTklDMG15RHhaYzZkRXJNdVBIZDZ1ZmQtaS1FN3dvVVltUEFYempRcDhGNjlXQWV5NEVYQzAtSWl1OGIydlJoV2s5WEZoX2RveGVhQmozc1VkY2hoMFBTM2hMdUd6VU9DSDdBVFJVbzMtbnIzd3hHaGxUOE1aWG5MMGNwOVpRVWo4SkZNS1lBOXN6WkNtY3AwNFlueElmeUhKc1NEQVpGZHNjbExBZl9RRTdHQjhkOFhHZw?oc=5"
+     "name": "CryptoTicker.io",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNGNTT3VQYlZNUmZqWmZFaVFhcWZnaHFNSHh3cWVWMnBUQ3B3MG05YW1LVnotRlhaVTBuaU9kYURWZTIyUlptbE9qWURMa0xIcEIwRE4zWmY2MVM4eHY1SHFKdTdSeU4zYlN1U2VQZFl4VnBncmxpMzVDRnlwREtkTEJiZDdSNGUtblpiNUNGcw?oc=5"
+    },
+    {
+     "name": "CryptoTicker.io",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9xZkFHVmNYSVljRFFmaUhiN2dsMUhma2lYckk0RjZHdVl3RTF2TEwtQTJqY01GSS1jd05vZktUbE9NajFjVzhwRldIWWVQMVlScGVHeGxXU2NKUVRZbm9STloyZElTSkJTM29iLWE3UUpiM2h3YU1tZA?oc=5"
     }
    ],
-   "missing": "Specific launch date"
+   "missing": "Specific details on the consequences if funds are not moved."
   },
   {
-   "t": "Telcoin Treasury Proposal Approved",
-   "type": "treasury",
+   "t": "GOPAX Resumes Deposits and Withdrawals",
+   "type": "other",
+   "status": "ongoing",
+   "event_date": null,
+   "coins": [
+    "BTC",
+    "ETH"
+   ],
+   "rel": "direct",
+   "b": "Binance-controlled exchange GOPAX has partially resumed deposit and withdrawal services following a 52-day halt due to a security threat.",
+   "per": {
+    "GOPAX": "Restoring trading functionality in stages."
+   },
+   "direction": "positive",
+   "quality": 68,
+   "label": "MODERATE CATALYST",
+   "parts": {
+    "credibility": 17,
+    "relevance": 12,
+    "impact": 12,
+    "novelty": 15,
+    "timing": 12
+   },
+   "impact": 7,
+   "s": "building",
+   "c": "medium",
+   "sources": [
+    {
+     "name": "cointelegraph.com",
+     "url": "https://cointelegraph.com/news/gopax-resumes-crypto-deposits-withdrawals-52-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    }
+   ],
+   "missing": "Full timeline for complete functionality restoration."
+  },
+  {
+   "t": "21Shares Closing Dogecoin ETF",
+   "type": "delisting",
    "status": "officially_announced",
    "event_date": null,
    "coins": [
-    "TEL"
+    "DOGE"
    ],
    "rel": "direct",
-   "b": "The Telcoin Treasury Council has approved a proposal involving 20 billion tokens.",
+   "b": "21Shares is shutting down its 2x Dogecoin ETF along with five other funds.",
    "per": {
-    "TEL": "Treasury Council approval of a 20 billion token proposal signals potential ecosystem activity."
+    "DOGE": "Loss of a derivative product vehicle."
    },
-   "direction": "positive",
-   "quality": 75,
-   "label": "STRONG CATALYST",
+   "direction": "negative",
+   "quality": 68,
+   "label": "NEGATIVE CATALYST",
    "parts": {
     "credibility": 8,
     "relevance": 25,
-    "impact": 12,
+    "impact": 5,
     "novelty": 15,
     "timing": 15
    },
-   "impact": 8,
+   "impact": 7,
    "s": "building",
-   "c": "high",
+   "c": "medium",
    "sources": [
     {
-     "name": "Kriptofoni",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE04YXJqemN1UkdIUUtZRVhHaXZSTnNLbjBrc1IybTNqeFRYRWMzbEwzb0pqYmYzV2NTUXZkMXhMNTBSMjJCVGRZMWJjVXkwdEFudDVpaVJ1RmxidEpGNEVuWXNBaXV5a0RiUTFZWjQ5VWt0U3k3QXhOdVJFUQ?oc=5"
+     "name": "Cryptonews.net",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XSkNHc0hHZlFLZU1zcUNNR2R6STQ0TGtKdUE0NmVCU2I5WWQtcnF3a3Y5bUVKWGVSSEVYTV9JYkNVbFRwOGp4NUlfNGctRW9sZklZV3JGTlE1Zw?oc=5"
     }
    ],
-   "missing": "Purpose of the 20 billion token usage"
+   "missing": "Exact effective date of the closure."
   }
  ]
 }
