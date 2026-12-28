@@ -1,4 +1,73 @@
 {
- "updated": "2026-12-27T23:27:39.885269+00:00",
- "cards": []
+ "updated": "2026-12-28T03:02:58.679519+00:00",
+ "cards": [
+  {
+   "t": "Injective Frontier Testnet Approval",
+   "type": "mainnet",
+   "status": "confirmed_upcoming",
+   "event_date": null,
+   "coins": [
+    "INJ"
+   ],
+   "rel": "direct",
+   "b": "The Injective community has approved a proposal for the Frontier post-quantum testnet, which is set to launch as the network's first public testnet.",
+   "per": {
+    "INJ": "Community approval secures the path for the upcoming Frontier post-quantum testnet launch."
+   },
+   "direction": "positive",
+   "quality": 75,
+   "label": "STRONG CATALYST",
+   "parts": {
+    "credibility": 8,
+    "relevance": 25,
+    "impact": 12,
+    "novelty": 15,
+    "timing": 15
+   },
+   "impact": 8,
+   "s": "building",
+   "c": "high",
+   "sources": [
+    {
+     "name": "WEEX",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQU3Fxb05xZnU3S0lzTjZ5U1ctNEIzd1M2WXhJS3NjNHdzVlJUcmxSTDlkRkhrUHc1eUVOY0hYT0pNTklDMG15RHhaYzZkRXJNdVBIZDZ1ZmQtaS1FN3dvVVltUEFYempRcDhGNjlXQWV5NEVYQzAtSWl1OGIydlJoV2s5WEZoX2RveGVhQmozc1VkY2hoMFBTM2hMdUd6VU9DSDdBVFJVbzMtbnIzd3hHaGxUOE1aWG5MMGNwOVpRVWo4SkZNS1lBOXN6WkNtY3AwNFlueElmeUhKc1NEQVpGZHNjbExBZl9RRTdHQjhkOFhHZw?oc=5"
+    }
+   ],
+   "missing": "Specific launch date"
+  },
+  {
+   "t": "Telcoin Treasury Proposal Approved",
+   "type": "treasury",
+   "status": "officially_announced",
+   "event_date": null,
+   "coins": [
+    "TEL"
+   ],
+   "rel": "direct",
+   "b": "The Telcoin Treasury Council has approved a proposal involving 20 billion tokens.",
+   "per": {
+    "TEL": "Treasury Council approval of a 20 billion token proposal signals potential ecosystem activity."
+   },
+   "direction": "positive",
+   "quality": 75,
+   "label": "STRONG CATALYST",
+   "parts": {
+    "credibility": 8,
+    "relevance": 25,
+    "impact": 12,
+    "novelty": 15,
+    "timing": 15
+   },
+   "impact": 8,
+   "s": "building",
+   "c": "high",
+   "sources": [
+    {
+     "name": "Kriptofoni",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE04YXJqemN1UkdIUUtZRVhHaXZSTnNLbjBrc1IybTNqeFRYRWMzbEwzb0pqYmYzV2NTUXZkMXhMNTBSMjJCVGRZMWJjVXkwdEFudDVpaVJ1RmxidEpGNEVuWXNBaXV5a0RiUTFZWjQ5VWt0U3k3QXhOdVJFUQ?oc=5"
+    }
+   ],
+   "missing": "Purpose of the 20 billion token usage"
+  }
+ ]
 }
