@@ -1,34 +1,110 @@
 {
- "updated": "2026-12-28T21:37:29.961598+00:00",
+ "updated": "2026-12-29T03:59:49.152462+00:00",
  "cards": [
   {
-   "t": "Strategy Pauses Bitcoin Purchases and Executes $243M STRC Share Buyback",
-   "type": "buyback",
+   "t": "Aave Approves Up to $63M to Settle Kelp Exploit Debt",
+   "type": "treasury",
    "status": "confirmed_upcoming",
    "event_date": null,
    "coins": [
-    "BTC",
-    "STRC"
+    "AAVE",
+    "ETH"
    ],
    "rel": "direct",
-   "b": "Strategy paused its Bitcoin purchases after raising $300 million through common stock sales, choosing instead to spend $243 million to buy back preferred shares (STRC) and allocate $57.4 million to its cash balance.",
+   "b": "Aave approved up to $63 million to settle debt stemming from the Kelp exploit and moved to accelerate the unwind of $477 million in leveraged ETH loans backed by rsETH.",
    "per": {
-    "BTC": "Strategy paused its routine Bitcoin purchases for the week, altering its accumulation trend.",
-    "STRC": "Strategy repurchased $243 million in preferred shares using proceeds from common stock sales."
+    "AAVE": "Treasury holdings outside native tokens may be reduced to cover the debt.",
+    "ETH": "Deleveraging of large ETH positions could impact market dynamics."
    },
    "direction": "mixed",
-   "quality": 96,
+   "quality": 84,
    "label": "STRONG CATALYST",
    "parts": {
-    "credibility": 21,
+    "credibility": 17,
     "relevance": 25,
+    "impact": 12,
+    "novelty": 15,
+    "timing": 15
+   },
+   "impact": 8,
+   "s": "building",
+   "c": "high",
+   "sources": [
+    {
+     "name": "cointelegraph.com",
+     "url": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+     "name": "cointelegraph.com",
+     "url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    }
+   ],
+   "missing": "Timeline for the complete unwind of the leveraged positions"
+  },
+  {
+   "t": "Mt. Gox Moves 34,358 BTC to Fresh Addresses",
+   "type": "other",
+   "status": "confirmed_upcoming",
+   "event_date": null,
+   "coins": [
+    "BTC"
+   ],
+   "rel": "direct",
+   "b": "Mt. Gox-linked wallets transferred 34,358 BTC ($1.66 billion) to new, unlabeled addresses, nearly emptying the defunct exchange's remaining stash.",
+   "per": {
+    "BTC": "Potential overhang from the final distribution of Mt. Gox funds."
+   },
+   "direction": "negative",
+   "quality": 81,
+   "label": "NEGATIVE CATALYST",
+   "parts": {
+    "credibility": 19,
+    "relevance": 12,
     "impact": 20,
     "novelty": 15,
     "timing": 15
    },
-   "impact": 10,
+   "impact": 8,
    "s": "building",
    "c": "high",
+   "sources": [
+    {
+     "name": "decrypt.co",
+     "url": "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash"
+    },
+    {
+     "name": "theblock.co",
+     "url": "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896"
+    }
+   ],
+   "missing": "Exact distribution schedule to creditors"
+  },
+  {
+   "t": "Strategy Repurchases $243M in Preferred Shares",
+   "type": "buyback",
+   "status": "completed",
+   "event_date": null,
+   "coins": [
+    "BTC"
+   ],
+   "rel": "indirect",
+   "b": "Strategy raised $300 million through common stock sales, spending $243 million to buy back STRC preferred shares while pausing bitcoin purchases for the week.",
+   "per": {
+    "BTC": "Temporary pause in corporate Bitcoin accumulation by its largest holder."
+   },
+   "direction": "mixed",
+   "quality": 66,
+   "label": "COMPLETED CATALYST",
+   "parts": {
+    "credibility": 21,
+    "relevance": 12,
+    "impact": 12,
+    "novelty": 15,
+    "timing": 6
+   },
+   "impact": 7,
+   "s": "fading",
+   "c": "medium",
    "sources": [
     {
      "name": "cointelegraph.com",
@@ -43,49 +119,7 @@
      "url": "https://www.theblock.co/news/markets/2026-12-28-strategy-skips-bitcoin-purchases-spends-243-million-strc-buyback-strive-adds-94-btc-457923"
     }
    ],
-   "missing": "Exact dates of the upcoming stock transactions and the duration of the Bitcoin purchase pause."
-  },
-  {
-   "t": "Mt. Gox-Linked Wallets Transfer $1.66 Billion in Bitcoin to Fresh Addresses",
-   "type": "other",
-   "status": "confirmed_upcoming",
-   "event_date": null,
-   "coins": [
-    "BTC"
-   ],
-   "rel": "direct",
-   "b": "Wallets linked to Mt. Gox moved approximately 34,358 BTC valued at $1.66 billion to new, unlabeled addresses, leaving the defunct estate's tracked balance nearly empty. The movement has triggered market anxiety over potential creditor distributions or sales.",
-   "per": {
-    "BTC": "Potential overhang from Mt. Gox fund movements pressured Bitcoin prices near $48,500."
-   },
-   "direction": "negative",
-   "quality": 96,
-   "label": "NEGATIVE CATALYST",
-   "parts": {
-    "credibility": 21,
-    "relevance": 25,
-    "impact": 20,
-    "novelty": 15,
-    "timing": 15
-   },
-   "impact": 10,
-   "s": "building",
-   "c": "high",
-   "sources": [
-    {
-     "name": "cointelegraph.com",
-     "url": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-     "name": "decrypt.co",
-     "url": "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash"
-    },
-    {
-     "name": "theblock.co",
-     "url": "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896"
-    }
-   ],
-   "missing": "The ultimate destination of the transferred Bitcoin and whether distribution to creditors has officially commenced."
+   "missing": "Future capital allocation plans between STRC buybacks and Bitcoin purchases"
   }
  ]
 }
