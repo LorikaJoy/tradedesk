@@ -1,22 +1,106 @@
 {
- "updated": "2026-12-29T19:57:34.468238+00:00",
+ "updated": "2026-12-30T01:12:19.860370+00:00",
  "cards": [
   {
-   "t": "Upbit Lists MAGMA, ICNT, and FRAX",
-   "type": "listing",
+   "t": "21Shares US Crypto ETF Liquidations",
+   "type": "etf",
    "status": "confirmed_upcoming",
-   "event_date": "2025-12-29",
+   "event_date": "2027-01-28",
    "coins": [
-    "MAGMA",
-    "ICNT",
-    "FRAX"
+    "DOGE",
+    "SOL",
+    "ETH"
    ],
    "rel": "direct",
-   "b": "Upbit is listing MAGMA, FRAX, and ICNT, with ICNT scheduled for the Korean Won market on Dec. 29. The listings triggered pre-notice rallies and subsequent trading delays for some of the tokens.",
+   "b": "21Shares is shutting down 9 US digital-asset ETFs in January, including its Dogecoin, Solana staking, and Ether staking ETFs.",
    "per": {
-    "MAGMA": "Listed on Upbit after a pre-notice rally and a 3-hour trading delay.",
-    "ICNT": "Scheduled for Upbit's Korean Won market on December 29.",
-    "FRAX": "Listed on Upbit, with trading beginning in the Bitcoin market following delays."
+    "DOGE": "21Shares Dogecoin ETF (TDOG) liquidating, last trading day Jan 28, 2027.",
+    "SOL": "Solana staking ETF slated for closure.",
+    "ETH": "Ether staking ETF slated for closure."
+   },
+   "direction": "negative",
+   "quality": 96,
+   "label": "NEGATIVE CATALYST",
+   "parts": {
+    "credibility": 21,
+    "relevance": 25,
+    "impact": 20,
+    "novelty": 15,
+    "timing": 15
+   },
+   "impact": 10,
+   "s": "building",
+   "c": "high",
+   "sources": [
+    {
+     "name": "Quantisnow",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdTREX3BIbS16UTRqMEJOZk9WV2EtX2REdUhmVXVDOFlFTW5iTmktN05ucV93WHlEbXFsc0ZGTVRsWHE3cThqN1g4NnZKZHc2R0pvdWhCTkZEZGFxWXBqNEwtLVJaUzFvTXJ2eHdFN1JXVzRLY1FUR0pOWmxLRzZLYUZ6RDZjdS1JQWNHUQ?oc=5"
+    },
+    {
+     "name": "MLQ.ai",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMzNvZFBlQTJYYU8yU3d3RUc4UXBUZF9vcHV2VlJVTzNYVXE1cXpzZThEaXFaQWZoT1ZrXzMzaDhHaGpCMkFVTEZmX3lLUDh0V2hkTmxTNjVlWVJHdlc5V2IyZWc2b3NJZG83WTFkZkVQcFpoOXp2TlpEdXVvdnBUdVNBWkM5UFBkTDBCTVVnZlNQN2M?oc=5"
+    },
+    {
+     "name": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMDRxZGo3V0FldjVULVh0YWsxVjh5azNVeWRnNFM3WF9QbGViMWdEeW9YZ3h6UTRZTUwyZ18zWVpRREZKeXIzc1ZKU2x3RDRjSEVicG5PNnU3RV83YUFUVGtzTlFyM2JNQjdTRHBDTS0tUklzWENLNy0zSFdzSlNZdS1xa1MxSkdmdTd0d1laLXR1UDdmWFR3MWRIay1aOC1JQ3JrSXNNVmRGakJCUHpFcEN6dGloUVlxTGw5R19DZGhsb0tWWU9WRi1tNjN1N0tKZDFF?oc=5"
+    },
+    {
+     "name": "bloomingbit",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1uV280WV9uVmg0b0VER3A2ZVVDVlRqNmhvd1lDOTJqd2FEMjM3Y1dDU3NfajUzZWk2aWdyZ2puMDViVWJsUnN1RDJHY3FTME5jQ2xPbA?oc=5"
+    }
+   ],
+   "missing": "Final net asset value distribution dates"
+  },
+  {
+   "t": "Ethereum Mainnet Security Upgrade",
+   "type": "mainnet",
+   "status": "confirmed_upcoming",
+   "event_date": "2027-01-07",
+   "coins": [
+    "ETH"
+   ],
+   "rel": "direct",
+   "b": "Ethereum's mainnet security upgrade has been moved forward to January 7 to pause attester slashing and accelerate quantum-resistant efforts.",
+   "per": {
+    "ETH": "Mainnet upgrade advancing to January 7 to protect validators."
+   },
+   "direction": "positive",
+   "quality": 94,
+   "label": "STRONG CATALYST",
+   "parts": {
+    "credibility": 19,
+    "relevance": 25,
+    "impact": 20,
+    "novelty": 15,
+    "timing": 15
+   },
+   "impact": 9,
+   "s": "building",
+   "c": "high",
+   "sources": [
+    {
+     "name": "MEXC",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUENZUDBYbDFTZTB6SmE3Q3d3cUhvSG5zOFZpV3IyRTd1ZTVIaUlMeWdGRUp2Ym5XRFRmTEhZYmJPZlJHWmhYZERhenVCVU1BSXdGcF9Ebnk5alJIcFB1S3dYX0FHTFQzelhmT3dCZVdsQm1kYURkdlgydTNEMUlyNG4xT2Q4R0R6Ti1aWHhiT1M1QjRkWUx4RDRvU0pqaG1BaW0zV3JGU2E?oc=5"
+    },
+    {
+     "name": "cointelegraph.com",
+     "url": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    }
+   ],
+   "missing": "Exact block number for the upgrade"
+  },
+  {
+   "t": "Upbit Lists Magma Finance (MAGMA)",
+   "type": "listing",
+   "status": "confirmed_upcoming",
+   "event_date": null,
+   "coins": [
+    "MAGMA"
+   ],
+   "rel": "direct",
+   "b": "Magma Finance's MAGMA token surged following an Upbit listing notice, with trading opening against Bitcoin and USDT after a brief delay.",
+   "per": {
+    "MAGMA": "Listed on Upbit, driving a major price surge."
    },
    "direction": "positive",
    "quality": 87,
@@ -33,9 +117,97 @@
    "c": "high",
    "sources": [
     {
+     "name": "Bitcoin Foundation",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQM3pjZjBHMnM1S1ZJTVktT1FWeFZYY0pTZHJMQkFUbzVkUGhCbmhsbDM2TjgydmNWbmdPS1pUMm8xRTd4OG1uQjZVdGJQV2xma2VGdGhqeHZvZHdoV2RQbHJwN29kanBvTWhKamRfaVZ4Y1NZNnNRWWZLSlVDWGNoaUl6YnJjZFhqUnlRR0I3Ym5hOXBrdDRNRk5sYkltSzkxRVllbnVfZlh0QQ?oc=5"
+    },
+    {
      "name": "Crypto News",
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNnByMnl0ZklrRlV6WVFjQmZtSmhCNjFsR1NaZDliaWxMeUdWZFVyWFdyLUdUNy1vOGFpMlAyVk0xTWVCbkpMMXJYV3dPX00tbkNiQk5Lb0xYeXlLaE52MHh6d1ZHdnVwVm02UnJPQThaRDFlZDRKVGp2bVdMWlROS1BIQklpQWhsRWRvVA?oc=5"
     },
+    {
+     "name": "The Defiant",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNURKVnRIOGJETDN6eXFMYXp1eHg1V0dHNXFpRmI5eVpiVDRwTUZlVVAxcnhHcXY5OGxnemFLdlI4Q1ZZNmY4NTB6cTUwSERXM3NSR3FWTzAyQ1VocHhPVXZoMlZvekY2Qk1aWUZwWVRQbWZUVmdQanB2WDFERGxXdi1MdElYUGJCV2xv?oc=5"
+    },
+    {
+     "name": "bloomingbit",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBlcWtCZnJWZE9zYVZoX1k3WjVfUmFhTmQxMy1ZNXhtMnlGclNhelhac19kdDc4eE9RLS1Xcm16V3B4dkp4LW1hLXA3ajBBNTdESW1NYg?oc=5"
+    }
+   ],
+   "missing": "Exact trading start time"
+  },
+  {
+   "t": "Upbit Lists Frax (FRAX)",
+   "type": "listing",
+   "status": "confirmed_upcoming",
+   "event_date": null,
+   "coins": [
+    "FRAX"
+   ],
+   "rel": "direct",
+   "b": "Frax token was listed on Upbit in the Bitcoin market following initial delays and subsequent price volatility.",
+   "per": {
+    "FRAX": "Added to Upbit's Bitcoin market."
+   },
+   "direction": "positive",
+   "quality": 87,
+   "label": "STRONG CATALYST",
+   "parts": {
+    "credibility": 12,
+    "relevance": 25,
+    "impact": 20,
+    "novelty": 15,
+    "timing": 15
+   },
+   "impact": 9,
+   "s": "building",
+   "c": "high",
+   "sources": [
+    {
+     "name": "Startup Fortune",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTU5mX09XRUtqWmVxS3otSnFkaWN5bmhWM1ZYMHoxR2hGNXRaYUs4V2pUUlpPZ2lOMkU4OFNrSmRaOGhpNE1oNGRiR0YzWnhGalFPQ01ya3FPN2ppb3haWmxoU3QtLTNBQlpVZDNZVzdPTm53UGkxU0ZPaF9sdUxkZHYtMGpHNkVx?oc=5"
+    },
+    {
+     "name": "Startup Fortune",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPM25xbFljOVZNZkpSdlhIMUNzQlVzTjM3bGJyTkpnZVdBNTkwMkl3ZldtUUpVZ0JCN1lfckVNb1BtWElvS3UyTXMySS15WWdxemotRVZyQ3dCWkZJd0RSdjBjOXRDY19iYklmUzdqUVBIdVY4enhmdkJSc3o2YkgwbURXR0hYRE9WaTVUVDBabXFDUlRQUWsyY1MzeDIta3dlemh3?oc=5"
+    },
+    {
+     "name": "KuCoin",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUTBUbVNmanUwemFKa01fNWVoQ0MzQkFEaWt5dGgwTzVWeWYyVG95Ul95OWVGTWNDeFV5eXdmYVB0bVZpT3ZoUENkc1BTSVFtY1piVkNOa0lSdGs4OGU2UGJjQXBRQVFoS3FxZWExSTRVZ3ExNFB2NlRxcTB0UTl6NmEwam1hOVVkOTYtZTdYVFRuVEJxSDI1Rm5MYXhMVDR2U2dWVV94X2FITkpMNjNJ?oc=5"
+    },
+    {
+     "name": "Kriptofoni",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0wVFZOU2x2QmJpX1pkYXZTbzl5Q0p0MzFsOGxTSzVHS3BRVEdPRnZLdE1wWUZhZy1uQ19lQ1JKVDVWXzBwY1JJeGhXMUlOdWRONENZUmNacEc4TlZaUzVNY3JIXzh4YUFpQUJiWA?oc=5"
+    }
+   ],
+   "missing": "Exact opening hour of trading"
+  },
+  {
+   "t": "Upbit Lists Impossible Cloud Network (ICNT)",
+   "type": "listing",
+   "status": "confirmed_upcoming",
+   "event_date": "2025-12-29",
+   "coins": [
+    "ICNT"
+   ],
+   "rel": "direct",
+   "b": "Upbit listed ICNT in its Korean Won market on December 29, capturing significant trading volume in its initial hours.",
+   "per": {
+    "ICNT": "Listed in Upbit's KRW market."
+   },
+   "direction": "positive",
+   "quality": 87,
+   "label": "STRONG CATALYST",
+   "parts": {
+    "credibility": 12,
+    "relevance": 25,
+    "impact": 20,
+    "novelty": 15,
+    "timing": 15
+   },
+   "impact": 9,
+   "s": "building",
+   "c": "high",
+   "sources": [
     {
      "name": "KuCoin",
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUTBUbVNmanUwemFKa01fNWVoQ0MzQkFEaWt5dGgwTzVWeWYyVG95Ul95OWVGTWNDeFV5eXdmYVB0bVZpT3ZoUENkc1BTSVFtY1piVkNOa0lSdGs4OGU2UGJjQXBRQVFoS3FxZWExSTRVZ3ExNFB2NlRxcTB0UTl6NmEwam1hOVVkOTYtZTdYVFRuVEJxSDI1Rm5MYXhMVDR2U2dWVV94X2FITkpMNjNJ?oc=5"
@@ -47,30 +219,80 @@
     {
      "name": "TOKENPOST",
      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE92Q1pIU3Faa1EzYmxyVXNneUd1MHQ1ZXJOVTBuTE9GRkI4aVlNM01nWU9jbElua2tQdmloVERzQlF6NjFXUC1SX3J4UVNaV3VCWGFvY2tvQnQ?oc=5"
+    },
+    {
+     "name": "TOKENPOST",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE84UFRvLU5wd2p2dk9HUWtNWERncDl3clhvSHplQndhdy0zZUxWb0tRVWxOY1lBdG5td2Q5S1hHY0JqYTFjUkhFYTl3RDVkbUxXTEs1QnQxeXc?oc=5"
     }
    ],
-   "missing": "Exact listing times for all tokens other than ICNT's Dec 29 date."
+   "missing": "Long-term liquidity impact"
   },
   {
-   "t": "Aave Approves Funds to Settle Kelp Exploit Debt",
-   "type": "other",
+   "t": "XRP, Cardano, SUI, and Avalanche ETFs 1-for-10 Reverse Stock Splits",
+   "type": "etf",
+   "status": "ongoing",
+   "event_date": null,
+   "coins": [
+    "XRP",
+    "ADA",
+    "SUI",
+    "AVAX"
+   ],
+   "rel": "direct",
+   "b": "Crypto exchange-traded funds tracking XRP, Cardano, SUI, and Avalanche are undergoing 1-for-10 reverse stock splits.",
+   "per": {
+    "XRP": "XRPI and Bitwise XRP ETFs implementing 1-for-10 reverse stock splits.",
+    "ADA": "ETFs undergoing reverse stock split.",
+    "SUI": "ETFs undergoing reverse stock split.",
+    "AVAX": "ETFs undergoing reverse stock split."
+   },
+   "direction": "mixed",
+   "quality": 76,
+   "label": "STRONG CATALYST",
+   "parts": {
+    "credibility": 12,
+    "relevance": 25,
+    "impact": 12,
+    "novelty": 15,
+    "timing": 12
+   },
+   "impact": 8,
+   "s": "building",
+   "c": "high",
+   "sources": [
+    {
+     "name": "CoinGape",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUURqQzRYWXBPWDVaVkRpMWNYWnhuMzBhSEhfa2dpVjB4N3R3Q1NvZk80bFVaRko4b0FXRDBIWnlEb3cxWXQ4T2J0bklSUVVIbGpXOWJBN2VhQWNZTHZIQUFXSmdfaU5pNTgxcWdSVm1oWXdlaHltVVVyblJyN0l0NkUyUzYza1F3Q1BZRXFMOXlXYm9DNE9vSTUwUTVkTHFNRFJOdURxZHRsQjJLUlBv?oc=5"
+    },
+    {
+     "name": "Howl.Link",
+     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1URU42U01BdkpGR1BFbU1OVWVKRWlBUE1FZW9zcTBtdHA4WWxQbEg1blF2MmJmcnRYeVE0?oc=5"
+    },
+    {
+     "name": "TradingNEWS",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNR1l6UWdUdGw4X0pMVmtwd0N0NFczdHhONGl6ZmpuYmt1SklvMS1ZaUlUUm1sX1IzRU0zWDNtbTh3cXg2UDJCbG1ZVTFNLTVJa1JVaDQxZkpHTHVxR05Mei1nbnAxbTZxc3d6blJmZEtrdzJoRGZGTy00MHRoVzBYeWkwU3lsWDBXY1lacTBoRG1oWVV2SXlrZ0VKSjJlTFZ5VzB2ZHg2b01UQ1l2enRncGx5dkhwQUpGRUo4SjhESkhScWNIMmc?oc=5"
+    }
+   ],
+   "missing": "Post-split trading liquidity effects"
+  },
+  {
+   "t": "Bithumb Lists DIA",
+   "type": "listing",
    "status": "confirmed_upcoming",
    "event_date": null,
    "coins": [
-    "AAVE",
-    "ETH"
+    "DIA"
    ],
    "rel": "direct",
-   "b": "Aave approved up to $63 million to settle Kelp exploit debt on Ethereum after a proposal sought to accelerate the unwind of leveraged loans backed by rsETH. The contribution may reduce Aave's non-native treasury holdings.",
+   "b": "Bithumb added DIA to its token offerings.",
    "per": {
-    "AAVE": "Treasury holdings may be reduced to fund the $63 million settlement.",
-    "ETH": "Implicated in leveraged loan unwinds tied to Kelp DAO's rsETH."
+    "DIA": "Newly added to Bithumb."
    },
-   "direction": "mixed",
-   "quality": 84,
+   "direction": "positive",
+   "quality": 75,
    "label": "STRONG CATALYST",
    "parts": {
-    "credibility": 17,
+    "credibility": 8,
     "relevance": 25,
     "impact": 12,
     "novelty": 15,
@@ -81,61 +303,11 @@
    "c": "high",
    "sources": [
     {
-     "name": "cointelegraph.com",
-     "url": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-     "name": "cointelegraph.com",
-     "url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+     "name": "KuCoin",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUTBUbVNmanUwemFKa01fNWVoQ0MzQkFEaWt5dGgwTzVWeWYyVG95Ul95OWVGTWNDeFV5eXdmYVB0bVZpT3ZoUENkc1BTSVFtY1piVkNOa0lSdGs4OGU2UGJjQXBRQVFoS3FxZWExSTRVZ3ExNFB2NlRxcTB0UTl6NmEwam1hOVVkOTYtZTdYVFRuVEJxSDI1Rm5MYXhMVDR2U2dWVV94X2FITkpMNjNJ?oc=5"
     }
    ],
-   "missing": "The exact execution date for the debt settlement and loan unwind."
-  },
-  {
-   "t": "Strategy Pauses Bitcoin Purchases for Preferred Stock Buyback",
-   "type": "buyback",
-   "status": "confirmed_upcoming",
-   "event_date": null,
-   "coins": [
-    "BTC"
-   ],
-   "rel": "direct",
-   "b": "Strategy raised $300 million through common stock sales and paused Bitcoin purchases to spend $243 million on repurchasing STRC preferred shares, adding the remaining proceeds to its cash balance.",
-   "per": {
-    "BTC": "Strategy paused its ongoing Bitcoin accumulation strategy to fund a preferred stock buyback."
-   },
-   "direction": "mixed",
-   "quality": 75,
-   "label": "STRONG CATALYST",
-   "parts": {
-    "credibility": 21,
-    "relevance": 12,
-    "impact": 12,
-    "novelty": 15,
-    "timing": 15
-   },
-   "impact": 8,
-   "s": "building",
-   "c": "high",
-   "sources": [
-    {
-     "name": "TipRanks",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYXpBQlZiSWxQVnNiMU1pQUFXWUxSang5Z0lfZTF5NFJMeElhaHYzdl9FOFJMRzJIUFJZWm1TZ0p6Rmk3SXg1Y2FCQWVMWXUtUFJMdWNmT1dqRHN4OElhcWpLUjdrUEZMQWtHb2g4XzZpV1QxenRJeWE0ZW1JdWtWdEhVNkpEWDdVUjEybUdmRE94aWJmN0NabnlNQS1xRTFLRGNOWllFV1pndV90Y3VwY3h2dnFGa2lMUGlLYzRndG4wNllEaHFxM09n?oc=5"
-    },
-    {
-     "name": "Altcoin Buzz",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBGZVRjOE9zSjRNUHh3NVhKTnVnMzY4Wm00Um1VdENjUlYwVkdZb1hLcVAwVEFiYmo2VzFBRV9rbFlsR1Bhb3VZWWotVXZUVGN2NmpXQkVEcXhIN0xOYjlNQ2E1MVJMc2FoZ05pN1IxaWt5RzBReUVN?oc=5"
-    },
-    {
-     "name": "cointelegraph.com",
-     "url": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-     "name": "decrypt.co",
-     "url": "https://decrypt.co/385676/michael-saylor-strategy-raises-300-million-buys-zero-bitcoin"
-    }
-   ],
-   "missing": "When Strategy will resume purchasing Bitcoin."
+   "missing": "Exact trading pair and time"
   }
  ]
 }
