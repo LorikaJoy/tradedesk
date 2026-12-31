@@ -1,48 +1,8 @@
 {
- "updated": "2026-12-30T21:41:04.666880+00:00",
+ "updated": "2026-12-31T01:57:04.657412+00:00",
  "cards": [
   {
-   "t": "Initia Sunsets Blockchain and Migrates Token to Ethereum",
-   "type": "mainnet",
-   "status": "confirmed_upcoming",
-   "event_date": null,
-   "coins": [
-    "INIT",
-    "ETH"
-   ],
-   "rel": "direct",
-   "b": "Initia is shutting down its blockchain after $6.8 million in exploits and migrating its INIT token to Ethereum.",
-   "per": {
-    "INIT": "Token migrating to Ethereum following blockchain shutdown.",
-    "ETH": "Receiving migrating INIT token ecosystem."
-   },
-   "direction": "mixed",
-   "quality": 94,
-   "label": "STRONG CATALYST",
-   "parts": {
-    "credibility": 19,
-    "relevance": 25,
-    "impact": 20,
-    "novelty": 15,
-    "timing": 15
-   },
-   "impact": 9,
-   "s": "building",
-   "c": "high",
-   "sources": [
-    {
-     "name": "CryptoRank",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYzZ6LWVWQ1lIZGU0WDV6T0VGQ3FvTnM2cV9sQmtOTFRDWDFONmhDUnVKZ3pXbDFxOUJ0TW9pcWM0eUI4VWJJVHIzTi1JM1JtbGVUMm1rNXA2UXotby1ySF9ybVRCcHRHNHZ0Ynlma05iZ2xoWjBBWmtmU3NxbmhRaEJtVnpSTUFFelpWMTlLMW9FZFBOWHJTU3lDUQ?oc=5"
-    },
-    {
-     "name": "theblock.co",
-     "url": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994"
-    }
-   ],
-   "missing": "Exact migration date"
-  },
-  {
-   "t": "Bittensor Suspends Blocks After $39M Hack",
+   "t": "Bittensor Network Halted After $39 Million Exploit",
    "type": "hack",
    "status": "ongoing",
    "event_date": null,
@@ -50,15 +10,15 @@
     "TAO"
    ],
    "rel": "direct",
-   "b": "Bittensor stopped producing blocks following an exploit that drained approximately $39 million from five accounts, leading to deposit and withdrawal suspensions across major exchanges.",
+   "b": "Bittensor suspended block production and deposits/withdrawals across multiple exchanges following a $39 million exploit, though co-founders pledged repayment and around $14 million has been recovered.",
    "per": {
-    "TAO": "Deposits and withdrawals suspended across Coinbase, Upbit, and Bithumb following a $39M exploit."
+    "TAO": "Dropped significantly as deposits and withdrawals were suspended across major exchanges like Coinbase, Upbit, and Bithumb."
    },
    "direction": "negative",
-   "quality": 91,
+   "quality": 93,
    "label": "NEGATIVE CATALYST",
    "parts": {
-    "credibility": 19,
+    "credibility": 21,
     "relevance": 25,
     "impact": 20,
     "novelty": 15,
@@ -73,6 +33,10 @@
      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQX3dyLUtBN2dsWWcxd0ZSNjE0N0FHUE5NXzN4NVB1c2FlUjNjejNEc2VMcVlZa0Q1TWt4bXlnQjB2UmppV0p2d1VMaWUxOXNJWG5CVXNXbUhXZk91TVdVYjZyN1ZBN0xLbzR2UkJVcjZPRzlXLW9FdWFVNVZDUUNiOHQtNDFkWWc5ck9RNXE4V2MxZ25MM2wwUV9adkVBMVN3eUpVRWFULW92Nnl6ZVRuMzFvbEhyWjVOZ1lVMmdkcHVpdF8wcTItb3RtLVY0VXJwMDhfaklhUnM2U0Jmd18tbGhOWnNpb1Y0RWNVZ1JnRzNFdEdldW1EeWdDc2djaUFNMVJuaQ?oc=5"
     },
     {
+     "name": "TOKENPOST",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SMjJPV0I3UkdhNl9yYTBjQXJsTDF6WV9Md3hvT1NzZjBkOGFkLTFEd3JjcWlVdjJNUGhzS1NCMzI3Qm1yZDRpazd4QXBMdjUtSkNYUThxc3Z4Zw?oc=5"
+    },
+    {
      "name": "cointelegraph.com",
      "url": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
@@ -81,58 +45,10 @@
      "url": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
    ],
-   "missing": "Exact network resumption date"
+   "missing": "Exact timeline for network restart"
   },
   {
-   "t": "21Shares Shuts Down Nine US Crypto ETFs in January",
-   "type": "delisting",
-   "status": "confirmed_upcoming",
-   "event_date": "2027-01-01",
-   "coins": [
-    "BTC",
-    "ETH",
-    "SOL",
-    "DOGE"
-   ],
-   "rel": "direct",
-   "b": "21Shares is closing nine US crypto ETFs in January, including Ethereum and Solana staking funds as well as a Dogecoin ETF, following a routine product lineup review.",
-   "per": {
-    "BTC": "Included in ETF closures scope.",
-    "ETH": "Staking ETF targeted for closure.",
-    "SOL": "Staking ETF targeted for closure.",
-    "DOGE": "ETF targeted for closure."
-   },
-   "direction": "negative",
-   "quality": 88,
-   "label": "NEGATIVE CATALYST",
-   "parts": {
-    "credibility": 21,
-    "relevance": 25,
-    "impact": 12,
-    "novelty": 15,
-    "timing": 15
-   },
-   "impact": 9,
-   "s": "building",
-   "c": "high",
-   "sources": [
-    {
-     "name": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUmxJekpLZWN5M0xmTzFQS0haSE1rdERCTXhtN1dHa1R6cDJ5Tm5BTVp4SHd0a1MxaS1BMHByRXpIZDRNdUVERW5DV1AwRlhTYXVYV1JjZzJ3czRPM1pLYnZxRUlhQk9xUDhnS0M3Z0g1Vi11cVkwbjlmaUwzYlpzLUMwOUdOMGU3N0hudUkwX21Ybnc3cTYxVWVYczQ3dnpyX1M3enVqLVQtZw?oc=5"
-    },
-    {
-     "name": "Cryptopolitan",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRbnBLZm9oVHFLcEttenVRUnhicVlYRlhudWRhelhfUHZyNUQxX19xZnNkdi1WTl9HWFdyVU9LZmh4Q2pXU0lLWFZXLUJWbUotS3pMRW5fRThkenlyTHZmOGRfcGQxejZWY3NvbkxCXzA?oc=5"
-    },
-    {
-     "name": "cointelegraph.com",
-     "url": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    }
-   ],
-   "missing": "Exact calendar closure dates in January"
-  },
-  {
-   "t": "Upbit Lists Magma Finance",
+   "t": "Upbit Lists Magma Finance (MAGMA)",
    "type": "listing",
    "status": "confirmed_upcoming",
    "event_date": null,
@@ -140,28 +56,24 @@
     "MAGMA"
    ],
    "rel": "direct",
-   "b": "Upbit has issued a listing notice for Magma Finance (MAGMA), adding trading pairs and driving a significant surge in trading volume and price.",
+   "b": "Magma Finance surged following the announcement that Upbit is adding trading pairs for MAGMA.",
    "per": {
-    "MAGMA": "Trading pairs added on Upbit following a listing notice."
+    "MAGMA": "Benefiting from the Upbit listing and increased volume."
    },
    "direction": "positive",
-   "quality": 87,
+   "quality": 85,
    "label": "STRONG CATALYST",
    "parts": {
-    "credibility": 12,
+    "credibility": 10,
     "relevance": 25,
     "impact": 20,
     "novelty": 15,
     "timing": 15
    },
-   "impact": 9,
+   "impact": 8,
    "s": "building",
    "c": "high",
    "sources": [
-    {
-     "name": "Startup Fortune",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTU5mX09XRUtqWmVxS3otSnFkaWN5bmhWM1ZYMHoxR2hGNXRaYUs4V2pUUlpPZ2lOMkU4OFNrSmRaOGhpNE1oNGRiR0YzWnhGalFPQ01ya3FPN2ppb3haWmxoU3QtLTNBQlpVZDNZVzdPTm53UGkxU0ZPaF9sdUxkZHYtMGpHNkVx?oc=5"
-    },
     {
      "name": "MEXC",
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNUE1eWpKdUp4WTJRZ1cwMjJ4c3BmbzRVT01sdVRmSnVCNGQ0ZG1qUjR0YnBsZTE5ZmRjQkd1WjUyazhiU2pQUWZ4ZjNkWWNzQ0hOMU9ZUGV4cXVOakdEQjRYU1R6SkdqRC1uVmZ1bkVjTHdxUXRkMXdYdlRMTG43amhqNXdWM1E2Vk12MTJ5YzB6cms?oc=5"
@@ -174,24 +86,28 @@
    "missing": "Exact listing time and date"
   },
   {
-   "t": "Ethereum to Pause Attester Slashing in Jan 7 Upgrade",
-   "type": "mainnet",
+   "t": "21Shares to Shutter Nine US Crypto ETFs",
+   "type": "delisting",
    "status": "confirmed_upcoming",
-   "event_date": "2027-01-07",
+   "event_date": null,
    "coins": [
-    "ETH"
+    "ETH",
+    "SOL",
+    "DOGE"
    ],
    "rel": "direct",
-   "b": "Ethereum has scheduled an upgrade for January 7 to pause attester slashing to protect validators from mass financial penalties during the transition to quantum-resistant signatures.",
+   "b": "21Shares announced it is closing nine of its U.S. crypto ETPs and funds, including Ethereum, Solana, and Dogecoin staking ETFs, following a routine product line review amid weak demand.",
    "per": {
-    "ETH": "Network upgrade on January 7 pauses attester slashing."
+    "ETH": "Impacted by the closure of related U.S. ETP funds.",
+    "SOL": "Impacted by the closure of related U.S. ETP funds.",
+    "DOGE": "Impacted by the closure of related U.S. ETP funds."
    },
-   "direction": "positive",
-   "quality": 84,
-   "label": "STRONG CATALYST",
+   "direction": "negative",
+   "quality": 75,
+   "label": "NEGATIVE CATALYST",
    "parts": {
-    "credibility": 17,
-    "relevance": 25,
+    "credibility": 21,
+    "relevance": 12,
     "impact": 12,
     "novelty": 15,
     "timing": 15
@@ -201,92 +117,26 @@
    "c": "high",
    "sources": [
     {
+     "name": "BigGo Finance",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9DdVdjZ25SOTZsUHRXeVFJSFRZdFlLZUdqQjktNkhqbXNDbTRVdXBMYUVRbEljYVluNVVNdDlnajhxU2lWWVVqaWVROHM1ZUVlSEdKT1ZQREdnTWhaMmVqUVBsdHpVZENQOVJBejJhM0UyX0JZY3c?oc=5"
+    },
+    {
+     "name": "Decrypt",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5wRW9iX3RnLXJjNjBSU0U1M2p2eVhtX0tTMHBGSEVabVY1ZG4zS25uVUV3d3duYzZlemNBY2pIU2YwU252c0E4M29jNjc4b1pBbUVRSmZ6c0l1U05HTl9XZkwwQkRxU3o5X3VkRVp6OUZfem5wLTIwbGJ5VEo?oc=5"
+    },
+    {
+     "name": "Cryptopolitan",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRbnBLZm9oVHFLcEttenVRUnhicVlYRlhudWRhelhfUHZyNUQxX19xZnNkdi1WTl9HWFdyVU9LZmh4Q2pXU0lLWFZXLUJWbUotS3pMRW5fRThkenlyTHZmOGRfcGQxejZWY3NvbkxCXzA?oc=5"
+    },
+    {
      "name": "cointelegraph.com",
-     "url": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+     "url": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     }
    ],
-   "missing": "Block height or activation time details"
+   "missing": "Exact final trading day for all affected funds"
   },
   {
-   "t": "Starknet to Abandon Ethereum and Launch Layer 1",
-   "type": "mainnet",
-   "status": "confirmed_upcoming",
-   "event_date": null,
-   "coins": [
-    "STRK",
-    "ETH"
-   ],
-   "rel": "direct",
-   "b": "Starknet is moving to abandon Ethereum and launch its own independent Layer 1 network, driving a 25% price jump for the project.",
-   "per": {
-    "STRK": "Project moving to launch its own L1.",
-    "ETH": "Losing Starknet as a layer-2 network."
-   },
-   "direction": "mixed",
-   "quality": 83,
-   "label": "STRONG CATALYST",
-   "parts": {
-    "credibility": 8,
-    "relevance": 25,
-    "impact": 20,
-    "novelty": 15,
-    "timing": 15
-   },
-   "impact": 8,
-   "s": "building",
-   "c": "high",
-   "sources": [
-    {
-     "name": "CoinCodex",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRnBINGxMdWxHS3AydlZrd1lWZ1NrMEpQOHVyRTZObkgwNnlKOF9PQ1ZpaHpaMHRBRG5zMWJhQzRTVkM4LUJXbHpmRl9Iamx2LWtNREZBeVA5UUNaNGs3eEc3WnRyeDZsekZZbERZdktnYXJWWXB5UjhHMFR2NUg4MmxqaEY4dEt5VzNtQUY5VEpCcGFNUUxFMm1QYlRLTFMyT0U1TE9sZnpYSHNVMlBqTGpPM0g0VHVLLVE?oc=5"
-    }
-   ],
-   "missing": "Mainnet launch date"
-  },
-  {
-   "t": "Coinbase Confirms $87.5M Christmas Day Hack via Solana Bug",
-   "type": "hack",
-   "status": "officially_announced",
-   "event_date": null,
-   "coins": [
-    "SOL"
-   ],
-   "rel": "indirect",
-   "b": "Coinbase confirmed an $87.5 million loss from a Christmas Day exploit caused by a vulnerability in its Solana deposit software. Customers reportedly lost nothing.",
-   "per": {
-    "SOL": "Solana deposit software exploited in Coinbase hack."
-   },
-   "direction": "negative",
-   "quality": 81,
-   "label": "NEGATIVE CATALYST",
-   "parts": {
-    "credibility": 19,
-    "relevance": 12,
-    "impact": 20,
-    "novelty": 15,
-    "timing": 15
-   },
-   "impact": 8,
-   "s": "building",
-   "c": "high",
-   "sources": [
-    {
-     "name": "Bitcoin Magazine",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1uMVpKbkRrZEdROGhPZ0FFUzJrSVFUSEdxZXVEUWRpTXIwbWFUMUZHU0VhQVMyRGwtdDlOQjNOSmMyanFZS2pXZHFCdjFuNmMwZ3Jfak1nZllpMEJ3ZURITFptUFZsVnkteF8wV2RvZVJydmpONXNwVDhCVmQ0cWc?oc=5"
-    },
-    {
-     "name": "decrypt.co",
-     "url": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug"
-    },
-    {
-     "name": "decrypt.co",
-     "url": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss"
-    }
-   ],
-   "missing": "Full recovery details and remediation timeline"
-  },
-  {
-   "t": "MAGMA Token Unlock Scheduled for January 1",
+   "t": "MAGMA Token Unlock Event",
    "type": "unlock",
    "status": "confirmed_upcoming",
    "event_date": "2027-01-01",
@@ -294,13 +144,13 @@
     "MAGMA"
    ],
    "rel": "direct",
-   "b": "Magma Finance has a scheduled token unlock of 23.89 million tokens on January 1 against its FDV.",
+   "b": "Magma Finance scheduled a token unlock of 23.89 million tokens on January 1, raising questions regarding market absorption against its fully diluted valuation.",
    "per": {
-    "MAGMA": "23.89M tokens unlocking on Jan 1."
+    "MAGMA": "Facing potential supply pressure from the scheduled token unlock."
    },
-   "direction": "negative",
+   "direction": "mixed",
    "quality": 75,
-   "label": "NEGATIVE CATALYST",
+   "label": "STRONG CATALYST",
    "parts": {
     "credibility": 8,
     "relevance": 25,
@@ -317,7 +167,84 @@
      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5VLUxKd1U2NC1uUVFJbVhCTl9hSjk1N29FbkUwV2pLOFQtcllSdXR2cU9ucTZRX3lsbFdFbm9HNGxqTDJuUjNPTTgtNFlLU3JoTjFyLV9BTi1FOUVrYmo0dmR6djRFWHM1c1VxM3VhYWFqU1BtOTVRdnp4NllHZw?oc=5"
     }
    ],
-   "missing": "Exact unlock value in USD and vesting details"
+   "missing": "Exact circulating supply impact metrics post-unlock"
+  },
+  {
+   "t": "Coinbase Confirms $87.5 Million Loss From Solana Deposit Bug Exploit",
+   "type": "hack",
+   "status": "completed",
+   "event_date": "2025-12-25",
+   "coins": [
+    "SOL",
+    "BTC"
+   ],
+   "rel": "direct",
+   "b": "Coinbase confirmed that a Christmas Day exploit involving a Solana deposit software bug cost the exchange $87.5 million, prompting security safeguards and exchange deposit/withdrawal suspensions for affected assets.",
+   "per": {
+    "SOL": "Affected by deposit software vulnerabilities exploited during the Christmas Day incident."
+   },
+   "direction": "negative",
+   "quality": 74,
+   "label": "NEGATIVE CATALYST",
+   "parts": {
+    "credibility": 21,
+    "relevance": 12,
+    "impact": 20,
+    "novelty": 15,
+    "timing": 6
+   },
+   "impact": 7,
+   "s": "fading",
+   "c": "medium",
+   "sources": [
+    {
+     "name": "Bitcoin Magazine",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1uMVpKbkRrZEdROGhPZ0FFUzJrSVFUSEdxZXVEUWRpTXIwbWFUMUZHU0VhQVMyRGwtdDlOQjNOSmMyanFZS2pXZHFCdjFuNmMwZ3Jfak1nZllpMEJ3ZURITFptUFZsVnkteF8wV2RvZVJydmpONXNwVDhCVmQ0cWc?oc=5"
+    },
+    {
+     "name": "CryptoRank",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBKQ0N5VEdXeFplLURHR0d6aHpXSmZ6ZHlZNGlCLTFRbW5KelpUOWpLRzk3VG9jaDRYOS1RVXJDZmlFb1hVN3lLelV3cE5BMWw4RHpnM252Z05QTklONzR1SFJtOHQ5aGNOcEg4cmt3RWx1UFpqNVRFcUhVczE?oc=5"
+    },
+    {
+     "name": "decrypt.co",
+     "url": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug"
+    }
+   ],
+   "missing": "Recovery details of the stolen funds"
+  },
+  {
+   "t": "Bithumb Launches USDT Market Supporting 10 Tokens",
+   "type": "listing",
+   "status": "confirmed_upcoming",
+   "event_date": "2027-01-06",
+   "coins": [
+    "BTC"
+   ],
+   "rel": "direct",
+   "b": "Bithumb announced the launch of a new USDT market on January 6, supporting 10 initial tokens including Bitcoin.",
+   "per": {
+    "BTC": "Listed for trading in Bithumb's new USDT market."
+   },
+   "direction": "positive",
+   "quality": 62,
+   "label": "MODERATE CATALYST",
+   "parts": {
+    "credibility": 8,
+    "relevance": 12,
+    "impact": 12,
+    "novelty": 15,
+    "timing": 15
+   },
+   "impact": 6,
+   "s": "building",
+   "c": "medium",
+   "sources": [
+    {
+     "name": "bloomingbit",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE10S291RHl5Z1Boa05DeVNtUUpqaXhfekdWZmIxVUxFYzNsQ2pwWGt6ZTd6TTJWQnRYclZpZmE1YWtSNF8tYksxRTNzbk9SZ3dFUmcyZA?oc=5"
+    }
+   ],
+   "missing": "The complete list of all 10 supported tokens"
   }
  ]
 }
