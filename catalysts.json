@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-31T08:57:25.778030+00:00",
+ "updated": "2026-12-31T16:59:41.589408+00:00",
  "cards": [
   {
-   "t": "21Shares ETF Closures",
-   "type": "delisting",
+   "t": "21Shares Closes Dogecoin, Ethereum Staking, and Solana Staking ETFs",
+   "type": "etf",
    "status": "confirmed_upcoming",
    "event_date": null,
    "coins": [
+    "DOGE",
     "ETH",
-    "SOL",
-    "DOGE"
+    "SOL"
    ],
    "rel": "direct",
-   "b": "21Shares is shutting down nine of its U.S. crypto ETFs, including those tracking Ethereum, Solana, and Dogecoin, due to weak investor demand.",
+   "b": "21Shares is shutting down several of its crypto funds, including its Dogecoin, Ethereum staking, and Solana staking ETFs.",
    "per": {
-    "ETH": "21Shares Ethereum staking ETF to be closed.",
-    "SOL": "21Shares Solana staking ETF to be closed.",
-    "DOGE": "21Shares Dogecoin ETF to be closed."
+    "DOGE": "Facing potential selling pressure as its 21Shares ETF closes.",
+    "ETH": "Impacted by the closure of 21Shares' Ethereum staking ETF.",
+    "SOL": "Impacted by the closure of 21Shares' Solana staking ETF."
    },
    "direction": "negative",
    "quality": 88,
@@ -33,26 +33,22 @@
    "c": "high",
    "sources": [
     {
+     "name": "24/7 Wall St.",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTWZfMzhOR3RqZnJReDBBamJMSGVuUVY3MkJmb1M4UExWOHNqMmpnMlhBUWV6NGNrNDZ0LTdlenRmRlFZSXVEWFBXQld6bmF2T3FQV0pVa3hpUHJra3ZrRXZIenZjN1RSd0VHVk1yb2FBTHBYYllDcVA0b1JYYUg1Zk93bnNuQ3VmdXktVW56Z0Jpd3FtR3YzODAxaUhacjU2MnEzZ1FfRjJiQXNDdzFzcTJjb3lFWTBtVFE?oc=5"
+    },
+    {
      "name": "Decrypt",
      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5wRW9iX3RnLXJjNjBSU0U1M2p2eVhtX0tTMHBGSEVabVY1ZG4zS25uVUV3d3duYzZlemNBY2pIU2YwU252c0E4M29jNjc4b1pBbUVRSmZ6c0l1U05HTl9XZkwwQkRxU3o5X3VkRVp6OUZfem5wLTIwbGJ5VEo?oc=5"
     },
     {
      "name": "AMBCrypto",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQa3B2c3VyTzM2QTNkcmV0MXFJdjJ3UjdudUV4ZDhfS095ZzNrdS02bG5idEpZZlZJdDBVUVAzc2YwdWVMM3F4MmNxNkR6YmlNOUdjd0pZYU1DaGZkVGRpNmlfUkhva0VuRWRYZ1JSRzZnSmxKMWpGNmp2YXJFOFVqV3d0TGl5b1JDZzIzMGoxR2o2RUtqMlNjVFhJc3JjMVE?oc=5"
-    },
-    {
-     "name": "Howl.Link",
-     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1STmRiSFhFbFFCUVFQWVpCVk5rRGFMajdhMjM3UHpzby1EZ2pWS1QzVWR1cDltZlZkRExR?oc=5"
-    },
-    {
-     "name": "Dailyhunt",
-     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcG9Ib19qbU94Z3FWS0p3NDYtdXNtYVZqQnNlbmNYamNHRWJld19ORXFGb0hFbGRKYzRwMGM0TUFzamczMzZLd0VBXzNfbWNST2JtT2ozTVlHVnNBOTdNV3JMLUNfTWdQOGNXVVJ6QVhrakxqczFhVXFtN2dtbGxtaHp5Zl9qODJNaURobkdMR1EydHFlcTVHZ0EyTXhGQTVtVjlVMFp5OXdoTHlEa0trWWtuT3VOVGJUN00wY0hhd1d2TUdsaUNKQXNPTGM5UlVDNC1uclZFaGkwOTRJR1BpVGN3S29xRWF4OEE?oc=5"
     }
    ],
-   "missing": "Exact final trading date for the shuttered ETFs."
+   "missing": "Exact final trading and liquidation dates"
   },
   {
-   "t": "Bittensor Hack and Suspension",
+   "t": "Bittensor TAO Under Watch and Hack Recovery",
    "type": "hack",
    "status": "ongoing",
    "event_date": null,
@@ -60,9 +56,9 @@
     "TAO"
    ],
    "rel": "direct",
-   "b": "Bittensor (TAO) was subject to a $39 million exploit, causing major exchanges including Coinbase, Upbit, and Bithumb to suspend deposits and withdrawals. Bittensor's co-founder has pledged to repay users as the network remains halted.",
+   "b": "Upbit and Bithumb have placed Bittensor's TAO on watch after a $39 million exploit involving wallet migration flaws, while the foundation works on repayments and recovers funds.",
    "per": {
-    "TAO": "Deposits and withdrawals suspended across major exchanges following a $39M exploit."
+    "TAO": "Placed on watch by Korean exchanges following a significant security breach and halted block production."
    },
    "direction": "negative",
    "quality": 85,
@@ -79,80 +75,44 @@
    "c": "high",
    "sources": [
     {
-     "name": "Stocktwits",
-     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQX3dyLUtBN2dsWWcxd0ZSNjE0N0FHUE5NXzN4NVB1c2FlUjNjejNEc2VMcVlZa0Q1TWt4bXlnQjB2UmppV0p2d1VMaWUxOXNJWG5CVXNXbUhXZk91TVdVYjZyN1ZBN0xLbzR2UkJVcjZPRzlXLW9FdWFVNVZDUUNiOHQtNDFkWWc5ck9RNXE4V2MxZ25MM2wwUV9adkVBMVN3eUpVRWFULW92Nnl6ZVRuMzFvbEhyWjVOZ1lVMmdkcHVpdF8wcTItb3RtLVY0VXJwMDhfaklhUnM2U0Jmd18tbGhOWnNpb1Y0RWNVZ1JnRzNFdEdldW1EeWdDc2djaUFNMVJuaQ?oc=5"
-    },
-    {
      "name": "icobench.com",
      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWTJiYnlheklpckNzTkNVYTh1WEx6YjJBd0hxbnBOVm9wNFVYNmVPZ3FLV2o3d0tsczloLW1DdnpHaE1FZG5oeFp4dXJ2MGUza3pxXzE0NU9JcnhxUjhFVTlRVWFTOUxjVXduQkFQNmltUk4ybGFvOVRrODZXUmpvTEVVTQ?oc=5"
     },
     {
-     "name": "TOKENPOST",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SMjJPV0I3UkdhNl9yYTBjQXJsTDF6WV9Md3hvT1NzZjBkOGFkLTFEd3JjcWlVdjJNUGhzS1NCMzI3Qm1yZDRpazd4QXBMdjUtSkNYUThxc3Z4Zw?oc=5"
+     "name": "cointelegraph.com",
+     "url": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
      "name": "cointelegraph.com",
-     "url": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    }
-   ],
-   "missing": "Timeline for resumption of network operations."
-  },
-  {
-   "t": "Zcash Quantum-Resistant Upgrade",
-   "type": "mainnet",
-   "status": "confirmed_upcoming",
-   "event_date": null,
-   "coins": [
-    "ZEC"
-   ],
-   "rel": "direct",
-   "b": "The Zcash co-founder announced the 'Hinoki' upgrade, which aims to replace the privacy proofs with quantum-resistant alternatives within weeks.",
-   "per": {
-    "ZEC": "Preparing for Hinoki upgrade to implement quantum-resistant privacy proofs."
-   },
-   "direction": "positive",
-   "quality": 84,
-   "label": "STRONG CATALYST",
-   "parts": {
-    "credibility": 17,
-    "relevance": 25,
-    "impact": 12,
-    "novelty": 15,
-    "timing": 15
-   },
-   "impact": 8,
-   "s": "building",
-   "c": "high",
-   "sources": [
+     "url": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
     {
-     "name": "cointelegraph.com",
-     "url": "https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+     "name": "theblock.co",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-31-bittensor-developers-failed-to-apply-security-fix-before-229000-tao-theft-foundation-says-458084"
     }
    ],
-   "missing": "Specific launch date for the Hinoki upgrade."
+   "missing": "Exact date when block production will fully resume"
   },
   {
-   "t": "Upbit New Listings",
+   "t": "Upbit Lists POPCAT and TURBO",
    "type": "listing",
-   "status": "confirmed_upcoming",
+   "status": "officially_announced",
    "event_date": "2026-12-31",
    "coins": [
-    "USDGO",
     "POPCAT",
     "TURBO"
    ],
    "rel": "direct",
-   "b": "Upbit has announced the listing of USDGO, POPCAT, and TURBO scheduled for the final day of 2026.",
+   "b": "Upbit has announced new listings for POPCAT and TURBO on the final day of 2026, prompting immediate price rallies.",
    "per": {
-    "USDGO": "Listed on Upbit effective December 31, 2026.",
-    "POPCAT": "Listed on Upbit effective December 31, 2026.",
-    "TURBO": "Listed on Upbit effective December 31, 2026."
+    "POPCAT": "Listed on Upbit, driving a sharp rally.",
+    "TURBO": "Listed on Upbit, gaining over 25% following the news."
    },
    "direction": "positive",
-   "quality": 77,
+   "quality": 79,
    "label": "STRONG CATALYST",
    "parts": {
-    "credibility": 10,
+    "credibility": 12,
     "relevance": 25,
     "impact": 12,
     "novelty": 15,
@@ -162,6 +122,10 @@
    "s": "building",
    "c": "high",
    "sources": [
+    {
+     "name": "BeInCrypto",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBIYlRTVWU2SEhKZTU0OERDNEFFNVdpVTRIWFVFdThLQVNHX3liR00wenk1eGJvMTFjUHBfelFjVVNmdFZqUDJSQk9fR3psT3BiMnNRU1VrVVAyRjdMa3N1cnJvclY0YmVqM1o2LTVR?oc=5"
+    },
     {
      "name": "Cryptonews.net",
      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB2OURFdkRSUVZNaWp6eWFSX0I1d0hWam51Zzc5dWNlRmVZV29tT2U5UjZMTlBGWHFFOVh2d0d4TW42N1BwcUltR284U3dLcU5HZjYySkU4bw?oc=5"
@@ -169,43 +133,47 @@
     {
      "name": "The Crypto Times",
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNb2VZUUJ2bVpxS3BkTFlHMzJmcDF1YkxVU0p5UDZ1OW1Lb3dRRnJRWTVDZGlOd0YxbEVHQXFvNkJTTjd5RnhjVHlrRjFvMmJzZ1ZacEFtSWFUN2p3VFREOUJIMUR2cGdad1dMR3FQWmhucWpHTjdaeDJYRnVXQ2VHeE9BQUxXTEstblh5N1VYLWtqSmI4ekdKbVh3?oc=5"
+    },
+    {
+     "name": "CoinGabbar",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1EamhBaG1OZ1QtaktIRkhDVU5mdzJILXBLZGNTRFVwRDZlbEwtSXBvSVRZOTBiUE5iZmVRVmFpTERnWDhQemJodVBSMjJ2eXA5ZWJMMDQ1aVVZZ05YeFFiRDM1R3Y4d2RQanlDajdLQjNLT2lt?oc=5"
     }
    ],
-   "missing": "None"
+   "missing": "Exact trading start times"
   },
   {
-   "t": "Bithumb USDT Market Launch",
-   "type": "listing",
-   "status": "confirmed_upcoming",
-   "event_date": "2027-01-06",
+   "t": "Coinbase Software Solana Deposit Exploit",
+   "type": "hack",
+   "status": "completed",
+   "event_date": "2026-12-25",
    "coins": [
-    "BTC"
+    "SOL"
    ],
-   "rel": "direct",
-   "b": "Bithumb is set to launch a USDT market on January 6, which will support 10 tokens including Bitcoin.",
+   "rel": "indirect",
+   "b": "Coinbase confirmed that a Christmas Day hack cost the company $87.5 million due to a software bug in its Solana deposit system.",
    "per": {
-    "BTC": "To be supported in Bithumb's new USDT market starting January 6."
+    "SOL": "Mentioned as the deposit asset linked to the software vulnerability exploited on Coinbase."
    },
-   "direction": "positive",
-   "quality": 75,
-   "label": "STRONG CATALYST",
+   "direction": "negative",
+   "quality": 70,
+   "label": "NEGATIVE CATALYST",
    "parts": {
-    "credibility": 8,
-    "relevance": 25,
-    "impact": 12,
+    "credibility": 17,
+    "relevance": 12,
+    "impact": 20,
     "novelty": 15,
-    "timing": 15
+    "timing": 6
    },
-   "impact": 8,
-   "s": "building",
-   "c": "high",
+   "impact": 7,
+   "s": "fading",
+   "c": "medium",
    "sources": [
     {
-     "name": "bloomingbit",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE10S291RHl5Z1Boa05DeVNtUUpqaXhfekdWZmIxVUxFYzNsQ2pwWGt6ZTd6TTJWQnRYclZpZmE1YWtSNF8tYksxRTNzbk9SZ3dFUmcyZA?oc=5"
+     "name": "decrypt.co",
+     "url": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug"
     }
    ],
-   "missing": "The names of the other 9 tokens supported."
+   "missing": "Whether any user funds were permanently lost"
   }
  ]
 }
