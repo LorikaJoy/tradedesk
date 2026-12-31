@@ -1,30 +1,75 @@
 {
- "updated": "2026-12-31T16:59:41.589408+00:00",
+ "updated": "2026-12-31T22:33:22.566341+00:00",
  "cards": [
   {
-   "t": "21Shares Closes Dogecoin, Ethereum Staking, and Solana Staking ETFs",
+   "t": "Zcash Nears $1K Amid Expanding ETF Holdings and Security Upgrades",
    "type": "etf",
-   "status": "confirmed_upcoming",
+   "status": "ongoing",
    "event_date": null,
    "coins": [
-    "DOGE",
-    "ETH",
-    "SOL"
+    "ZEC"
    ],
    "rel": "direct",
-   "b": "21Shares is shutting down several of its crypto funds, including its Dogecoin, Ethereum staking, and Solana staking ETFs.",
+   "b": "Zcash is climbing toward $1,000 as US spot Zcash ETFs accumulate holdings representing 3.66% of all ZEC, while developers plan the Hinoki quantum-resistant upgrade.",
    "per": {
-    "DOGE": "Facing potential selling pressure as its 21Shares ETF closes.",
-    "ETH": "Impacted by the closure of 21Shares' Ethereum staking ETF.",
-    "SOL": "Impacted by the closure of 21Shares' Solana staking ETF."
+    "ZEC": "Surging past 80% annual gains alongside growing ETF inflows and upcoming quantum resistance developments."
    },
-   "direction": "negative",
-   "quality": 88,
-   "label": "NEGATIVE CATALYST",
+   "direction": "positive",
+   "quality": 93,
+   "label": "STRONG CATALYST",
    "parts": {
     "credibility": 21,
     "relevance": 25,
-    "impact": 12,
+    "impact": 20,
+    "novelty": 15,
+    "timing": 12
+   },
+   "impact": 9,
+   "s": "building",
+   "c": "high",
+   "sources": [
+    {
+     "name": "Pluang",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVXRnajRVYmRIeUNGeU15SVlfeFNBSW1pcFFSWkFvSUtLWHhDYVJEU2tBeGZKSGdTVElIY1puSlExOGpMV1dyRmJ0RjlLSjYtalRlckprUXhoVUlfOU1GR2ZROHNBX1NONzJLWW1MTjltTFNHWnNkb01GSG5mdklQTzdJOXcyYjEzVlVhdXN1S3pvZw?oc=5"
+    },
+    {
+     "name": "Cryptonews.net",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xVk9XZkJ0dVVKLUlxR3AtNDNCUlBzcWJYVk9TQk5MV1dEMThLU251MVZnMlBibnZ1YlROenB5dmNXUEpwV3FfbktldGQ5Z21ULVZ1YTN5NDFwQQ?oc=5"
+    },
+    {
+     "name": "cointelegraph.com",
+     "url": "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    },
+    {
+     "name": "cointelegraph.com",
+     "url": "https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    }
+   ],
+   "missing": "Exact activation date for the Hinoki upgrade."
+  },
+  {
+   "t": "Upbit Lists POPCAT and TURBO",
+   "type": "listing",
+   "status": "confirmed_upcoming",
+   "event_date": "2026-12-31",
+   "coins": [
+    "POPCAT",
+    "TURBO",
+    "USDGO"
+   ],
+   "rel": "direct",
+   "b": "Upbit has announced plans to list POPCAT, TURBO, and USDGO for spot trading on December 31, 2026, prompting immediate price rallies.",
+   "per": {
+    "POPCAT": "Spot trading listing scheduled on Upbit by December 31, 2026.",
+    "TURBO": "Spot trading listing scheduled on Upbit by December 31, 2026, driving a 31% daily gain."
+   },
+   "direction": "positive",
+   "quality": 87,
+   "label": "STRONG CATALYST",
+   "parts": {
+    "credibility": 12,
+    "relevance": 25,
+    "impact": 20,
     "novelty": 15,
     "timing": 15
    },
@@ -33,46 +78,84 @@
    "c": "high",
    "sources": [
     {
-     "name": "24/7 Wall St.",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTWZfMzhOR3RqZnJReDBBamJMSGVuUVY3MkJmb1M4UExWOHNqMmpnMlhBUWV6NGNrNDZ0LTdlenRmRlFZSXVEWFBXQld6bmF2T3FQV0pVa3hpUHJra3ZrRXZIenZjN1RSd0VHVk1yb2FBTHBYYllDcVA0b1JYYUg1Zk93bnNuQ3VmdXktVW56Z0Jpd3FtR3YzODAxaUhacjU2MnEzZ1FfRjJiQXNDdzFzcTJjb3lFWTBtVFE?oc=5"
+     "name": "BeInCrypto",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBIYlRTVWU2SEhKZTU0OERDNEFFNVdpVTRIWFVFdThLQVNHX3liR00wenk1eGJvMTFjUHBfelFjVVNmdFZqUDJSQk9fR3psT3BiMnNRU1VrVVAyRjdMa3N1cnJvclY0YmVqM1o2LTVR?oc=5"
     },
     {
-     "name": "Decrypt",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5wRW9iX3RnLXJjNjBSU0U1M2p2eVhtX0tTMHBGSEVabVY1ZG4zS25uVUV3d3duYzZlemNBY2pIU2YwU252c0E4M29jNjc4b1pBbUVRSmZ6c0l1U05HTl9XZkwwQkRxU3o5X3VkRVp6OUZfem5wLTIwbGJ5VEo?oc=5"
+     "name": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVFMzSnVVNnFyUGJZcjBvVWc5RjZDSUkwZVdxZm95QzRoOHJhM1NobUItcWhJLW40NHhSSkZJTjBTYlhTOTJLbm94UjJxWW1KVlotelQ0cGZFQldOUmQ4V0lfZkpKNTdObXB2WGp1ZmxUdFRlb2s1TmJyVnJnZGt5bUZULVFCd2o0ZnNGWExQU3RZRWsxczlGT09nVzVnSlJyODNYbGpQRGdhSER6ci1DVFBSNF9HMVNTSjc2VnZn?oc=5"
     },
     {
-     "name": "AMBCrypto",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQa3B2c3VyTzM2QTNkcmV0MXFJdjJ3UjdudUV4ZDhfS095ZzNrdS02bG5idEpZZlZJdDBVUVAzc2YwdWVMM3F4MmNxNkR6YmlNOUdjd0pZYU1DaGZkVGRpNmlfUkhva0VuRWRYZ1JSRzZnSmxKMWpGNmp2YXJFOFVqV3d0TGl5b1JDZzIzMGoxR2o2RUtqMlNjVFhJc3JjMVE?oc=5"
+     "name": "Cryptonews.net",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB2OURFdkRSUVZNaWp6eWFSX0I1d0hWam51Zzc5dWNlRmVZV29tT2U5UjZMTlBGWHFFOVh2d0d4TW42N1BwcUltR284U3dLcU5HZjYySkU4bw?oc=5"
+    },
+    {
+     "name": "The Crypto Times",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNb2VZUUJ2bVpxS3BkTFlHMzJmcDF1YkxVU0p5UDZ1OW1Lb3dRRnJRWTVDZGlOd0YxbEVHQXFvNkJTTjd5RnhjVHlrRjFvMmJzZ1ZacEFtSWFUN2p3VFREOUJIMUR2cGdad1dMR3FQWmhucWpHTjdaeDJYRnVXQ2VHeE9BQUxXTEstblh5N1VYLWtqSmI4ekdKbVh3?oc=5"
     }
    ],
-   "missing": "Exact final trading and liquidation dates"
+   "missing": "Exact hour of the listings and opening liquidity parameters."
   },
   {
-   "t": "Bittensor TAO Under Watch and Hack Recovery",
-   "type": "hack",
+   "t": "Injective Proposes First Public Post-Quantum Testnet Frontier",
+   "type": "mainnet",
+   "status": "officially_announced",
+   "event_date": null,
+   "coins": [
+    "INJ"
+   ],
+   "rel": "direct",
+   "b": "Injective submitted the IIP-729 proposal to launch its first public post-Quantum testnet named Frontier.",
+   "per": {
+    "INJ": "IIP-729 proposal submitted to launch the Frontier post-quantum testnet."
+   },
+   "direction": "positive",
+   "quality": 75,
+   "label": "STRONG CATALYST",
+   "parts": {
+    "credibility": 8,
+    "relevance": 25,
+    "impact": 12,
+    "novelty": 15,
+    "timing": 15
+   },
+   "impact": 8,
+   "s": "building",
+   "c": "high",
+   "sources": [
+    {
+     "name": "CryptoRank",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5tampQZXhSLW5ENGRKNG56b3pPazZxQmhxd0pLVUFud3NQVEdCbVVzUWpZTXJYN1lGbjVYWWlUaEdOZi1aNGF1bVFMRjh0dkZVVk5PS2o0Zmxud05xMl9ua2llbUNsa2xoQnJuN3dYVFNRbGw0UHhLeGFfVlJJQWs?oc=5"
+    }
+   ],
+   "missing": "Exact launch date for the testnet."
+  },
+  {
+   "t": "Upbit and Bithumb Put TAO on Watch Following Hack Recovery",
+   "type": "other",
    "status": "ongoing",
    "event_date": null,
    "coins": [
     "TAO"
    ],
    "rel": "direct",
-   "b": "Upbit and Bithumb have placed Bittensor's TAO on watch after a $39 million exploit involving wallet migration flaws, while the foundation works on repayments and recovers funds.",
+   "b": "Upbit and Bithumb have placed Bittensor's TAO on watch as nearly half of the stolen tokens from a recent $39M exploit have been repaid, while developers work to resume operations.",
    "per": {
-    "TAO": "Placed on watch by Korean exchanges following a significant security breach and halted block production."
+    "TAO": "Placed on exchange watchlists while foundation members pledge to repay users and recover funds from a wallet migration flaw exploit."
    },
-   "direction": "negative",
-   "quality": 85,
-   "label": "NEGATIVE CATALYST",
+   "direction": "mixed",
+   "quality": 72,
+   "label": "MODERATE CATALYST",
    "parts": {
     "credibility": 21,
-    "relevance": 25,
-    "impact": 20,
-    "novelty": 7,
+    "relevance": 12,
+    "impact": 12,
+    "novelty": 15,
     "timing": 12
    },
-   "impact": 8,
+   "impact": 7,
    "s": "building",
-   "c": "high",
+   "c": "medium",
    "sources": [
     {
      "name": "icobench.com",
@@ -83,97 +166,79 @@
      "url": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     },
     {
-     "name": "cointelegraph.com",
-     "url": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
      "name": "theblock.co",
      "url": "https://www.theblock.co/news/ecosystems/2026-12-31-bittensor-developers-failed-to-apply-security-fix-before-229000-tao-theft-foundation-says-458084"
     }
    ],
-   "missing": "Exact date when block production will fully resume"
+   "missing": "Exact timeline for network operations to resume."
   },
   {
-   "t": "Upbit Lists POPCAT and TURBO",
-   "type": "listing",
-   "status": "officially_announced",
-   "event_date": "2026-12-31",
+   "t": "Ethereum Classic Launches New Website and Devnet Page",
+   "type": "mainnet",
+   "status": "confirmed_upcoming",
+   "event_date": "2027-01-01",
    "coins": [
-    "POPCAT",
-    "TURBO"
+    "ETC"
    ],
    "rel": "direct",
-   "b": "Upbit has announced new listings for POPCAT and TURBO on the final day of 2026, prompting immediate price rallies.",
+   "b": "Ethereum Classic is set to launch a new website and devnet page on January 1, 2027.",
    "per": {
-    "POPCAT": "Listed on Upbit, driving a sharp rally.",
-    "TURBO": "Listed on Upbit, gaining over 25% following the news."
+    "ETC": "Launching a new website and devnet page on January 1."
    },
    "direction": "positive",
-   "quality": 79,
-   "label": "STRONG CATALYST",
+   "quality": 68,
+   "label": "MODERATE CATALYST",
    "parts": {
-    "credibility": 12,
+    "credibility": 8,
     "relevance": 25,
+    "impact": 5,
+    "novelty": 15,
+    "timing": 15
+   },
+   "impact": 7,
+   "s": "building",
+   "c": "medium",
+   "sources": [
+    {
+     "name": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSmRzWW05ckVNWVZNZXBXZ0IwSGFBYURFbEhrQzFvMnlqTnJLczRBc3c1M1hxN1YxVmV0V243VktUM2FSelFNNUFnZGpwcEVUeTVTY2NMSHRad2xjemF2MERqNE5KYzhibnFGcFY5dGduN0ZBMzZzNmw5NkJlSDVEYmwzNU9LWEpUNXNxSlVBMjBrZUJ1bnhDRnhuQXZVZEdRdTJmaHB3VVJScm0tcVRIMFI5c19sZlZCWkVPWmNJWE1qZ1E?oc=5"
+    }
+   ],
+   "missing": "Specific updates or technical milestones included in the devnet release."
+  },
+  {
+   "t": "Bithumb to Launch Tether Market Supporting 10 Assets",
+   "type": "listing",
+   "status": "confirmed_upcoming",
+   "event_date": "2027-01-06",
+   "coins": [
+    "BTC"
+   ],
+   "rel": "direct",
+   "b": "Bithumb is scheduled to launch a Tether market supporting trading in 10 assets including Bitcoin on January 6, 2027.",
+   "per": {
+    "BTC": "Included in Bithumb's new Tether market lineup launching on January 6."
+   },
+   "direction": "positive",
+   "quality": 62,
+   "label": "MODERATE CATALYST",
+   "parts": {
+    "credibility": 8,
+    "relevance": 12,
     "impact": 12,
     "novelty": 15,
     "timing": 15
    },
-   "impact": 8,
+   "impact": 6,
    "s": "building",
-   "c": "high",
-   "sources": [
-    {
-     "name": "BeInCrypto",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBIYlRTVWU2SEhKZTU0OERDNEFFNVdpVTRIWFVFdThLQVNHX3liR00wenk1eGJvMTFjUHBfelFjVVNmdFZqUDJSQk9fR3psT3BiMnNRU1VrVVAyRjdMa3N1cnJvclY0YmVqM1o2LTVR?oc=5"
-    },
-    {
-     "name": "Cryptonews.net",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB2OURFdkRSUVZNaWp6eWFSX0I1d0hWam51Zzc5dWNlRmVZV29tT2U5UjZMTlBGWHFFOVh2d0d4TW42N1BwcUltR284U3dLcU5HZjYySkU4bw?oc=5"
-    },
-    {
-     "name": "The Crypto Times",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNb2VZUUJ2bVpxS3BkTFlHMzJmcDF1YkxVU0p5UDZ1OW1Lb3dRRnJRWTVDZGlOd0YxbEVHQXFvNkJTTjd5RnhjVHlrRjFvMmJzZ1ZacEFtSWFUN2p3VFREOUJIMUR2cGdad1dMR3FQWmhucWpHTjdaeDJYRnVXQ2VHeE9BQUxXTEstblh5N1VYLWtqSmI4ekdKbVh3?oc=5"
-    },
-    {
-     "name": "CoinGabbar",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1EamhBaG1OZ1QtaktIRkhDVU5mdzJILXBLZGNTRFVwRDZlbEwtSXBvSVRZOTBiUE5iZmVRVmFpTERnWDhQemJodVBSMjJ2eXA5ZWJMMDQ1aVVZZ05YeFFiRDM1R3Y4d2RQanlDajdLQjNLT2lt?oc=5"
-    }
-   ],
-   "missing": "Exact trading start times"
-  },
-  {
-   "t": "Coinbase Software Solana Deposit Exploit",
-   "type": "hack",
-   "status": "completed",
-   "event_date": "2026-12-25",
-   "coins": [
-    "SOL"
-   ],
-   "rel": "indirect",
-   "b": "Coinbase confirmed that a Christmas Day hack cost the company $87.5 million due to a software bug in its Solana deposit system.",
-   "per": {
-    "SOL": "Mentioned as the deposit asset linked to the software vulnerability exploited on Coinbase."
-   },
-   "direction": "negative",
-   "quality": 70,
-   "label": "NEGATIVE CATALYST",
-   "parts": {
-    "credibility": 17,
-    "relevance": 12,
-    "impact": 20,
-    "novelty": 15,
-    "timing": 6
-   },
-   "impact": 7,
-   "s": "fading",
    "c": "medium",
    "sources": [
     {
-     "name": "decrypt.co",
-     "url": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug"
+     "name": "BigGo Finance",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9TSXEwY1IxU282T2xQMjVIM1dlaUhwenB4TWQyM0thcFVjazdDLXU3bUVhaGJseDdaNXhBalIzY2xIYUNyNU5VZ2NzTVMxRlNjTDhEV0Y0TXdxZU41YWVXNkF1YXJqcUI0LUVPTllYVURGQVFJSmc?oc=5"
     }
    ],
-   "missing": "Whether any user funds were permanently lost"
+   "missing": "The complete list of all 10 supported assets."
   }
  ]
 }
