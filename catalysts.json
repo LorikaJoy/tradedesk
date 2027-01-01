@@ -1,56 +1,18 @@
 {
- "updated": "2027-01-01T11:12:22.072142+00:00",
+ "updated": "2027-01-01T18:52:01.544746+00:00",
  "cards": [
   {
-   "t": "Bittensor TAO Exploit and Stolen Funds",
-   "type": "hack",
-   "status": "ongoing",
-   "event_date": null,
-   "coins": [
-    "TAO"
-   ],
-   "rel": "direct",
-   "b": "Bittensor developers failed to apply a security fix before an attacker exploited a wallet migration flaw to steal 229,000 TAO, with wallets linked to 19 incidents.",
-   "per": {
-    "TAO": "229,000 TAO stolen due to an unapplied security fix during wallet migration."
-   },
-   "direction": "negative",
-   "quality": 91,
-   "label": "NEGATIVE CATALYST",
-   "parts": {
-    "credibility": 19,
-    "relevance": 25,
-    "impact": 20,
-    "novelty": 15,
-    "timing": 12
-   },
-   "impact": 9,
-   "s": "building",
-   "c": "high",
-   "sources": [
-    {
-     "name": "cointelegraph.com",
-     "url": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    },
-    {
-     "name": "theblock.co",
-     "url": "https://www.theblock.co/news/ecosystems/2026-12-31-bittensor-developers-failed-to-apply-security-fix-before-229000-tao-theft-foundation-says-458084"
-    }
-   ],
-   "missing": "Recovery status of stolen funds."
-  },
-  {
-   "t": "Upbit Spot Listing for Popcat",
+   "t": "Upbit Lists POPCAT for Spot Trading",
    "type": "listing",
-   "status": "officially_announced",
+   "status": "confirmed_upcoming",
    "event_date": "2026-12-31",
    "coins": [
     "POPCAT"
    ],
    "rel": "direct",
-   "b": "Upbit has officially announced the listing of POPCAT for spot trading.",
+   "b": "Upbit has announced plans to list POPCAT for spot trading by December 31, 2026.",
    "per": {
-    "POPCAT": "Upbit is listing the token for spot trading by December 31, 2026."
+    "POPCAT": "Upbit spot listing scheduled by December 31, 2026."
    },
    "direction": "positive",
    "quality": 83,
@@ -71,20 +33,88 @@
      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVFMzSnVVNnFyUGJZcjBvVWc5RjZDSUkwZVdxZm95QzRoOHJhM1NobUItcWhJLW40NHhSSkZJTjBTYlhTOTJLbm94UjJxWW1KVlotelQ0cGZFQldOUmQ4V0lfZkpKNTdObXB2WGp1ZmxUdFRlb2s1TmJyVnJnZGt5bUZULVFCd2o0ZnNGWExQU3RZRWsxczlGT09nVzVnSlJyODNYbGpQRGdhSER6ci1DVFBSNF9HMVNTSjc2VnZn?oc=5"
     }
    ],
-   "missing": "Exact hourly trading start time."
+   "missing": "Exact hour of the listing."
   },
   {
-   "t": "Binance Loans Removes TrueUSD",
-   "type": "delisting",
+   "t": "Starknet Plans L1 Launch in Q1 2027",
+   "type": "mainnet",
    "status": "confirmed_upcoming",
-   "event_date": "2027-01-06",
+   "event_date": "2027-03-31",
    "coins": [
-    "TUSD"
+    "STRK"
    ],
    "rel": "direct",
-   "b": "Binance Loans is removing TrueUSD and requesting collateral on January 6, 2027.",
+   "b": "Starknet has announced plans for an L1 launch in Q1 2027, alongside aiming for quantum security and keeping L2 accounts live.",
    "per": {
-    "TUSD": "Removal from Binance Loans and collateral requests take effect on January 6, 2027."
+    "STRK": "Scheduled L1 launch and security upgrades in Q1 2027."
+   },
+   "direction": "positive",
+   "quality": 83,
+   "label": "STRONG CATALYST",
+   "parts": {
+    "credibility": 8,
+    "relevance": 25,
+    "impact": 20,
+    "novelty": 15,
+    "timing": 15
+   },
+   "impact": 8,
+   "s": "building",
+   "c": "high",
+   "sources": [
+    {
+     "name": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPUU1FV2I4RDE3blVxRGNodkN3Rzg4T1NESjhVZDAybVo3Qm5hN1dxc0dMZENUT3M0T3NYbE14RGVuVlh6ZHFOSGwwQlJxN3VVSGlEeHdpOGJLZDl5LWcxd0dXRzBPWk9hNmlRS1JIc0pFRktzazdSdFJVQVZjbnA1Q0tzNzB2ZjVoS1JGSkU1VXVHZTY1S0NVNDRnWFp1dy0xdXhkbkQ1c2RuRUdHS0NfZ0VLVUc1bXh1OC1MMUZSUy1DbXg1UGZ2dzc0TE1kQTlyWmE1UW1ZU3d0WWxhNFpicmNrUDhUQQ?oc=5"
+    }
+   ],
+   "missing": "Specific launch date within Q1 2027."
+  },
+  {
+   "t": "Bittensor Foundation Reports TAO Theft via Wallet Migration Flaw",
+   "type": "hack",
+   "status": "completed",
+   "event_date": null,
+   "coins": [
+    "TAO"
+   ],
+   "rel": "direct",
+   "b": "Attackers exploited a wallet migration flaw to steal 229,000 TAO after developers failed to apply a previously released security fix.",
+   "per": {
+    "TAO": "229,000 tokens stolen due to an unapplied security fix during wallet migration."
+   },
+   "direction": "negative",
+   "quality": 83,
+   "label": "NEGATIVE CATALYST",
+   "parts": {
+    "credibility": 17,
+    "relevance": 25,
+    "impact": 20,
+    "novelty": 15,
+    "timing": 6
+   },
+   "impact": 8,
+   "s": "fading",
+   "c": "high",
+   "sources": [
+    {
+     "name": "theblock.co",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-31-bittensor-developers-failed-to-apply-security-fix-before-229000-tao-theft-foundation-says-458084"
+    }
+   ],
+   "missing": "Recovery status of the stolen funds."
+  },
+  {
+   "t": "Magma Finance Plans Token Unlock",
+   "type": "unlock",
+   "status": "confirmed_upcoming",
+   "event_date": "2027-03-01",
+   "coins": [
+    "MAGMA"
+   ],
+   "rel": "direct",
+   "b": "Magma Finance plans to unlock up to 23.12 million MAGMA tokens by March 2027.",
+   "per": {
+    "MAGMA": "Up to 23.12 million tokens scheduled for unlock in March 2027."
    },
    "direction": "negative",
    "quality": 75,
@@ -101,11 +131,11 @@
    "c": "high",
    "sources": [
     {
-     "name": "OneBullEx",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNazV4c1M0bkl0akxPeERQY2JzS0ZyaGg3aVhYSXd2c0Y0dUt1UzByYmpldHF1bkJIUWlxbEUxUkNqNDktemhHdHo1U3ZVaFRxOXJPTzBkSzBBWWdIcjlUZ01hVGZYODZvT016Y1BPZ1RLczNiZ21JU3BlaUxzZW1TUDB3TFozR0h5cUl6RU5DbnNtV3hBaWEyeDFwbWY2NXl4SEtzQ2xzeDFJNmpmRmZn?oc=5"
+     "name": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeTZXRnVjZDB4NDFpOGRpa0tYMW1tZkYxRkpycG5LSzhHNERUZG5JZUVMU2J1UTBFdnBKa3I3ZWJSTGUxRTJCRDRkOTRyU1dnQzNrdF8wb2Q4WnJodXhxbnZtcERlaUViZ0RIYk1YVmZZdEpKNlFGcHlDQ2M5SjgtUHp5ZE1YSS1Qd1RkcXdBV1VtUzcxTW9yY2Y0QUdJdnBDU1dmLVNER2NkSkhKSzBDcjlfMVBTTWUxT0liUVQ4QWlkM1h2c3JN?oc=5"
     }
    ],
-   "missing": "Exact time of removal."
+   "missing": "Exact vesting schedule and daily release amounts."
   }
  ]
 }
