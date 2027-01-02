@@ -1,42 +1,8 @@
 {
- "updated": "2027-01-01T18:52:01.544746+00:00",
+ "updated": "2027-01-02T00:25:03.235445+00:00",
  "cards": [
   {
-   "t": "Upbit Lists POPCAT for Spot Trading",
-   "type": "listing",
-   "status": "confirmed_upcoming",
-   "event_date": "2026-12-31",
-   "coins": [
-    "POPCAT"
-   ],
-   "rel": "direct",
-   "b": "Upbit has announced plans to list POPCAT for spot trading by December 31, 2026.",
-   "per": {
-    "POPCAT": "Upbit spot listing scheduled by December 31, 2026."
-   },
-   "direction": "positive",
-   "quality": 83,
-   "label": "STRONG CATALYST",
-   "parts": {
-    "credibility": 8,
-    "relevance": 25,
-    "impact": 20,
-    "novelty": 15,
-    "timing": 15
-   },
-   "impact": 8,
-   "s": "building",
-   "c": "high",
-   "sources": [
-    {
-     "name": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVFMzSnVVNnFyUGJZcjBvVWc5RjZDSUkwZVdxZm95QzRoOHJhM1NobUItcWhJLW40NHhSSkZJTjBTYlhTOTJLbm94UjJxWW1KVlotelQ0cGZFQldOUmQ4V0lfZkpKNTdObXB2WGp1ZmxUdFRlb2s1TmJyVnJnZGt5bUZULVFCd2o0ZnNGWExQU3RZRWsxczlGT09nVzVnSlJyODNYbGpQRGdhSER6ci1DVFBSNF9HMVNTSjc2VnZn?oc=5"
-    }
-   ],
-   "missing": "Exact hour of the listing."
-  },
-  {
-   "t": "Starknet Plans L1 Launch in Q1 2027",
+   "t": "Starknet Plans Layer 1 Launch",
    "type": "mainnet",
    "status": "confirmed_upcoming",
    "event_date": "2027-03-31",
@@ -44,9 +10,9 @@
     "STRK"
    ],
    "rel": "direct",
-   "b": "Starknet has announced plans for an L1 launch in Q1 2027, alongside aiming for quantum security and keeping L2 accounts live.",
+   "b": "Starknet has planned its Layer 1 launch for Q1 2027 alongside aims for quantum security and live L2 accounts.",
    "per": {
-    "STRK": "Scheduled L1 launch and security upgrades in Q1 2027."
+    "STRK": "Scheduled Layer 1 launch in Q1 2027."
    },
    "direction": "positive",
    "quality": 83,
@@ -67,54 +33,20 @@
      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPUU1FV2I4RDE3blVxRGNodkN3Rzg4T1NESjhVZDAybVo3Qm5hN1dxc0dMZENUT3M0T3NYbE14RGVuVlh6ZHFOSGwwQlJxN3VVSGlEeHdpOGJLZDl5LWcxd0dXRzBPWk9hNmlRS1JIc0pFRktzazdSdFJVQVZjbnA1Q0tzNzB2ZjVoS1JGSkU1VXVHZTY1S0NVNDRnWFp1dy0xdXhkbkQ1c2RuRUdHS0NfZ0VLVUc1bXh1OC1MMUZSUy1DbXg1UGZ2dzc0TE1kQTlyWmE1UW1ZU3d0WWxhNFpicmNrUDhUQQ?oc=5"
     }
    ],
-   "missing": "Specific launch date within Q1 2027."
+   "missing": "Exact launch date within Q1 2027."
   },
   {
-   "t": "Bittensor Foundation Reports TAO Theft via Wallet Migration Flaw",
-   "type": "hack",
-   "status": "completed",
-   "event_date": null,
-   "coins": [
-    "TAO"
-   ],
-   "rel": "direct",
-   "b": "Attackers exploited a wallet migration flaw to steal 229,000 TAO after developers failed to apply a previously released security fix.",
-   "per": {
-    "TAO": "229,000 tokens stolen due to an unapplied security fix during wallet migration."
-   },
-   "direction": "negative",
-   "quality": 83,
-   "label": "NEGATIVE CATALYST",
-   "parts": {
-    "credibility": 17,
-    "relevance": 25,
-    "impact": 20,
-    "novelty": 15,
-    "timing": 6
-   },
-   "impact": 8,
-   "s": "fading",
-   "c": "high",
-   "sources": [
-    {
-     "name": "theblock.co",
-     "url": "https://www.theblock.co/news/ecosystems/2026-12-31-bittensor-developers-failed-to-apply-security-fix-before-229000-tao-theft-foundation-says-458084"
-    }
-   ],
-   "missing": "Recovery status of the stolen funds."
-  },
-  {
-   "t": "Magma Finance Plans Token Unlock",
+   "t": "Magma Finance Schedules MAGMA Token Unlock",
    "type": "unlock",
    "status": "confirmed_upcoming",
-   "event_date": "2027-03-01",
+   "event_date": "2027-03-20",
    "coins": [
     "MAGMA"
    ],
    "rel": "direct",
-   "b": "Magma Finance plans to unlock up to 23.12 million MAGMA tokens by March 2027.",
+   "b": "Magma Finance has scheduled a token supply unlock releasing up to 23.12 million MAGMA tokens, with specific dates indicated around March and April 2027.",
    "per": {
-    "MAGMA": "Up to 23.12 million tokens scheduled for unlock in March 2027."
+    "MAGMA": "Token unlock of up to 23.12 million tokens scheduled for early 2027."
    },
    "direction": "negative",
    "quality": 75,
@@ -133,9 +65,51 @@
     {
      "name": "TradingView",
      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeTZXRnVjZDB4NDFpOGRpa0tYMW1tZkYxRkpycG5LSzhHNERUZG5JZUVMU2J1UTBFdnBKa3I3ZWJSTGUxRTJCRDRkOTRyU1dnQzNrdF8wb2Q4WnJodXhxbnZtcERlaUViZ0RIYk1YVmZZdEpKNlFGcHlDQ2M5SjgtUHp5ZE1YSS1Qd1RkcXdBV1VtUzcxTW9yY2Y0QUdJdnBDU1dmLVNER2NkSkhKSzBDcjlfMVBTTWUxT0liUVQ4QWlkM1h2c3JN?oc=5"
+    },
+    {
+     "name": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSkJnZnF5b3ZfeTBNNVA3Vl9XVkpYclkwcWxsclBDa3FrR0FyT3lQSTRlRXh2WEg3RVpqZjV5eTA4LUVuMzZtSGZkUnV6eVh2bjFxYWhXUURWZ2JLQ054Q1JEQ3BaOVBybERNSkhTLTJ4cG5jdHVTY1E2emxNdmpCc0lDaFBoYnJWQm16ckU0eHRidVJYM2l0WFgwRE1nenV5NElkcTlXWktGbkpOMl8wSjVqNHhDcUk3Q1E?oc=5"
+    },
+    {
+     "name": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObXdOOWR2Q25lMjNqV2xtc0l2UXlpei04d0hVZnhTTl9fNmNmLUpnS3FYMTRDT3NpZ3ExZDZ3bTVqczlaZmIwQmtqOFpwTXQ1akFfSmVvV21UOHdoYTJFaTMyeTJ1Skw2UE1ZQ3c2WGpJN3F3TWowbFhsWXVPalhjTlVrbGZ0WUxObldsbmd1MjZ2dnFTd1hJVFhIQ1p5a05hR3ZKY2Myam1Nc0E5V0N0SGJvdXpRY0pyTnJCVndjYld3c1JXYWVFeXJ4QkYxMVU3N2NtWTJxb1MtQQ?oc=5"
     }
    ],
-   "missing": "Exact vesting schedule and daily release amounts."
+   "missing": "Exact token distribution schedule and percentage of circulating supply."
+  },
+  {
+   "t": "Aria.AI Monthly Community Token Unlock",
+   "type": "unlock",
+   "status": "confirmed_upcoming",
+   "event_date": "2027-06-01",
+   "coins": [
+    "ARIA"
+   ],
+   "rel": "direct",
+   "b": "Aria.AI's monthly community unlock is set to release about 12.92 million tokens by June 2027.",
+   "per": {
+    "ARIA": "Monthly community unlocks releasing approximately 12.92 million tokens."
+   },
+   "direction": "negative",
+   "quality": 68,
+   "label": "NEGATIVE CATALYST",
+   "parts": {
+    "credibility": 8,
+    "relevance": 25,
+    "impact": 5,
+    "novelty": 15,
+    "timing": 15
+   },
+   "impact": 7,
+   "s": "building",
+   "c": "medium",
+   "sources": [
+    {
+     "name": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNS0VtUVByd05VM3JJMkRzclZ1ZGs4UEFkUjQzS2JLTFVQeWxMSG4zR1pzRXhiTnZsYzBMY2NveWEtR0U4Zk53ZGJQNjBKMTY1dE1ybTBFemFrWmVwVlRZYmlxVG5WN2NycmNHQ0NHelVsTko0UDJBMUk0VjRXZkFDUXlQTVdjR1djU2FlUzBlV1dpRUVHWW4zVjlZSFp6NndCVkp2V3l2RHBtNXIxQnVSTm5ydzU3bUh2WEo1T0FFZ1hlaTVsakFVMVlvekN4c2ZOOWxVUzFKa2g?oc=5"
+    }
+   ],
+   "missing": "Precise daily unlock schedule and lockup allocations."
   }
  ]
 }
